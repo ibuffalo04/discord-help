@@ -1406,6 +1406,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-11-28T18:11:26.788147+00:00"
+    },
+    "11006391051": {
+      "id": "11006391051",
+      "title": "Xbox one s controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1795890852.7861853,
+      "detected_at": "2026-11-28T18:34:12.786185+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11006704758": {
+      "id": "11006704758",
+      "title": "Xbox controller fpr elf (elf not inc) please see all my other elf, Brand: Elf On The Shelf, Condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1795892197.828691,
+      "detected_at": "2026-11-28T18:56:37.828691+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11006855097": {
+      "id": "11006855097",
+      "title": "Xbox One Controller [Working], Brand: Xbox, Condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1795892816.8586133,
+      "detected_at": "2026-11-28T19:06:56.858613+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-28T19:06:56.858613+00:00"
     }
   }
 }
