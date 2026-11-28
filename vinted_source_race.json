@@ -1280,6 +1280,51 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11003689122": {
+      "id": "11003689122",
+      "title": "thrustmaster ESWAP 5 PRO controller, Brand: Xbox, Condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1795880001.9581563,
+      "detected_at": "2026-11-28T15:33:21.958156+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-28T15:33:21.958156+00:00"
+    },
+    "11003860248": {
+      "id": "11003860248",
+      "title": "Game stick x10, Brand: Xbox, Condition: Very good, 7.00 £, 8.05 £",
+      "detected_epoch": 1795880759.415811,
+      "detected_at": "2026-11-28T15:45:59.415811+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11004133785": {
+      "id": "11004133785",
+      "title": "2 Xbox controllers, Condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1795881772.7511427,
+      "detected_at": "2026-11-28T16:02:52.751143+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-28T16:02:52.751143+00:00"
+    },
+    "11004246420": {
+      "id": "11004246420",
+      "title": "Clear X Box Controller, Brand: Xbox, Condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1795882267.9656327,
+      "detected_at": "2026-11-28T16:11:07.965633+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11004307244": {
+      "id": "11004307244",
+      "title": "Xbox sryle gamer controller neon sign, Condition: Very good, 4.50 £, 5.43 £",
+      "detected_epoch": 1795882524.6667035,
+      "detected_at": "2026-11-28T16:15:24.666703+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
