@@ -1874,6 +1874,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-11-29T16:07:37.658787+00:00"
+    },
+    "11019833013": {
+      "id": "11019833013",
+      "title": "Red camo xbox/pc gaming controller., Brand: PowerA, Condition: Good, 2.00 £, 2.80 £",
+      "detected_epoch": 1795969084.162614,
+      "detected_at": "2026-11-29T16:18:04.162614+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11020623097": {
+      "id": "11020623097",
+      "title": "xbox series S/X controller, Brand: Xbox, Condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1795971454.0202394,
+      "detected_at": "2026-11-29T16:57:34.020239+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11020633116": {
+      "id": "11020633116",
+      "title": "Numskull PS4/PS5/Xbox Star Trek Gaming Accessory Locker - Blue, Brand: Star Trek, Condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1795971455.1514347,
+      "detected_at": "2026-11-29T16:57:35.151435+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T16:57:35.151435+00:00"
     }
   }
 }
