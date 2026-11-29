@@ -1820,6 +1820,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-11-29T14:11:30.251994+00:00"
+    },
+    "11017832551": {
+      "id": "11017832551",
+      "title": "Xbox Series S controller, Brand: Xbox, Condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1795962893.0118272,
+      "detected_at": "2026-11-29T14:34:53.011827+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T14:34:53.011827+00:00"
+    },
+    "11018022631": {
+      "id": "11018022631",
+      "title": "Venom Customisation Kit For Xbox Elite Series 2 & Core Controller - Purple, Brand: Xbox, Condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1795963501.7250128,
+      "detected_at": "2026-11-29T14:45:01.725013+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11018396559": {
+      "id": "11018396559",
+      "title": "Mini Xbox controller elf gaming (elf not included) please see all my other elf items, Brand: Elf On The Shelf, Condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1795964613.8775024,
+      "detected_at": "2026-11-29T15:03:33.877502+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T15:03:33.877502+00:00"
     }
   }
 }
