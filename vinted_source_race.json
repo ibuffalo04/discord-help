@@ -2072,6 +2072,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11024106895": {
+      "id": "11024106895",
+      "title": "Xbox One Controller (not wireless), Brand: Xbox, Condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1795982425.6429963,
+      "detected_at": "2026-11-29T20:00:25.642996+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T20:00:25.642996+00:00"
+    },
+    "11024328894": {
+      "id": "11024328894",
+      "title": "Xbox wireless controller charging doc, series X/S, Xbox one, Brand: otvo, Condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1795983277.2805398,
+      "detected_at": "2026-11-29T20:14:37.280540+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11024478453": {
+      "id": "11024478453",
+      "title": "Guitar Hero Live - Xbox One, Condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1795983761.1826112,
+      "detected_at": "2026-11-29T20:22:41.182611+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
