@@ -1631,6 +1631,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11013926043": {
+      "id": "11013926043",
+      "title": "Xbox and PlayStation compatible steering wheel, Brand: SuperDrive, Condition: Good, 9.00 £, 10.15 £",
+      "detected_epoch": 1795949502.6897898,
+      "detected_at": "2026-11-29T10:51:42.689790+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11014337783": {
+      "id": "11014337783",
+      "title": "Xbox controller, Brand: Xbox, Condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1795951006.2124426,
+      "detected_at": "2026-11-29T11:16:46.212443+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11014507523": {
+      "id": "11014507523",
+      "title": "Xbox Gaming controller - PowerA, Brand: PowerA, Condition: Good, 9.00 £, 10.15 £",
+      "detected_epoch": 1795951626.8519902,
+      "detected_at": "2026-11-29T11:27:06.851990+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
