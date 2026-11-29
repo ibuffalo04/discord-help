@@ -1937,6 +1937,105 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11021932846": {
+      "id": "11021932846",
+      "title": "Xbox s controller, Brand: Xbox, Condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1795975412.5999787,
+      "detected_at": "2026-11-29T18:03:32.599979+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T18:03:32.599979+00:00"
+    },
+    "11022062477": {
+      "id": "11022062477",
+      "title": "Black Xbox One Wireless Controller – Fully Working, Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1795975903.3481648,
+      "detected_at": "2026-11-29T18:11:43.348165+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11022280429": {
+      "id": "11022280429",
+      "title": "Xbox one controller, Brand: Microsoft, Condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1795976539.7964802,
+      "detected_at": "2026-11-29T18:22:19.796480+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T18:22:19.796480+00:00"
+    },
+    "11022480570": {
+      "id": "11022480570",
+      "title": "Xbox controllers, Brand: Xbox, Condition: Good, 9.00 £, 10.15 £",
+      "detected_epoch": 1795977152.1153302,
+      "detected_at": "2026-11-29T18:32:32.115330+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T18:32:32.115330+00:00"
+    },
+    "11022531412": {
+      "id": "11022531412",
+      "title": "Xbox Controller, Brand: Xbox, Condition: New without tags, 11.00 £, 12.25 £",
+      "detected_epoch": 1795977394.0959237,
+      "detected_at": "2026-11-29T18:36:34.095924+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11022679959": {
+      "id": "11022679959",
+      "title": "Xbox one controller, Brand: Xbox, Condition: Good, 11.00 £, 12.25 £",
+      "detected_epoch": 1795977773.4408023,
+      "detected_at": "2026-11-29T18:42:53.440802+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T18:42:53.440802+00:00"
+    },
+    "11022646180": {
+      "id": "11022646180",
+      "title": "Xbox controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1795977774.8193283,
+      "detected_at": "2026-11-29T18:42:54.819328+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11013460787": {
+      "id": "11013460787",
+      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1795978148.874318,
+      "detected_at": "2026-11-29T18:49:08.874318+00:00",
+      "vinted_uploaded_display": "8 hours ago",
+      "approx_age_seconds": 28800,
+      "approx_listed_at": "2026-11-29T10:49:08.874318+00:00"
+    },
+    "11022815161": {
+      "id": "11022815161",
+      "title": "custom Xbox One controller, Brand: Xbox, Condition: Good, 6.00 £, 7.00 £",
+      "detected_epoch": 1795978276.5095294,
+      "detected_at": "2026-11-29T18:51:16.509529+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11022888742": {
+      "id": "11022888742",
+      "title": "Controller, Brand: Xbox, Condition: Very good, 11.00 £, 12.25 £",
+      "detected_epoch": 1795978521.709968,
+      "detected_at": "2026-11-29T18:55:21.709968+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11022939909": {
+      "id": "11022939909",
+      "title": "Xbox controller compatible, Brand: PowerA, Condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1795978642.50396,
+      "detected_at": "2026-11-29T18:57:22.503960+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T18:57:22.503960+00:00"
     }
   }
 }
