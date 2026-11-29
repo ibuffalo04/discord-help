@@ -1658,6 +1658,78 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11014721256": {
+      "id": "11014721256",
+      "title": "Strikepack horizon, Brand: Xbox, Condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1795952377.9751878,
+      "detected_at": "2026-11-29T11:39:37.975188+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11014950026": {
+      "id": "11014950026",
+      "title": "Xbox one wireless controller, Brand: Xbox, Condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1795953132.677735,
+      "detected_at": "2026-11-29T11:52:12.677735+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T11:52:12.677735+00:00"
+    },
+    "11015074247": {
+      "id": "11015074247",
+      "title": "Xbox One Controller Black, Brand: Xbox, Condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1795953631.9163644,
+      "detected_at": "2026-11-29T12:00:31.916364+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11015249927": {
+      "id": "11015249927",
+      "title": "Xbox One Controller, Brand: PowerA, Condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1795954260.410672,
+      "detected_at": "2026-11-29T12:11:00.410672+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T12:11:00.410672+00:00"
+    },
+    "11015389132": {
+      "id": "11015389132",
+      "title": "Xbox Controller Batteries, Brand: Xbox, Condition: Very good, 6.99 £, 8.04 £",
+      "detected_epoch": 1795954757.9993677,
+      "detected_at": "2026-11-29T12:19:17.999368+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T12:19:17.999368+00:00"
+    },
+    "11015488890": {
+      "id": "11015488890",
+      "title": "Elf game controller Xbox, Brand: Elf On The Shelf, Condition: New without tags, 3.50 £, 4.38 £",
+      "detected_epoch": 1795955133.0097766,
+      "detected_at": "2026-11-29T12:25:33.009777+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11015537929": {
+      "id": "11015537929",
+      "title": "Black Xbox controller, Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1795955253.5714104,
+      "detected_at": "2026-11-29T12:27:33.571410+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T12:27:33.571410+00:00"
+    },
+    "11015569543": {
+      "id": "11015569543",
+      "title": "White xbox controller, Brand: Xbox, Condition: Good, 6.00 £, 7.00 £",
+      "detected_epoch": 1795955378.6733649,
+      "detected_at": "2026-11-29T12:29:38.673365+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T12:29:38.673365+00:00"
     }
   }
 }
