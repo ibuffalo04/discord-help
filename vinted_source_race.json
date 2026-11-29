@@ -1901,6 +1901,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-11-29T16:57:35.151435+00:00"
+    },
+    "11021050623": {
+      "id": "11021050623",
+      "title": "Xbox one controller, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1795972729.8908982,
+      "detected_at": "2026-11-29T17:18:49.890898+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T17:18:49.890898+00:00"
+    },
+    "11021440880": {
+      "id": "11021440880",
+      "title": "3 xbox remotes spares repairs, Brand: Xbox, Condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1795973994.0751672,
+      "detected_at": "2026-11-29T17:39:54.075167+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11021592630": {
+      "id": "11021592630",
+      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1795974364.1326118,
+      "detected_at": "2026-11-29T17:46:04.132612+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T17:46:04.132612+00:00"
+    },
+    "11021685824": {
+      "id": "11021685824",
+      "title": "Controller, Brand: Xbox, Condition: Good, 13.00 £, 14.35 £",
+      "detected_epoch": 1795974745.578788,
+      "detected_at": "2026-11-29T17:52:25.578788+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
