@@ -1730,6 +1730,51 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-11-29T12:29:38.673365+00:00"
+    },
+    "11015730829": {
+      "id": "11015730829",
+      "title": "Xbox controller alarm clcok, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1795956003.5535777,
+      "detected_at": "2026-11-29T12:40:03.553578+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11015927238": {
+      "id": "11015927238",
+      "title": "xbox controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1795956625.9508655,
+      "detected_at": "2026-11-29T12:50:25.950866+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T12:50:25.950866+00:00"
+    },
+    "11015932126": {
+      "id": "11015932126",
+      "title": "Xbox controller, Brand: Xbox, Condition: Good, 7.00 £, 8.05 £",
+      "detected_epoch": 1795956746.7845063,
+      "detected_at": "2026-11-29T12:52:26.784506+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "10926565396": {
+      "id": "10926565396",
+      "title": "Venom Twin Rechargeable Battery Packs Xbox Series X/S & One, Brand: Venom, Condition: Very good, 9.00 £, 10.15 £",
+      "detected_epoch": 1795957129.346599,
+      "detected_at": "2026-11-29T12:58:49.346599+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11016500755": {
+      "id": "11016500755",
+      "title": "XBOX black green fleece hooded dressing gown 11-13, Brand: Peacocks, Condition: Very good, Size: 13 years / 158 cm, 2.00 £, 2.46 £",
+      "detected_epoch": 1795958612.917449,
+      "detected_at": "2026-11-29T13:23:32.917449+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T13:23:32.917449+00:00"
     }
   }
 }
