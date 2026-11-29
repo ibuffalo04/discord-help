@@ -2099,6 +2099,51 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11024997145": {
+      "id": "11024997145",
+      "title": "Xbox battery pack charger, Brand: Xbox, Condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1795985614.8211584,
+      "detected_at": "2026-11-29T20:53:34.821158+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11025242888": {
+      "id": "11025242888",
+      "title": "Xbox controller (with rechargeable battery), Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1795986493.186185,
+      "detected_at": "2026-11-29T21:08:13.186185+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T21:08:13.186185+00:00"
+    },
+    "11025427510": {
+      "id": "11025427510",
+      "title": "5 x Xbox Series S / X Controller Modules, Brand: Xbox, Condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1795987236.607397,
+      "detected_at": "2026-11-29T21:20:36.607397+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T21:20:36.607397+00:00"
+    },
+    "11025494372": {
+      "id": "11025494372",
+      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1795987485.1685312,
+      "detected_at": "2026-11-29T21:24:45.168531+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T21:24:45.168531+00:00"
+    },
+    "11025483633": {
+      "id": "11025483633",
+      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1795987485.9884293,
+      "detected_at": "2026-11-29T21:24:45.988429+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
