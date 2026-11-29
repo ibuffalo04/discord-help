@@ -1577,6 +1577,60 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11013029208": {
+      "id": "11013029208",
+      "title": "XBOX controller, Brand: Xbox, Condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1795945795.9727273,
+      "detected_at": "2026-11-29T09:49:55.972727+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T09:49:55.972727+00:00"
+    },
+    "11013050536": {
+      "id": "11013050536",
+      "title": "Xbox control elf accessory, Brand: Elf On The Shelf, Condition: New without tags, 3.50 £, 4.38 £",
+      "detected_epoch": 1795945921.1143963,
+      "detected_at": "2026-11-29T09:52:01.114396+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T09:52:01.114396+00:00"
+    },
+    "11013197177": {
+      "id": "11013197177",
+      "title": "Xbox one / Series S/X controller, Brand: Xbox, Condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1795946539.695271,
+      "detected_at": "2026-11-29T10:02:19.695271+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-29T10:02:19.695271+00:00"
+    },
+    "11013209132": {
+      "id": "11013209132",
+      "title": "Xbox One/Series X/S controller, Brand: Xbox, Condition: Very good, 7.50 £, 8.58 £",
+      "detected_epoch": 1795946663.6230867,
+      "detected_at": "2026-11-29T10:04:23.623087+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11013365144": {
+      "id": "11013365144",
+      "title": "X box lunch bag lunch box boys gift green controller, Brand: Xbox, Condition: Very good, 2.00 £, 2.46 £",
+      "detected_epoch": 1795947283.3477085,
+      "detected_at": "2026-11-29T10:14:43.347708+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11013455541": {
+      "id": "11013455541",
+      "title": "Mini Xbox controller (elf not inc) please see all my other elf items for sale, Brand: Elf On The Shelf, Condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1795947650.3601577,
+      "detected_at": "2026-11-29T10:20:50.360158+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
