@@ -2225,6 +2225,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11031055612": {
+      "id": "11031055612",
+      "title": "Controller for iPhone/ipad or iPod, Brand: Xbox, Condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1796039038.0733988,
+      "detected_at": "2026-11-30T11:43:58.073399+00:00",
+      "vinted_uploaded_display": "18 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11031435680": {
+      "id": "11031435680",
+      "title": "Xbox controller Charging station, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796040033.046347,
+      "detected_at": "2026-11-30T12:00:33.046347+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-11-30T12:00:33.046347+00:00"
+    },
+    "11031792093": {
+      "id": "11031792093",
+      "title": "XBox controller empty box, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796042018.0765762,
+      "detected_at": "2026-11-30T12:33:38.076576+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
