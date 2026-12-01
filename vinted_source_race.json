@@ -2855,6 +2855,33 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11046425099": {
+      "id": "11046425099",
+      "title": "Controller, Brand: Xbox, Condition: New without tags, 5.00 £, 5.95 £",
+      "detected_epoch": 1796135723.5487256,
+      "detected_at": "2026-12-01T14:35:23.548726+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T14:35:23.548726+00:00"
+    },
+    "11046661119": {
+      "id": "11046661119",
+      "title": "Xbox controller, Condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796136820.1757522,
+      "detected_at": "2026-12-01T14:53:40.175752+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T14:53:40.175752+00:00"
+    },
+    "11046640789": {
+      "id": "11046640789",
+      "title": "Xbox controller, Condition: New without tags, 5.00 £, 5.95 £",
+      "detected_epoch": 1796136820.939778,
+      "detected_at": "2026-12-01T14:53:40.939778+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
