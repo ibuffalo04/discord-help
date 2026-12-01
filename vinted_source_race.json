@@ -3026,6 +3026,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-01T20:07:10.108707+00:00"
+    },
+    "11051560320": {
+      "id": "11051560320",
+      "title": "Xbox one dual controller charger, Brand: Logitech, Condition: Good, 9.00 £, 10.15 £",
+      "detected_epoch": 1796158075.4739845,
+      "detected_at": "2026-12-01T20:47:55.473984+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11051795561": {
+      "id": "11051795561",
+      "title": "Wireless Gaming Controller – Xbox Style Gamepad, Condition: Very good, 9.00 £, 10.15 £",
+      "detected_epoch": 1796159174.0439672,
+      "detected_at": "2026-12-01T21:06:14.043967+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
