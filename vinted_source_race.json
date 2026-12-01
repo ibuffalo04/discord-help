@@ -2738,6 +2738,96 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-01T11:05:41.632613+00:00"
+    },
+    "11044456605": {
+      "id": "11044456605",
+      "title": "Xbox controller, Brand: Xbox, Condition: Good, 11.00 £, 12.25 £",
+      "detected_epoch": 1796128556.8490589,
+      "detected_at": "2026-12-01T12:35:56.849059+00:00",
+      "vinted_uploaded_display": "44 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11045022126": {
+      "id": "11045022126",
+      "title": "Official Xbox Series S/X Shock Blue Controller ~ Faulty, Brand: Xbox, Condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1796129927.4320152,
+      "detected_at": "2026-12-01T12:58:47.432015+00:00",
+      "vinted_uploaded_display": "14 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11045057763": {
+      "id": "11045057763",
+      "title": "Xbox controller charger (no wire), Brand: Xbox, Condition: Very good, 7.00 £, 8.05 £",
+      "detected_epoch": 1796130047.702906,
+      "detected_at": "2026-12-01T13:00:47.702906+00:00",
+      "vinted_uploaded_display": "14 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11045059565": {
+      "id": "11045059565",
+      "title": "MOGA Xbox controller, Brand: moga, Condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796130048.5896142,
+      "detected_at": "2026-12-01T13:00:48.589614+00:00",
+      "vinted_uploaded_display": "13 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11045193410": {
+      "id": "11045193410",
+      "title": "Xbox control charger, Brand: Xbox, Condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796130293.0504587,
+      "detected_at": "2026-12-01T13:04:53.050459+00:00",
+      "vinted_uploaded_display": "6 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11045275355": {
+      "id": "11045275355",
+      "title": "Official Xbox controller red, Brand: Xbox, Condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796130418.5408075,
+      "detected_at": "2026-12-01T13:06:58.540807+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11045187176": {
+      "id": "11045187176",
+      "title": "Xbox one controller, Brand: Xbox, Condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1796130419.305291,
+      "detected_at": "2026-12-01T13:06:59.305291+00:00",
+      "vinted_uploaded_display": "8 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11045459168": {
+      "id": "11045459168",
+      "title": "Xbox controller, Brand: Xbox, Condition: New without tags, 6.00 £, 7.00 £",
+      "detected_epoch": 1796131166.0554612,
+      "detected_at": "2026-12-01T13:19:26.055461+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11045501375": {
+      "id": "11045501375",
+      "title": "Fisherprice xbox controller, Brand: Fisher Price, Condition: Very good, Size: One size, 3.00 £, 3.54 £",
+      "detected_epoch": 1796131291.0879633,
+      "detected_at": "2026-12-01T13:21:31.087963+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T13:21:31.087963+00:00"
+    },
+    "11045575946": {
+      "id": "11045575946",
+      "title": "Xbox controller, Brand: Xbox, Condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796131656.6315963,
+      "detected_at": "2026-12-01T13:27:36.631596+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T13:27:36.631596+00:00"
     }
   }
 }
