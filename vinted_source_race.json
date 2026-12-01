@@ -2990,6 +2990,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-01T18:58:47.926077+00:00"
+    },
+    "11050323292": {
+      "id": "11050323292",
+      "title": "Xbox controller box Box Only, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796152868.5869691,
+      "detected_at": "2026-12-01T19:21:08.586969+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11050409488": {
+      "id": "11050409488",
+      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1796153124.326782,
+      "detected_at": "2026-12-01T19:25:24.326782+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T19:25:24.326782+00:00"
+    },
+    "11050601355": {
+      "id": "11050601355",
+      "title": "Xbox battery pack, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796153998.7806444,
+      "detected_at": "2026-12-01T19:39:58.780644+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11051013100": {
+      "id": "11051013100",
+      "title": "White Xbox controller - untested, Brand: Xbox, Condition: Good, 13.00 £, 14.35 £",
+      "detected_epoch": 1796155630.1087072,
+      "detected_at": "2026-12-01T20:07:10.108707+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T20:07:10.108707+00:00"
     }
   }
 }
