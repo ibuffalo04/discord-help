@@ -2684,6 +2684,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-01T09:15:50.844231+00:00"
+    },
+    "11043524444": {
+      "id": "11043524444",
+      "title": "Ps1 and xbox one controllers., Brand: PlayStation, Condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796120414.0407846,
+      "detected_at": "2026-12-01T10:20:14.040785+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11043692442": {
+      "id": "11043692442",
+      "title": "Microsoft Sidewinder Gamepad, Brand: Microsoft, Condition: Very good, 7.00 £, 8.05 £",
+      "detected_epoch": 1796121407.2879837,
+      "detected_at": "2026-12-01T10:36:47.287984+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
