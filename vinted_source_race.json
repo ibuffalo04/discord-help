@@ -2963,6 +2963,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-01T18:05:20.774322+00:00"
+    },
+    "11049512340": {
+      "id": "11049512340",
+      "title": "Xbox controller elf accessory, Brand: Elf On The Shelf, Condition: New without tags, 3.50 £, 4.38 £",
+      "detected_epoch": 1796149440.6905377,
+      "detected_at": "2026-12-01T18:24:00.690538+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11049975228": {
+      "id": "11049975228",
+      "title": "Xbox Controller, Brand: Xbox, Condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796151405.9030266,
+      "detected_at": "2026-12-01T18:56:45.903027+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11050025151": {
+      "id": "11050025151",
+      "title": "Black Xbox controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796151527.9260774,
+      "detected_at": "2026-12-01T18:58:47.926077+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T18:58:47.926077+00:00"
     }
   }
 }
