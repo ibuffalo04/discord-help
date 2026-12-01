@@ -3044,6 +3044,42 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11051938059": {
+      "id": "11051938059",
+      "title": "Xbox Elite Series 2 (Box Only), Brand: Xbox, Condition: New without tags, 5.00 £, 5.95 £",
+      "detected_epoch": 1796159884.5984883,
+      "detected_at": "2026-12-01T21:18:04.598488+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11051890686": {
+      "id": "11051890686",
+      "title": "xbox controller + fifa19 game disc, Brand: Xbox, Condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796159885.2383444,
+      "detected_at": "2026-12-01T21:18:05.238344+00:00",
+      "vinted_uploaded_display": "6 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11052024624": {
+      "id": "11052024624",
+      "title": "Xbox series S controller, Brand: Xbox, Condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796160253.3371723,
+      "detected_at": "2026-12-01T21:24:13.337172+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T21:24:13.337172+00:00"
+    },
+    "11052363119": {
+      "id": "11052363119",
+      "title": "Mini Xbox controller (elf not inc) please see all my other elf items for sale, Brand: Elf On The Shelf, Condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1796162083.9747312,
+      "detected_at": "2026-12-01T21:54:43.974731+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T21:54:43.974731+00:00"
     }
   }
 }
