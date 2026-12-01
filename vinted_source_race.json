@@ -2882,6 +2882,87 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11048619344": {
+      "id": "11048619344",
+      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1796145985.1103284,
+      "detected_at": "2026-12-01T17:26:25.110328+00:00",
+      "vinted_uploaded_display": "6 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11048696606": {
+      "id": "11048696606",
+      "title": "Numskull Official Xbox Gaming Locker, Brand: Xbox, Condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796145986.3509145,
+      "detected_at": "2026-12-01T17:26:26.350914+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T17:26:26.350914+00:00"
+    },
+    "11048608559": {
+      "id": "11048608559",
+      "title": "Strike pack, Brand: Xbox, Condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1796145987.3435984,
+      "detected_at": "2026-12-01T17:26:27.343598+00:00",
+      "vinted_uploaded_display": "6 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11048100395": {
+      "id": "11048100395",
+      "title": "Xbox series controller read description., Brand: Xbox, Condition: Good, 11.99 £, 13.29 £",
+      "detected_epoch": 1796145988.244802,
+      "detected_at": "2026-12-01T17:26:28.244802+00:00",
+      "vinted_uploaded_display": "43 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11048207032": {
+      "id": "11048207032",
+      "title": "Xbox re chargeable battery’s, Brand: Venom, Condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796145989.3995264,
+      "detected_at": "2026-12-01T17:26:29.399526+00:00",
+      "vinted_uploaded_display": "35 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11016026247": {
+      "id": "11016026247",
+      "title": "Xbox one controller, Brand: Xbox, Condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796145990.2470481,
+      "detected_at": "2026-12-01T17:26:30.247048+00:00",
+      "vinted_uploaded_display": "2 days ago",
+      "approx_age_seconds": 172800,
+      "approx_listed_at": "2026-11-29T17:26:30.247048+00:00"
+    },
+    "11048942880": {
+      "id": "11048942880",
+      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796147082.6467319,
+      "detected_at": "2026-12-01T17:44:42.646732+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11049130726": {
+      "id": "11049130726",
+      "title": "Xbox Controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796147824.8918302,
+      "detected_at": "2026-12-01T17:57:04.891830+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T17:57:04.891830+00:00"
+    },
+    "11049254625": {
+      "id": "11049254625",
+      "title": "KontrolFreek FPS Freek Inferno High Rise Thumbsticks Xbox Series X/S & One Red, Brand: Xbox, Condition: New without tags, 11.00 £, 12.25 £",
+      "detected_epoch": 1796148320.7743223,
+      "detected_at": "2026-12-01T18:05:20.774322+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T18:05:20.774322+00:00"
     }
   }
 }
