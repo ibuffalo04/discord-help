@@ -2828,6 +2828,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-01T13:27:36.631596+00:00"
+    },
+    "11045848925": {
+      "id": "11045848925",
+      "title": "White Xbox controller, Brand: Xbox, Condition: Good, 13.00 £, 14.35 £",
+      "detected_epoch": 1796133026.3108785,
+      "detected_at": "2026-12-01T13:50:26.310879+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-01T13:50:26.310879+00:00"
+    },
+    "11046041791": {
+      "id": "11046041791",
+      "title": "Venom Xbox Series X/S & Xbox One Twin Rechargeable Battery Packs White, Brand: Venom, Condition: Very good, 3.00 £, 3.85 £",
+      "detected_epoch": 1796134011.470673,
+      "detected_at": "2026-12-01T14:06:51.470673+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11046190556": {
+      "id": "11046190556",
+      "title": "4 PCS Stainless Metal Paddles for Xbox One Elite / Elite Series 2 Controller, Condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1796134744.8684354,
+      "detected_at": "2026-12-01T14:19:04.868435+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
