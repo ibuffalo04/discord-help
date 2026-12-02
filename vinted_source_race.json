@@ -3512,6 +3512,78 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11064036050": {
+      "id": "11064036050",
+      "title": "Xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796242163.6136856,
+      "detected_at": "2026-12-02T20:09:23.613686+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T20:09:23.613686+00:00"
+    },
+    "11064079773": {
+      "id": "11064079773",
+      "title": "White Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796242409.5259519,
+      "detected_at": "2026-12-02T20:13:29.525952+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11064263926": {
+      "id": "11064263926",
+      "title": "Ceramic Merry Gamemass Xbox Tree Bauble, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1796243150.5218608,
+      "detected_at": "2026-12-02T20:25:50.521861+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T20:25:50.521861+00:00"
+    },
+    "11064355461": {
+      "id": "11064355461",
+      "title": "Microsoft Xbox Elite Wireless Controller Series 1 Empty Box Original Packaging Manuals Inserts, brand: Xbox, condition: New without tags, 12.50 £, 13.83 £",
+      "detected_epoch": 1796243637.9732807,
+      "detected_at": "2026-12-02T20:33:57.973281+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11064352165": {
+      "id": "11064352165",
+      "title": "Xbox mini controller for elf (elf not inc) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1796243638.664029,
+      "detected_at": "2026-12-02T20:33:58.664029+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11064429218": {
+      "id": "11064429218",
+      "title": "xbox controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796243889.4990141,
+      "detected_at": "2026-12-02T20:38:09.499014+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T20:38:09.499014+00:00"
+    },
+    "11064495571": {
+      "id": "11064495571",
+      "title": "X box controller, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1796244262.940549,
+      "detected_at": "2026-12-02T20:44:22.940549+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11064513152": {
+      "id": "11064513152",
+      "title": "Venom Xbox One / S controller charger, brand: Venom, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1796244263.7136707,
+      "detected_at": "2026-12-02T20:44:23.713671+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T20:44:23.713671+00:00"
     }
   }
 }
