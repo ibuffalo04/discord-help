@@ -3377,6 +3377,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11060409223": {
+      "id": "11060409223",
+      "title": "Xbox controller, white, Model 1708, missing back, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796226655.643932,
+      "detected_at": "2026-12-02T15:50:55.643932+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11060513888": {
+      "id": "11060513888",
+      "title": "Xbox controller kayboard, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
+      "detected_epoch": 1796227022.4851713,
+      "detected_at": "2026-12-02T15:57:02.485171+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T15:57:02.485171+00:00"
     }
   }
 }
