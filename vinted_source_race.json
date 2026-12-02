@@ -3584,6 +3584,60 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-02T20:44:23.713671+00:00"
+    },
+    "11064875758": {
+      "id": "11064875758",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796246001.420962,
+      "detected_at": "2026-12-02T21:13:21.420962+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T21:13:21.420962+00:00"
+    },
+    "11064902940": {
+      "id": "11064902940",
+      "title": "xbox series x controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1796246126.946984,
+      "detected_at": "2026-12-02T21:15:26.946984+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T21:15:26.946984+00:00"
+    },
+    "11064898941": {
+      "id": "11064898941",
+      "title": "Xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796246127.6973662,
+      "detected_at": "2026-12-02T21:15:27.697366+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T21:15:27.697366+00:00"
+    },
+    "11064977300": {
+      "id": "11064977300",
+      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 9.00 £, 10.15 £",
+      "detected_epoch": 1796246497.3996396,
+      "detected_at": "2026-12-02T21:21:37.399640+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T21:21:37.399640+00:00"
+    },
+    "11065273246": {
+      "id": "11065273246",
+      "title": "Xbox Wireless Controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796248110.719897,
+      "detected_at": "2026-12-02T21:48:30.719897+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T21:48:30.719897+00:00"
+    },
+    "11065295664": {
+      "id": "11065295664",
+      "title": "Xbox Series X|S Controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796248242.0674763,
+      "detected_at": "2026-12-02T21:50:42.067476+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T21:50:42.067476+00:00"
     }
   }
 }
