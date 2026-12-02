@@ -3449,6 +3449,60 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11062375028": {
+      "id": "11062375028",
+      "title": "Genuine Microsoft Xbox One - USB-C Controller S/X - Drift Stick - Fast P&P, brand: Xbox, condition: Good, 12.99 £, 14.34 £",
+      "detected_epoch": 1796235165.774812,
+      "detected_at": "2026-12-02T18:12:45.774812+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11062392236": {
+      "id": "11062392236",
+      "title": "11 Xbox games..1 controller, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796235166.741567,
+      "detected_at": "2026-12-02T18:12:46.741567+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T18:12:46.741567+00:00"
+    },
+    "11062692762": {
+      "id": "11062692762",
+      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 4.50 £, 5.43 £",
+      "detected_epoch": 1796236397.4544666,
+      "detected_at": "2026-12-02T18:33:17.454467+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T18:33:17.454467+00:00"
+    },
+    "11062735711": {
+      "id": "11062735711",
+      "title": "Xbox controller charging block, brand: Xbox, condition: Good, 8.50 £, 9.63 £",
+      "detected_epoch": 1796236646.9861288,
+      "detected_at": "2026-12-02T18:37:26.986129+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11062769177": {
+      "id": "11062769177",
+      "title": "Xbox White Wireless Controller BOX, brand: Xbox, condition: New without tags, 4.99 £, 5.94 £",
+      "detected_epoch": 1796236768.8679297,
+      "detected_at": "2026-12-02T18:39:28.867930+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11062774338": {
+      "id": "11062774338",
+      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1796236892.983885,
+      "detected_at": "2026-12-02T18:41:32.983885+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
