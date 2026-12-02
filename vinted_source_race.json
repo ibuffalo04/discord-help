@@ -3395,6 +3395,51 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-02T15:57:02.485171+00:00"
+    },
+    "11061337847": {
+      "id": "11061337847",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1796230625.2884796,
+      "detected_at": "2026-12-02T16:57:05.288480+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T16:57:05.288480+00:00"
+    },
+    "11061315244": {
+      "id": "11061315244",
+      "title": "X box remote., brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796230626.2719617,
+      "detected_at": "2026-12-02T16:57:06.271962+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11061360288": {
+      "id": "11061360288",
+      "title": "Xbox controller, brand: Microsoft, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796230745.7346256,
+      "detected_at": "2026-12-02T16:59:05.734626+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T16:59:05.734626+00:00"
+    },
+    "11061391356": {
+      "id": "11061391356",
+      "title": "X box one, brand: Xbox, condition: Good, 9.00 £, 10.15 £",
+      "detected_epoch": 1796230871.3135872,
+      "detected_at": "2026-12-02T17:01:11.313587+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T17:01:11.313587+00:00"
+    },
+    "11061427819": {
+      "id": "11061427819",
+      "title": "Original plug and play Xbox, brand: Microsoft, condition: Very good, 7.00 £, 8.05 £",
+      "detected_epoch": 1796230996.3032346,
+      "detected_at": "2026-12-02T17:03:16.303235+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-02T17:03:16.303235+00:00"
     }
   }
 }
