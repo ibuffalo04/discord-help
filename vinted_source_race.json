@@ -3872,6 +3872,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11072060039": {
+      "id": "11072060039",
+      "title": "Xbox One Wireless Controller – White, brand: Xbox, condition: Good, 12.50 £, 13.83 £",
+      "detected_epoch": 1796308567.0790222,
+      "detected_at": "2026-12-03T14:36:07.079022+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11072092642": {
+      "id": "11072092642",
+      "title": "XBox Themed Wooden Wall Decor, brand: Art, condition: New without tags, 5.00 £, 5.95 £",
+      "detected_epoch": 1796308692.159765,
+      "detected_at": "2026-12-03T14:38:12.159765+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-03T14:38:12.159765+00:00"
+    },
+    "11072490732": {
+      "id": "11072490732",
+      "title": "xbox controller - robot white - check description, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796310677.291546,
+      "detected_at": "2026-12-03T15:11:17.291546+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
