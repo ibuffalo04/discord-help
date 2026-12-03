@@ -3791,6 +3791,69 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11070224202": {
+      "id": "11070224202",
+      "title": "Xbox one control, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1796298824.8957305,
+      "detected_at": "2026-12-03T11:53:44.895730+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-03T11:53:44.895730+00:00"
+    },
+    "11070227430": {
+      "id": "11070227430",
+      "title": "X Box controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796298825.854435,
+      "detected_at": "2026-12-03T11:53:45.854435+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-03T11:53:45.854435+00:00"
+    },
+    "11070274927": {
+      "id": "11070274927",
+      "title": "Xbox wireless controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796299067.028442,
+      "detected_at": "2026-12-03T11:57:47.028442+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-03T11:57:47.028442+00:00"
+    },
+    "11070393776": {
+      "id": "11070393776",
+      "title": "Mini controller Xbox (Elf not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1796299809.1776228,
+      "detected_at": "2026-12-03T12:10:09.177623+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11070421190": {
+      "id": "11070421190",
+      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, condition: Very good, 1.00 £, 1.75 £",
+      "detected_epoch": 1796299929.799089,
+      "detected_at": "2026-12-03T12:12:09.799089+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-03T12:12:09.799089+00:00"
+    },
+    "11070467629": {
+      "id": "11070467629",
+      "title": "Xbox one Grey camo controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796300176.242202,
+      "detected_at": "2026-12-03T12:16:16.242202+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-03T12:16:16.242202+00:00"
+    },
+    "11070536406": {
+      "id": "11070536406",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796300663.6344311,
+      "detected_at": "2026-12-03T12:24:23.634431+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
