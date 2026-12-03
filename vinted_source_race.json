@@ -3899,6 +3899,51 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11075300081": {
+      "id": "11075300081",
+      "title": "5 x Xbox Series S / X Controller Modules, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1796326377.0391634,
+      "detected_at": "2026-12-03T19:32:57.039163+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11074141830": {
+      "id": "11074141830",
+      "title": "Microsoft SideWinder Plug & Play Game Pad, brand: Microsoft, condition: Very good, 3.00 £, 3.85 £",
+      "detected_epoch": 1796326377.8726718,
+      "detected_at": "2026-12-03T19:32:57.872672+00:00",
+      "vinted_uploaded_display": "44 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11074522196": {
+      "id": "11074522196",
+      "title": "keyboard for xbox 1, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
+      "detected_epoch": 1796326378.6323395,
+      "detected_at": "2026-12-03T19:32:58.632339+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11073332975": {
+      "id": "11073332975",
+      "title": "PowerA Xbox one controller great conditon, brand: PowerA, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796326379.296589,
+      "detected_at": "2026-12-03T19:32:59.296589+00:00",
+      "vinted_uploaded_display": "3 hours ago",
+      "approx_age_seconds": 10800,
+      "approx_listed_at": "2026-12-03T16:32:59.296589+00:00"
+    },
+    "11076258209": {
+      "id": "11076258209",
+      "title": "White Xbox controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1796327995.4665833,
+      "detected_at": "2026-12-03T19:59:55.466583+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
