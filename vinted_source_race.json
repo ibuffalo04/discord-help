@@ -3854,6 +3854,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11071639359": {
+      "id": "11071639359",
+      "title": "Xbox One Wireless Controller – White, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1796306450.9555037,
+      "detected_at": "2026-12-03T14:00:50.955504+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-03T14:00:50.955504+00:00"
+    },
+    "11071750510": {
+      "id": "11071750510",
+      "title": "EMPTY pink Xbox controller box, brand: Xbox, condition: Very good, 2.00 £, 2.80 £",
+      "detected_epoch": 1796307080.8943944,
+      "detected_at": "2026-12-03T14:11:20.894394+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
