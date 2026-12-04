@@ -4430,6 +4430,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11089543575": {
+      "id": "11089543575",
+      "title": "Old school Xbox controller usb-a, brand: Xbox, condition: New without tags, 12.99 £, 14.34 £",
+      "detected_epoch": 1796423603.9300854,
+      "detected_at": "2026-12-04T22:33:23.930085+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11089752983": {
+      "id": "11089752983",
+      "title": "Xbox One Wireless Controller (Model 1537), brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796425353.528777,
+      "detected_at": "2026-12-04T23:02:33.528777+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11089748305": {
+      "id": "11089748305",
+      "title": "Wireless Xbox controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796425354.8917665,
+      "detected_at": "2026-12-04T23:02:34.891767+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
