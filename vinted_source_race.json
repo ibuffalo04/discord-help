@@ -4043,6 +4043,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-04T11:06:23.393638+00:00"
+    },
+    "11082166954": {
+      "id": "11082166954",
+      "title": "Xbox series s controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796384222.0714393,
+      "detected_at": "2026-12-04T11:37:02.071439+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-04T11:37:02.071439+00:00"
+    },
+    "11082380206": {
+      "id": "11082380206",
+      "title": "2x Boys Xbox Pyjama Sets Bundle - Long Sleeve PJs, brand: Xbox, condition: Very good, size: 11 years / 146 cm, 2.00 £, 2.46 £",
+      "detected_epoch": 1796385582.193562,
+      "detected_at": "2026-12-04T11:59:42.193562+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
