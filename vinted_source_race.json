@@ -4286,6 +4286,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11085866975": {
+      "id": "11085866975",
+      "title": "Xbox controller charger, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796403816.951638,
+      "detected_at": "2026-12-04T17:03:36.951638+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-04T17:03:36.951638+00:00"
+    },
+    "11085970618": {
+      "id": "11085970618",
+      "title": "Xbox Controller LED Light and Xbox Door Hanger, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796404437.470614,
+      "detected_at": "2026-12-04T17:13:57.470614+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
