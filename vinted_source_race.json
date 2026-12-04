@@ -4304,6 +4304,15 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11086958276": {
+      "id": "11086958276",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796409153.944139,
+      "detected_at": "2026-12-04T18:32:33.944139+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-04T18:32:33.944139+00:00"
     }
   }
 }
