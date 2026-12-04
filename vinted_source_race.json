@@ -4205,6 +4205,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-04T13:41:03.149361+00:00"
+    },
+    "11083828225": {
+      "id": "11083828225",
+      "title": "Xbox series S/X / xbox one controller, brand: Xbox, condition: Good, 1.00 £, 1.75 £",
+      "detected_epoch": 1796393634.7260745,
+      "detected_at": "2026-12-04T14:13:54.726074+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11083893276": {
+      "id": "11083893276",
+      "title": "Costom xbox one controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
+      "detected_epoch": 1796393882.040802,
+      "detected_at": "2026-12-04T14:18:02.040802+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-04T14:18:02.040802+00:00"
     }
   }
 }
