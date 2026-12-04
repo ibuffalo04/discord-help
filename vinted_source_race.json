@@ -4313,6 +4313,69 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-04T18:32:33.944139+00:00"
+    },
+    "11087319447": {
+      "id": "11087319447",
+      "title": "White Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796411022.4860384,
+      "detected_at": "2026-12-04T19:03:42.486038+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11087431452": {
+      "id": "11087431452",
+      "title": "Black Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796411510.4105084,
+      "detected_at": "2026-12-04T19:11:50.410508+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-04T19:11:50.410508+00:00"
+    },
+    "11087448365": {
+      "id": "11087448365",
+      "title": "Black Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796411632.3297095,
+      "detected_at": "2026-12-04T19:13:52.329710+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11087502874": {
+      "id": "11087502874",
+      "title": "Xbox word art, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
+      "detected_epoch": 1796411873.8997757,
+      "detected_at": "2026-12-04T19:17:53.899776+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-04T19:17:53.899776+00:00"
+    },
+    "11087514381": {
+      "id": "11087514381",
+      "title": "Xbox/PlayStation word art, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
+      "detected_epoch": 1796411995.4215217,
+      "detected_at": "2026-12-04T19:19:55.421522+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11087704125": {
+      "id": "11087704125",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796412864.6860766,
+      "detected_at": "2026-12-04T19:34:24.686077+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-04T19:34:24.686077+00:00"
+    },
+    "11087697024": {
+      "id": "11087697024",
+      "title": "Xbox Wellies, brand: Xbox, condition: New without tags, size: 4 junior | EU 37, 3.00 £, 3.54 £",
+      "detected_epoch": 1796412866.3956108,
+      "detected_at": "2026-12-04T19:34:26.395611+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-04T19:34:26.395611+00:00"
     }
   }
 }
