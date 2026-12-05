@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "10979609386": {
-      "id": "10979609386",
-      "title": "Venom Xbox One Rechargeable Battery Pack (Tested & Working), Brand: Venom, Condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1795706530.610441,
-      "detected_at": "2026-11-26T15:22:10.610441+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-26T15:22:10.610441+00:00"
-    },
-    "10979842312": {
-      "id": "10979842312",
-      "title": "Xbox controller, Brand: Xbox, Condition: Good, 13.00 £, 14.35 £",
-      "detected_epoch": 1795707958.4099479,
-      "detected_at": "2026-11-26T15:45:58.409948+00:00",
-      "vinted_uploaded_display": "5 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "10979974333": {
-      "id": "10979974333",
-      "title": "NEW Xbox 3D LED gaming night light RGB colour changing lamp remote control USB battery powered, Brand: Xbox, Condition: New without tags, 9.99 £, 11.19 £",
-      "detected_epoch": 1795708330.0323994,
-      "detected_at": "2026-11-26T15:52:10.032399+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-26T15:52:10.032399+00:00"
-    },
-    "10979997906": {
-      "id": "10979997906",
-      "title": "X box 1S controller, Brand: Xbox, Condition: Very good, 11.00 £, 12.25 £",
-      "detected_epoch": 1795708450.7907612,
-      "detected_at": "2026-11-26T15:54:10.790761+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-26T15:54:10.790761+00:00"
-    },
     "10979974787": {
       "id": "10979974787",
       "title": "Xbox controller, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
@@ -4475,6 +4439,69 @@
       "vinted_uploaded_display": "26 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11092457229": {
+      "id": "11092457229",
+      "title": "Xbox one controller anti slip thumb stick grips, brand: Xbox, condition: New without tags, 2.50 £, 3.33 £",
+      "detected_epoch": 1796467788.3117564,
+      "detected_at": "2026-12-05T10:49:48.311756+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11085604226": {
+      "id": "11085604226",
+      "title": "Xbox controller, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
+      "detected_epoch": 1796467789.7706501,
+      "detected_at": "2026-12-05T10:49:49.770650+00:00",
+      "vinted_uploaded_display": "18 hours ago",
+      "approx_age_seconds": 64800,
+      "approx_listed_at": "2026-12-04T16:49:49.770650+00:00"
+    },
+    "11079689443": {
+      "id": "11079689443",
+      "title": "Official Xbox Navy & Neon Green Controller Snapback Cap (Size M), brand: Xbox, condition: Good, size: M, 1.03 £, 1.78 £",
+      "detected_epoch": 1796467790.8583105,
+      "detected_at": "2026-12-05T10:49:50.858310+00:00",
+      "vinted_uploaded_display": "a day ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11091579729": {
+      "id": "11091579729",
+      "title": "Mini Xbox controller fpr for the elf, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1796467791.7173944,
+      "detected_at": "2026-12-05T10:49:51.717394+00:00",
+      "vinted_uploaded_display": "4 hours ago",
+      "approx_age_seconds": 14400,
+      "approx_listed_at": "2026-12-05T06:49:51.717394+00:00"
+    },
+    "11093784391": {
+      "id": "11093784391",
+      "title": "Offical xbox remote, brand: Xbox, condition: Very good, 3.00 £, 3.85 £",
+      "detected_epoch": 1796469651.3740325,
+      "detected_at": "2026-12-05T11:20:51.374032+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11094076442": {
+      "id": "11094076442",
+      "title": "Box Only - Xbox elite controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796471010.4917336,
+      "detected_at": "2026-12-05T11:43:30.491734+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-05T11:43:30.491734+00:00"
+    },
+    "11094081261": {
+      "id": "11094081261",
+      "title": "Brand New Xbox Dual Controller Charger – White, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1796471011.6794136,
+      "detected_at": "2026-12-05T11:43:31.679414+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-05T11:43:31.679414+00:00"
     }
   }
 }
