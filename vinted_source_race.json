@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "10957946279": {
-      "id": "10957946279",
-      "title": "a xbox controller, Brand: Xbox, Condition: Good, 13.00 £, 14.35 £",
-      "detected_epoch": 1795711681.3578331,
-      "detected_at": "2026-11-26T16:48:01.357833+00:00",
-      "vinted_uploaded_display": "a day ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "10980703366": {
-      "id": "10980703366",
-      "title": "Xbox controller, Brand: Xbox, Condition: Good, 12.99 £, 14.34 £",
-      "detected_epoch": 1795711926.8835466,
-      "detected_at": "2026-11-26T16:52:06.883547+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-26T16:52:06.883547+00:00"
-    },
-    "10980767151": {
-      "id": "10980767151",
-      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1795712297.6266775,
-      "detected_at": "2026-11-26T16:58:17.626678+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "10980809213": {
-      "id": "10980809213",
-      "title": "Wireless Game Controller For Xbox One ,Xbox Seris S ,Xbox Series X Console, Condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1795712418.3900511,
-      "detected_at": "2026-11-26T17:00:18.390051+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-26T17:00:18.390051+00:00"
-    },
     "10981032939": {
       "id": "10981032939",
       "title": "N-1 Xbox One Compatible Gaming Controller –m, Brand: Xbox, Condition: New without tags, 12.99 £, 14.34 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "11 hours ago",
       "approx_age_seconds": 39600,
       "approx_listed_at": "2026-12-05T01:38:55.752155+00:00"
+    },
+    "11095168159": {
+      "id": "11095168159",
+      "title": "Battery charger for XBOX Controller (model X500), brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1796476195.1388814,
+      "detected_at": "2026-12-05T13:09:55.138881+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11095218286": {
+      "id": "11095218286",
+      "title": "3 Faulty Xbox Controllers, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1796476321.4479005,
+      "detected_at": "2026-12-05T13:12:01.447901+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-05T13:12:01.447901+00:00"
+    },
+    "11095241614": {
+      "id": "11095241614",
+      "title": "Mini controller for the elf - Xbox (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1796476446.9130754,
+      "detected_at": "2026-12-05T13:14:06.913075+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-05T13:14:06.913075+00:00"
+    },
+    "11095384715": {
+      "id": "11095384715",
+      "title": "Xbox series x controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1796477067.186359,
+      "detected_at": "2026-12-05T13:24:27.186359+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-05T13:24:27.186359+00:00"
     }
   }
 }
