@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11005742137": {
-      "id": "11005742137",
-      "title": "Xbox series one controller, Brand: Xbox, Condition: Good, 11.00 £, 12.25 £",
-      "detected_epoch": 1795888203.1766717,
-      "detected_at": "2026-11-28T17:50:03.176672+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11005961303": {
-      "id": "11005961303",
-      "title": "Xbox Tom Clancy's Ghost Recon Wildlands and Xbox Controller, Condition: Good, 9.00 £, 10.15 £",
-      "detected_epoch": 1795889094.6931186,
-      "detected_at": "2026-11-28T18:04:54.693119+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11006070526": {
-      "id": "11006070526",
-      "title": "Xbox one controller rechargeable battery with cables, Brand: Xbox, Condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1795889486.7881472,
-      "detected_at": "2026-11-28T18:11:26.788147+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-28T18:11:26.788147+00:00"
-    },
     "11006391051": {
       "id": "11006391051",
       "title": "Xbox one s controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-06T20:36:46.448187+00:00"
+    },
+    "11117036517": {
+      "id": "11117036517",
+      "title": "Xbox one controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796591536.2588835,
+      "detected_at": "2026-12-06T21:12:16.258883+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11117057168": {
+      "id": "11117057168",
+      "title": "10m Braided 3.5mm TRRS Audio & Mic Extension Cable Male to Female– PS4 / Xbox / PC, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796591661.899194,
+      "detected_at": "2026-12-06T21:14:21.899194+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11117111844": {
+      "id": "11117111844",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796591799.5528786,
+      "detected_at": "2026-12-06T21:16:39.552879+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-06T21:16:39.552879+00:00"
     }
   }
 }
