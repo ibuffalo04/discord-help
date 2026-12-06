@@ -3,69 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "10994282783": {
-      "id": "10994282783",
-      "title": "Camo Xbox  controller, Brand: Microsoft, Condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1795811289.5517585,
-      "detected_at": "2026-11-27T20:28:09.551759+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-27T20:28:09.551759+00:00"
-    },
-    "10995170696": {
-      "id": "10995170696",
-      "title": "Microsoft SideWinder USB Flight Stick Joystick X05-92626 Retro PC Gaming Controller, Brand: Microsoft, Condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1795816897.1567752,
-      "detected_at": "2026-11-27T22:01:37.156775+00:00",
-      "vinted_uploaded_display": "14 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "10995098775": {
-      "id": "10995098775",
-      "title": "Xbox keyboard, Brand: Amazon, Condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1795816897.8462074,
-      "detected_at": "2026-11-27T22:01:37.846207+00:00",
-      "vinted_uploaded_display": "21 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "10994635410": {
-      "id": "10994635410",
-      "title": "Microsoft Xbox Official Lotus Gamester Controller Steering Wheel, Condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1795816898.914482,
-      "detected_at": "2026-11-27T22:01:38.914482+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "10984929040": {
-      "id": "10984929040",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1795819296.3648202,
-      "detected_at": "2026-11-27T22:41:36.364820+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-27T22:41:36.364820+00:00"
-    },
-    "10995666244": {
-      "id": "10995666244",
-      "title": "Xbox Style LED Acrylic Desk Light | RGB Colour Changing |, Condition: Very good, 7.50 £, 8.58 £",
-      "detected_epoch": 1795819545.047385,
-      "detected_at": "2026-11-27T22:45:45.047385+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "10996421169": {
-      "id": "10996421169",
-      "title": "Xbox controller, Brand: Xbox, Condition: Good, 11.00 £, 12.25 £",
-      "detected_epoch": 1795838226.6483865,
-      "detected_at": "2026-11-28T03:57:06.648386+00:00",
-      "vinted_uploaded_display": "3 hours ago",
-      "approx_age_seconds": 10800,
-      "approx_listed_at": "2026-11-28T00:57:06.648386+00:00"
-    },
     "10995896449": {
       "id": "10995896449",
       "title": "Xbox remote, Brand: Microsoft, Condition: Very good, 5.00 £, 5.95 £",
@@ -4502,6 +4439,69 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11109797343": {
+      "id": "11109797343",
+      "title": "Xbox controller battery packs x 4, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1796566181.4759045,
+      "detected_at": "2026-12-06T14:09:41.475904+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-06T14:09:41.475904+00:00"
+    },
+    "11109813514": {
+      "id": "11109813514",
+      "title": "UFC 5 Xbox Series X, condition: New without tags, 5.00 £, 5.95 £",
+      "detected_epoch": 1796566302.1012619,
+      "detected_at": "2026-12-06T14:11:42.101262+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11110236660": {
+      "id": "11110236660",
+      "title": "Control for Xbox One, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796567785.1917112,
+      "detected_at": "2026-12-06T14:36:25.191711+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11110599032": {
+      "id": "11110599032",
+      "title": "Xbox gaming controller, brand: Xbox, condition: Very good, 11.00 £, 12.25 £",
+      "detected_epoch": 1796569037.3990953,
+      "detected_at": "2026-12-06T14:57:17.399095+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11110646317": {
+      "id": "11110646317",
+      "title": "Xbox series 1s controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1796569163.236915,
+      "detected_at": "2026-12-06T14:59:23.236915+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-06T14:59:23.236915+00:00"
+    },
+    "11110679420": {
+      "id": "11110679420",
+      "title": "Xbox series 1s controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796569287.770851,
+      "detected_at": "2026-12-06T15:01:27.770851+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-06T15:01:27.770851+00:00"
+    },
+    "11110721924": {
+      "id": "11110721924",
+      "title": "Console and controller brackets, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796569412.2005801,
+      "detected_at": "2026-12-06T15:03:32.200580+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-06T15:03:32.200580+00:00"
     }
   }
 }
