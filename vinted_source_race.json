@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11009060196": {
-      "id": "11009060196",
-      "title": "Mini Xbox controller (elf not included) please see all my other elf items for sale in, Brand: Elf On The Shelf, Condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1795905641.9411118,
-      "detected_at": "2026-11-28T22:40:41.941112+00:00",
-      "vinted_uploaded_display": "40 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11009537576": {
-      "id": "11009537576",
-      "title": "x box controller, Brand: Xbox, Condition: New without tags, 7.00 £, 8.05 £",
-      "detected_epoch": 1795906396.8159595,
-      "detected_at": "2026-11-28T22:53:16.815959+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11009639145": {
       "id": "11009639145",
       "title": "Xbox Controller, Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11124684301": {
+      "id": "11124684301",
+      "title": "Xbox controller fpr elf (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1796653366.3880582,
+      "detected_at": "2026-12-07T14:22:46.388058+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11124886262": {
+      "id": "11124886262",
+      "title": "Xbox charger kit, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1796654240.685863,
+      "detected_at": "2026-12-07T14:37:20.685863+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-07T14:37:20.685863+00:00"
     }
   }
 }
