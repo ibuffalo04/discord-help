@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11008448529": {
-      "id": "11008448529",
-      "title": "Controller, Brand: Xbox, Condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1795900010.6108685,
-      "detected_at": "2026-11-28T21:06:50.610868+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-28T21:06:50.610868+00:00"
-    },
     "11008507964": {
       "id": "11008507964",
       "title": "Xbox Controller Rechargable Batteries USB-C, Condition: Very good, 12.00 £, 13.30 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11119538560": {
+      "id": "11119538560",
+      "title": "Xbox controller, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
+      "detected_epoch": 1796609487.0208178,
+      "detected_at": "2026-12-07T02:11:27.020818+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-07T02:11:27.020818+00:00"
     }
   }
 }
