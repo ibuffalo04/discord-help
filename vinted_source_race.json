@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11008236443": {
-      "id": "11008236443",
-      "title": "Xbox one controller spair/repair, Brand: Xbox, Condition: Good, 3.50 £, 4.38 £",
-      "detected_epoch": 1795899512.0165422,
-      "detected_at": "2026-11-28T20:58:32.016542+00:00",
-      "vinted_uploaded_display": "9 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11008295049": {
-      "id": "11008295049",
-      "title": "Xbox controllers, Brand: Nintendo, Condition: Good, 1.00 £, 1.75 £",
-      "detected_epoch": 1795899512.7602246,
-      "detected_at": "2026-11-28T20:58:32.760225+00:00",
-      "vinted_uploaded_display": "4 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11008022885": {
-      "id": "11008022885",
-      "title": "Just a little Xbox controller for the elf (elf notninc) please see all my other elf items, Brand: Elf On The Shelf, Condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1795899513.4641628,
-      "detected_at": "2026-11-28T20:58:33.464163+00:00",
-      "vinted_uploaded_display": "25 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11007462929": {
-      "id": "11007462929",
-      "title": "Wireless xbox controller, Brand: Xbox, Condition: Very good, 13.00 £, 14.35 £",
-      "detected_epoch": 1795899514.2873292,
-      "detected_at": "2026-11-28T20:58:34.287329+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11007226746": {
       "id": "11007226746",
       "title": "Original xbox control, Condition: Good, 10.00 £, 11.20 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-06T22:58:50.475169+00:00"
+    },
+    "11118664921": {
+      "id": "11118664921",
+      "title": "Black xbox controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796600912.1615415,
+      "detected_at": "2026-12-06T23:48:32.161541+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11118689848": {
+      "id": "11118689848",
+      "title": "Strike pack dominator Xbox, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796601037.8096411,
+      "detected_at": "2026-12-06T23:50:37.809641+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-06T23:50:37.809641+00:00"
+    },
+    "11118701411": {
+      "id": "11118701411",
+      "title": "Xbox series S controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1796601163.400137,
+      "detected_at": "2026-12-06T23:52:43.400137+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-06T23:52:43.400137+00:00"
+    },
+    "11118802326": {
+      "id": "11118802326",
+      "title": "Xbox series x controller read description, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1796602031.775219,
+      "detected_at": "2026-12-07T00:07:11.775219+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-07T00:07:11.775219+00:00"
     }
   }
 }
