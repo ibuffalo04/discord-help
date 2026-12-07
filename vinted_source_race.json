@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11015389132": {
-      "id": "11015389132",
-      "title": "Xbox Controller Batteries, Brand: Xbox, Condition: Very good, 6.99 £, 8.04 £",
-      "detected_epoch": 1795954757.9993677,
-      "detected_at": "2026-11-29T12:19:17.999368+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T12:19:17.999368+00:00"
-    },
-    "11015488890": {
-      "id": "11015488890",
-      "title": "Elf game controller Xbox, Brand: Elf On The Shelf, Condition: New without tags, 3.50 £, 4.38 £",
-      "detected_epoch": 1795955133.0097766,
-      "detected_at": "2026-11-29T12:25:33.009777+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11015537929": {
       "id": "11015537929",
       "title": "Black Xbox controller, Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-07T18:49:44.537640+00:00"
+    },
+    "11128690977": {
+      "id": "11128690977",
+      "title": "Xbox Control pad, brand: Xbox, condition: Satisfactory, 7.00 £, 8.05 £",
+      "detected_epoch": 1796670743.8947108,
+      "detected_at": "2026-12-07T19:12:23.894711+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11128779777": {
+      "id": "11128779777",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
+      "detected_epoch": 1796671125.7351913,
+      "detected_at": "2026-12-07T19:18:45.735191+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
