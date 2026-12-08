@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11015927238": {
-      "id": "11015927238",
-      "title": "xbox controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1795956625.9508655,
-      "detected_at": "2026-11-29T12:50:25.950866+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T12:50:25.950866+00:00"
-    },
-    "11015932126": {
-      "id": "11015932126",
-      "title": "Xbox controller, Brand: Xbox, Condition: Good, 7.00 £, 8.05 £",
-      "detected_epoch": 1795956746.7845063,
-      "detected_at": "2026-11-29T12:52:26.784506+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "10926565396": {
-      "id": "10926565396",
-      "title": "Venom Twin Rechargeable Battery Packs Xbox Series X/S & One, Brand: Venom, Condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1795957129.346599,
-      "detected_at": "2026-11-29T12:58:49.346599+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11016500755": {
-      "id": "11016500755",
-      "title": "XBOX black green fleece hooded dressing gown 11-13, Brand: Peacocks, Condition: Very good, Size: 13 years / 158 cm, 2.00 £, 2.46 £",
-      "detected_epoch": 1795958612.917449,
-      "detected_at": "2026-11-29T13:23:32.917449+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T13:23:32.917449+00:00"
-    },
-    "11016566376": {
-      "id": "11016566376",
-      "title": "Xbox Controller, Brand: Xbox, Condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1795958856.1869256,
-      "detected_at": "2026-11-29T13:27:36.186926+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T13:27:36.186926+00:00"
-    },
     "11016658456": {
       "id": "11016658456",
       "title": "Xbox scene it game controllers, Brand: Xbox, Condition: Good, 8.00 £, 9.10 £",
@@ -4499,6 +4454,51 @@
       "title": "Xbox controller, brand: Microsoft, condition: Very good, 7.00 £, 8.05 £",
       "detected_epoch": 1796676255.5877297,
       "detected_at": "2026-12-07T20:44:15.587730+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11131351871": {
+      "id": "11131351871",
+      "title": "xbox one controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796695831.4624512,
+      "detected_at": "2026-12-08T02:10:31.462451+00:00",
+      "vinted_uploaded_display": "3 hours ago",
+      "approx_age_seconds": 10800,
+      "approx_listed_at": "2026-12-07T23:10:31.462451+00:00"
+    },
+    "11131821750": {
+      "id": "11131821750",
+      "title": "Elf gaming controller xbox (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1796695832.6148837,
+      "detected_at": "2026-12-08T02:10:32.614884+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2026-12-08T00:10:32.614884+00:00"
+    },
+    "11130546770": {
+      "id": "11130546770",
+      "title": "Venom Twin Rechargeable Battery Packs for Xbox Series X/S & Xbox One - Black - Brand New, brand: Venom, condition: New without tags, 8.00 £, 9.10 £",
+      "detected_epoch": 1796695833.7545207,
+      "detected_at": "2026-12-08T02:10:33.754521+00:00",
+      "vinted_uploaded_display": "4 hours ago",
+      "approx_age_seconds": 14400,
+      "approx_listed_at": "2026-12-07T22:10:33.754521+00:00"
+    },
+    "11130528409": {
+      "id": "11130528409",
+      "title": "Venom Twin Rechargeable Battery Packs for Xbox Series X/S & Xbox One - White - Brand New, brand: Venom, condition: New without tags, 8.00 £, 9.10 £",
+      "detected_epoch": 1796695834.527838,
+      "detected_at": "2026-12-08T02:10:34.527838+00:00",
+      "vinted_uploaded_display": "4 hours ago",
+      "approx_age_seconds": 14400,
+      "approx_listed_at": "2026-12-07T22:10:34.527838+00:00"
+    },
+    "11132746478": {
+      "id": "11132746478",
+      "title": "Elf Xbox controller, brand: Elf On The Shelf, condition: New without tags, 3.50 £, 4.38 £",
+      "detected_epoch": 1796697841.7490256,
+      "detected_at": "2026-12-08T02:44:01.749026+00:00",
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
