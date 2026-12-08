@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11019833013": {
-      "id": "11019833013",
-      "title": "Red camo xbox/pc gaming controller., Brand: PowerA, Condition: Good, 2.00 £, 2.80 £",
-      "detected_epoch": 1795969084.162614,
-      "detected_at": "2026-11-29T16:18:04.162614+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11020623097": {
-      "id": "11020623097",
-      "title": "xbox series S/X controller, Brand: Xbox, Condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1795971454.0202394,
-      "detected_at": "2026-11-29T16:57:34.020239+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11020633116": {
-      "id": "11020633116",
-      "title": "Numskull PS4/PS5/Xbox Star Trek Gaming Accessory Locker - Blue, Brand: Star Trek, Condition: Very good, 12.50 £, 13.83 £",
-      "detected_epoch": 1795971455.1514347,
-      "detected_at": "2026-11-29T16:57:35.151435+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T16:57:35.151435+00:00"
-    },
     "11021050623": {
       "id": "11021050623",
       "title": "Xbox one controller, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-08T12:36:16.026609+00:00"
+    },
+    "11138706209": {
+      "id": "11138706209",
+      "title": "Xbox remote, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1796743579.3827522,
+      "detected_at": "2026-12-08T15:26:19.382752+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-08T15:26:19.382752+00:00"
+    },
+    "11138754683": {
+      "id": "11138754683",
+      "title": "Xbox remote, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
+      "detected_epoch": 1796743824.0211225,
+      "detected_at": "2026-12-08T15:30:24.021122+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11138999118": {
+      "id": "11138999118",
+      "title": "Xbox Elite Series 2 White Box Only, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1796744957.5707548,
+      "detected_at": "2026-12-08T15:49:17.570755+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
