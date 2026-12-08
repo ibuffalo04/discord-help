@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11024328894": {
-      "id": "11024328894",
-      "title": "Xbox wireless controller charging doc, series X/S, Xbox one, Brand: otvo, Condition: Very good, 12.00 £, 13.30 £",
-      "detected_epoch": 1795983277.2805398,
-      "detected_at": "2026-11-29T20:14:37.280540+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11024478453": {
-      "id": "11024478453",
-      "title": "Guitar Hero Live - Xbox One, Condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1795983761.1826112,
-      "detected_at": "2026-11-29T20:22:41.182611+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11024997145": {
-      "id": "11024997145",
-      "title": "Xbox battery pack charger, Brand: Xbox, Condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1795985614.8211584,
-      "detected_at": "2026-11-29T20:53:34.821158+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11025242888": {
-      "id": "11025242888",
-      "title": "Xbox controller (with rechargeable battery), Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
-      "detected_epoch": 1795986493.186185,
-      "detected_at": "2026-11-29T21:08:13.186185+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T21:08:13.186185+00:00"
-    },
-    "11025427510": {
-      "id": "11025427510",
-      "title": "5 x Xbox Series S / X Controller Modules, Brand: Xbox, Condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1795987236.607397,
-      "detected_at": "2026-11-29T21:20:36.607397+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T21:20:36.607397+00:00"
-    },
     "11025494372": {
       "id": "11025494372",
       "title": "Xbox controller, Brand: Xbox, Condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-08T20:24:07.616691+00:00"
+    },
+    "11143296522": {
+      "id": "11143296522",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1796763065.6049366,
+      "detected_at": "2026-12-08T20:51:05.604937+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11143464685": {
+      "id": "11143464685",
+      "title": "Xbox One Controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1796763807.6279643,
+      "detected_at": "2026-12-08T21:03:27.627964+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11143486928": {
+      "id": "11143486928",
+      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1796763929.4355655,
+      "detected_at": "2026-12-08T21:05:29.435565+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11143639117": {
+      "id": "11143639117",
+      "title": "Xbox remotes, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1796764664.6191735,
+      "detected_at": "2026-12-08T21:17:44.619174+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11143791100": {
+      "id": "11143791100",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
+      "detected_epoch": 1796765409.5001943,
+      "detected_at": "2026-12-08T21:30:09.500194+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
