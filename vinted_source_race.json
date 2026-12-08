@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11019035808": {
-      "id": "11019035808",
-      "title": "Xbox controller light, Brand: Xbox, Condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1795966592.0184617,
-      "detected_at": "2026-11-29T15:36:32.018462+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11019586350": {
-      "id": "11019586350",
-      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 7.00 £, 8.05 £",
-      "detected_epoch": 1795968213.4769025,
-      "detected_at": "2026-11-29T16:03:33.476902+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T16:03:33.476902+00:00"
-    },
-    "11019664812": {
-      "id": "11019664812",
-      "title": "Small xbox controller for the elf (elf not incl ) please see all my other elf items for sale, Brand: Elf On The Shelf, Condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1795968457.658787,
-      "detected_at": "2026-11-29T16:07:37.658787+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-29T16:07:37.658787+00:00"
-    },
     "11019833013": {
       "id": "11019833013",
       "title": "Red camo xbox/pc gaming controller., Brand: PowerA, Condition: Good, 2.00 £, 2.80 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11136451050": {
+      "id": "11136451050",
+      "title": "Xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796732883.0453353,
+      "detected_at": "2026-12-08T12:28:03.045335+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-08T12:28:03.045335+00:00"
+    },
+    "11136532637": {
+      "id": "11136532637",
+      "title": "xbox series x/s controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
+      "detected_epoch": 1796733254.9655855,
+      "detected_at": "2026-12-08T12:34:14.965585+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-08T12:34:14.965585+00:00"
+    },
+    "11136552698": {
+      "id": "11136552698",
+      "title": "Xbox controller charger, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796733376.0266092,
+      "detected_at": "2026-12-08T12:36:16.026609+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-08T12:36:16.026609+00:00"
     }
   }
 }
