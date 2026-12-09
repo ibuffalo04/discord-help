@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11031792093": {
-      "id": "11031792093",
-      "title": "XBox controller empty box, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796042018.0765762,
-      "detected_at": "2026-11-30T12:33:38.076576+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11034025950": {
-      "id": "11034025950",
-      "title": "Controller charger Xbox, Brand: Xbox, Condition: New without tags, 8.00 £, 9.10 £",
-      "detected_epoch": 1796052707.5915735,
-      "detected_at": "2026-11-30T15:31:47.591573+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11033861619": {
-      "id": "11033861619",
-      "title": "Official x box controller, Brand: Xbox, Condition: Very good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796052708.3149068,
-      "detected_at": "2026-11-30T15:31:48.314907+00:00",
-      "vinted_uploaded_display": "15 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11033893219": {
-      "id": "11033893219",
-      "title": "X box controller battery, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796052709.1563084,
-      "detected_at": "2026-11-30T15:31:49.156308+00:00",
-      "vinted_uploaded_display": "12 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11033837025": {
       "id": "11033837025",
       "title": "Xbox controller, Condition: Very good, 11.00 £, 12.25 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-09T01:40:04.430148+00:00"
+    },
+    "11122972487": {
+      "id": "11122972487",
+      "title": "Microsoft SideWinder Plug and Play USB Game Pad Controller - Boxed Retro PC, brand: Microsoft, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796806804.921871,
+      "detected_at": "2026-12-09T09:00:04.921871+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11146973995": {
+      "id": "11146973995",
+      "title": "Resident Evil Umbrella Thumbstick Grip Caps Pair Black/Red/White Xbox PS4 PS5, brand: Resident Evil, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1796806805.8211489,
+      "detected_at": "2026-12-09T09:00:05.821149+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11145798573": {
+      "id": "11145798573",
+      "title": "Xbox series s controller box only, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796806806.486984,
+      "detected_at": "2026-12-09T09:00:06.486984+00:00",
+      "vinted_uploaded_display": "6 hours ago",
+      "approx_age_seconds": 21600,
+      "approx_listed_at": "2026-12-09T03:00:06.486984+00:00"
+    },
+    "11147750989": {
+      "id": "11147750989",
+      "title": "Xbox controller, brand: Xbox, condition: New without tags, 13.00 £, 14.35 £",
+      "detected_epoch": 1796810020.367139,
+      "detected_at": "2026-12-09T09:53:40.367139+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
