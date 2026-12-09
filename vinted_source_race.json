@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11034500972": {
-      "id": "11034500972",
-      "title": "Xbox controller cuff links, Brand: Xbox, Condition: New without tags, 6.00 £, 7.00 £",
-      "detected_epoch": 1796054798.9465394,
-      "detected_at": "2026-11-30T16:06:38.946539+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11035186628": {
-      "id": "11035186628",
-      "title": "xbox controller, Brand: Xbox, Condition: Very good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796057756.6162667,
-      "detected_at": "2026-11-30T16:55:56.616267+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-30T16:55:56.616267+00:00"
-    },
-    "11035547896": {
-      "id": "11035547896",
-      "title": "Miscellaneous consoles bits PlayStation Xbox, Brand: Sony, Condition: Good, 6.50 £, 7.53 £",
-      "detected_epoch": 1796059477.035979,
-      "detected_at": "2026-11-30T17:24:37.035979+00:00",
-      "vinted_uploaded_display": "3 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11030891194": {
-      "id": "11030891194",
-      "title": "Controller Mount Bundle Set with rechargeable Xbox Battery (Controller not included), Brand: Venom, Condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796059965.9319463,
-      "detected_at": "2026-11-30T17:32:45.931946+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-30T17:32:45.931946+00:00"
-    },
-    "11035817696": {
-      "id": "11035817696",
-      "title": "Xbox controllers, Brand: Xbox, Condition: Good, 12.00 £, 13.30 £",
-      "detected_epoch": 1796060469.0518146,
-      "detected_at": "2026-11-30T17:41:09.051815+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11035923096": {
       "id": "11035923096",
       "title": "X box controller, Brand: Xbox, Condition: Very good, 9.00 £, 10.15 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11150148233": {
+      "id": "11150148233",
+      "title": "Musical Xbox remote control, brand: Fisher Price, condition: Very good, size: 9-12 months / 74 cm, 2.50 £, 3.00 £",
+      "detected_epoch": 1796823464.12488,
+      "detected_at": "2026-12-09T13:37:44.124880+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11150209113": {
+      "id": "11150209113",
+      "title": "XboxOne Assassins Creed Syndicate Special edition, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796823711.4208806,
+      "detected_at": "2026-12-09T13:41:51.420881+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T13:41:51.420881+00:00"
+    },
+    "11150353745": {
+      "id": "11150353745",
+      "title": "Black Xbox controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1796824453.7814121,
+      "detected_at": "2026-12-09T13:54:13.781412+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T13:54:13.781412+00:00"
+    },
+    "11150593192": {
+      "id": "11150593192",
+      "title": "Vice city Xbox controller face plate, condition: New without tags, 4.00 £, 4.90 £",
+      "detected_epoch": 1796825560.094391,
+      "detected_at": "2026-12-09T14:12:40.094391+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T14:12:40.094391+00:00"
+    },
+    "11150725750": {
+      "id": "11150725750",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796826177.008431,
+      "detected_at": "2026-12-09T14:22:57.008431+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T14:22:57.008431+00:00"
     }
   }
 }
