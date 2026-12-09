@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11039108802": {
-      "id": "11039108802",
-      "title": "Xbox one controller, Brand: Xbox, Condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1796074239.2534053,
-      "detected_at": "2026-11-30T21:30:39.253405+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-30T21:30:39.253405+00:00"
-    },
-    "11039238604": {
-      "id": "11039238604",
-      "title": "2 xbox controllers with missing joysticks, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796074981.925084,
-      "detected_at": "2026-11-30T21:43:01.925084+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11039266491": {
-      "id": "11039266491",
-      "title": "Suf instinct joysticks for Xbox controller, Brand: Scuf, Condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796075107.5743077,
-      "detected_at": "2026-11-30T21:45:07.574308+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-30T21:45:07.574308+00:00"
-    },
-    "11039342723": {
-      "id": "11039342723",
-      "title": "Xbox one controller, Brand: Xbox, Condition: Satisfactory, 8.00 £, 9.10 £",
-      "detected_epoch": 1796075483.9802113,
-      "detected_at": "2026-11-30T21:51:23.980211+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-30T21:51:23.980211+00:00"
-    },
-    "11040974748": {
-      "id": "11040974748",
-      "title": "Xbox one controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796091691.5390959,
-      "detected_at": "2026-12-01T02:21:31.539096+00:00",
-      "vinted_uploaded_display": "35 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11040416126": {
       "id": "11040416126",
       "title": "Microsoft SideWinder Game Pad PC gameport controller, Brand: Microsoft, Condition: Good, 10.00 £, 11.20 £",
@@ -4500,6 +4455,51 @@
       "detected_epoch": 1796842519.1050954,
       "detected_at": "2026-12-09T18:55:19.105095+00:00",
       "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11154700353": {
+      "id": "11154700353",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796843885.3235755,
+      "detected_at": "2026-12-09T19:18:05.323575+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T19:18:05.323575+00:00"
+    },
+    "11154676960": {
+      "id": "11154676960",
+      "title": "XBOX Controller, brand: Xbox, condition: Satisfactory, 6.00 £, 7.00 £",
+      "detected_epoch": 1796843886.166623,
+      "detected_at": "2026-12-09T19:18:06.166623+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11154866594": {
+      "id": "11154866594",
+      "title": "X box one battery, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796844610.4120715,
+      "detected_at": "2026-12-09T19:30:10.412071+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T19:30:10.412071+00:00"
+    },
+    "11155011157": {
+      "id": "11155011157",
+      "title": "Original Xbox One controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796845227.6682668,
+      "detected_at": "2026-12-09T19:40:27.668267+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T19:40:27.668267+00:00"
+    },
+    "11154855597": {
+      "id": "11154855597",
+      "title": "Stealth rechargeable twin battary pack xbox, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1796845476.4163558,
+      "detected_at": "2026-12-09T19:44:36.416356+00:00",
+      "vinted_uploaded_display": "15 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
