@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11029736690": {
-      "id": "11029736690",
-      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
-      "detected_epoch": 1796030095.7190936,
-      "detected_at": "2026-11-30T09:14:55.719094+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11031055612": {
-      "id": "11031055612",
-      "title": "Controller for iPhone/ipad or iPod, Brand: Xbox, Condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1796039038.0733988,
-      "detected_at": "2026-11-30T11:43:58.073399+00:00",
-      "vinted_uploaded_display": "18 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11031435680": {
-      "id": "11031435680",
-      "title": "Xbox controller Charging station, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796040033.046347,
-      "detected_at": "2026-11-30T12:00:33.046347+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-11-30T12:00:33.046347+00:00"
-    },
     "11031792093": {
       "id": "11031792093",
       "title": "XBox controller empty box, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11144888397": {
+      "id": "11144888397",
+      "title": "Microsoft SideWinder Plug & Play USB PC Game Pad Controller Retro Gaming, brand: Microsoft, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796777287.2873614,
+      "detected_at": "2026-12-09T00:48:07.287361+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11145290237": {
+      "id": "11145290237",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796777534.2369998,
+      "detected_at": "2026-12-09T00:52:14.237000+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T00:52:14.237000+00:00"
+    },
+    "11145537915": {
+      "id": "11145537915",
+      "title": "Tiny little xbox controller for the elf (Elfs not included) please see all my other elf items, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1796780404.4301484,
+      "detected_at": "2026-12-09T01:40:04.430148+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T01:40:04.430148+00:00"
     }
   }
 }
