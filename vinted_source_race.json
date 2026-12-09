@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11040416126": {
-      "id": "11040416126",
-      "title": "Microsoft SideWinder Game Pad PC gameport controller, Brand: Microsoft, Condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796091692.304192,
-      "detected_at": "2026-12-01T02:21:32.304192+00:00",
-      "vinted_uploaded_display": "2 hours ago",
-      "approx_age_seconds": 7200,
-      "approx_listed_at": "2026-12-01T00:21:32.304192+00:00"
-    },
-    "11027645019": {
-      "id": "11027645019",
-      "title": "Xbox controler no lead, Brand: Xbox, Condition: Good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796091693.065814,
-      "detected_at": "2026-12-01T02:21:33.065814+00:00",
-      "vinted_uploaded_display": "a day ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11041421101": {
-      "id": "11041421101",
-      "title": "Xbox One Controller, Brand: Xbox, Condition: Satisfactory, 6.00 £, 7.00 £",
-      "detected_epoch": 1796094656.312472,
-      "detected_at": "2026-12-01T03:10:56.312472+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-01T03:10:56.312472+00:00"
-    },
     "11034491157": {
       "id": "11034491157",
       "title": "xbox controller, Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "15 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11155469975": {
+      "id": "11155469975",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796847340.6545177,
+      "detected_at": "2026-12-09T20:15:40.654518+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11155583011": {
+      "id": "11155583011",
+      "title": "Xbox One Controller (Read Description), brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796847831.53756,
+      "detected_at": "2026-12-09T20:23:51.537560+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11155841624": {
+      "id": "11155841624",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1796848925.16594,
+      "detected_at": "2026-12-09T20:42:05.165940+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T20:42:05.165940+00:00"
     }
   }
 }
