@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11033837025": {
-      "id": "11033837025",
-      "title": "Xbox controller, Condition: Very good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796052709.6968257,
-      "detected_at": "2026-11-30T15:31:49.696826+00:00",
-      "vinted_uploaded_display": "17 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11033493834": {
-      "id": "11033493834",
-      "title": "Stealth SXC10X Dual Rechargeable Battery Pack for XBOX, Brand: Stealth, Condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796052710.386073,
-      "detected_at": "2026-11-30T15:31:50.386073+00:00",
-      "vinted_uploaded_display": "43 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11033111695": {
-      "id": "11033111695",
-      "title": "Controller casing blue, Brand: Xbox, Condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1796052710.9292583,
-      "detected_at": "2026-11-30T15:31:50.929258+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11033082915": {
-      "id": "11033082915",
-      "title": "Controller casing black, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796052711.8475204,
-      "detected_at": "2026-11-30T15:31:51.847520+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11033055802": {
-      "id": "11033055802",
-      "title": "Controller casing white, Brand: Xbox, Condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1796052712.619719,
-      "detected_at": "2026-11-30T15:31:52.619719+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11033115297": {
       "id": "11033115297",
       "title": "XBox mini controller pad for th elf (elf not included) please see all my other elf items for sale, Brand: Elf On The Shelf, Condition: Very good, 2.50 £, 3.33 £",
@@ -4500,6 +4455,51 @@
       "detected_epoch": 1796810020.367139,
       "detected_at": "2026-12-09T09:53:40.367139+00:00",
       "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11148431337": {
+      "id": "11148431337",
+      "title": "Xbox controller, brand: wrap, condition: Satisfactory, 1.00 £, 1.75 £",
+      "detected_epoch": 1796814085.5979393,
+      "detected_at": "2026-12-09T11:01:25.597939+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11148463477": {
+      "id": "11148463477",
+      "title": "3d printed steering wheel for Xbox, brand: Xbox, condition: New without tags, 6.00 £, 7.00 £",
+      "detected_epoch": 1796814208.8243132,
+      "detected_at": "2026-12-09T11:03:28.824313+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T11:03:28.824313+00:00"
+    },
+    "11145078185": {
+      "id": "11145078185",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796814700.4922853,
+      "detected_at": "2026-12-09T11:11:40.492285+00:00",
+      "vinted_uploaded_display": "10 hours ago",
+      "approx_age_seconds": 36000,
+      "approx_listed_at": "2026-12-09T01:11:40.492285+00:00"
+    },
+    "11148567361": {
+      "id": "11148567361",
+      "title": "Xbox One Wireless Controller – Spares or Repairs, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796814822.5257385,
+      "detected_at": "2026-12-09T11:13:42.525738+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-09T11:13:42.525738+00:00"
+    },
+    "11148824311": {
+      "id": "11148824311",
+      "title": "Controllers, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796816414.1048682,
+      "detected_at": "2026-12-09T11:40:14.104868+00:00",
+      "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
