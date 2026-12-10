@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11049975228": {
-      "id": "11049975228",
-      "title": "Xbox Controller, Brand: Xbox, Condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796151405.9030266,
-      "detected_at": "2026-12-01T18:56:45.903027+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11050025151": {
-      "id": "11050025151",
-      "title": "Black Xbox controller, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796151527.9260774,
-      "detected_at": "2026-12-01T18:58:47.926077+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-01T18:58:47.926077+00:00"
-    },
-    "11050323292": {
-      "id": "11050323292",
-      "title": "Xbox controller box Box Only, Brand: Xbox, Condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796152868.5869691,
-      "detected_at": "2026-12-01T19:21:08.586969+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11050409488": {
-      "id": "11050409488",
-      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796153124.326782,
-      "detected_at": "2026-12-01T19:25:24.326782+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-01T19:25:24.326782+00:00"
-    },
     "11050601355": {
       "id": "11050601355",
       "title": "Xbox battery pack, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-10T20:10:19.774576+00:00"
+    },
+    "11167516269": {
+      "id": "11167516269",
+      "title": "Xbox one controller black, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1796933788.8447738,
+      "detected_at": "2026-12-10T20:16:28.844774+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11167546099": {
+      "id": "11167546099",
+      "title": "Genuine Xbox black faceplate, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796933913.2987294,
+      "detected_at": "2026-12-10T20:18:33.298729+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11167779673": {
+      "id": "11167779673",
+      "title": "Steam controller, brand: Microsoft, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796935028.5310585,
+      "detected_at": "2026-12-10T20:37:08.531059+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11167849653": {
+      "id": "11167849653",
+      "title": "xbox controller, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1796935403.6141148,
+      "detected_at": "2026-12-10T20:43:23.614115+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
