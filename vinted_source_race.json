@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11044456605": {
-      "id": "11044456605",
-      "title": "Xbox controller, Brand: Xbox, Condition: Good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796128556.8490589,
-      "detected_at": "2026-12-01T12:35:56.849059+00:00",
-      "vinted_uploaded_display": "44 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11045022126": {
-      "id": "11045022126",
-      "title": "Official Xbox Series S/X Shock Blue Controller ~ Faulty, Brand: Xbox, Condition: Satisfactory, 12.00 £, 13.30 £",
-      "detected_epoch": 1796129927.4320152,
-      "detected_at": "2026-12-01T12:58:47.432015+00:00",
-      "vinted_uploaded_display": "14 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11045057763": {
-      "id": "11045057763",
-      "title": "Xbox controller charger (no wire), Brand: Xbox, Condition: Very good, 7.00 £, 8.05 £",
-      "detected_epoch": 1796130047.702906,
-      "detected_at": "2026-12-01T13:00:47.702906+00:00",
-      "vinted_uploaded_display": "14 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11045059565": {
       "id": "11045059565",
       "title": "MOGA Xbox controller, Brand: moga, Condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11161614681": {
+      "id": "11161614681",
+      "title": "Xbox controller rechargeable batteries, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1796904668.0451865,
+      "detected_at": "2026-12-10T12:11:08.045187+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-10T12:11:08.045187+00:00"
+    },
+    "11161756760": {
+      "id": "11161756760",
+      "title": "X - box controller & 2 Games, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796905522.7572284,
+      "detected_at": "2026-12-10T12:25:22.757228+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-10T12:25:22.757228+00:00"
+    },
+    "11154125565": {
+      "id": "11154125565",
+      "title": "Golden Coloured Xbox Controller, brand: Xbox, condition: New without tags, 13.00 £, 14.35 £",
+      "detected_epoch": 1796906622.1918452,
+      "detected_at": "2026-12-10T12:43:42.191845+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-10T12:43:42.191845+00:00"
     }
   }
 }
