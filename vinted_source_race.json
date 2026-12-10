@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11034491157": {
-      "id": "11034491157",
-      "title": "xbox controller, Brand: Xbox, Condition: Very good, 12.00 £, 13.30 £",
-      "detected_epoch": 1796116550.8442311,
-      "detected_at": "2026-12-01T09:15:50.844231+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-01T09:15:50.844231+00:00"
-    },
-    "11043524444": {
-      "id": "11043524444",
-      "title": "Ps1 and xbox one controllers., Brand: PlayStation, Condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796120414.0407846,
-      "detected_at": "2026-12-01T10:20:14.040785+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11043692442": {
-      "id": "11043692442",
-      "title": "Microsoft Sidewinder Gamepad, Brand: Microsoft, Condition: Very good, 7.00 £, 8.05 £",
-      "detected_epoch": 1796121407.2879837,
-      "detected_at": "2026-12-01T10:36:47.287984+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11043790596": {
       "id": "11043790596",
       "title": "Xbox One Wireless controller, Brand: Xbox, Condition: Satisfactory, 8.00 £, 9.10 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-09T20:42:05.165940+00:00"
+    },
+    "11157269603": {
+      "id": "11157269603",
+      "title": "Xbox controller batteries, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796876070.8916883,
+      "detected_at": "2026-12-10T04:14:30.891688+00:00",
+      "vinted_uploaded_display": "5 hours ago",
+      "approx_age_seconds": 18000,
+      "approx_listed_at": "2026-12-09T23:14:30.891688+00:00"
+    },
+    "11156412730": {
+      "id": "11156412730",
+      "title": "xbox controller charger, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1796876072.1567326,
+      "detected_at": "2026-12-10T04:14:32.156733+00:00",
+      "vinted_uploaded_display": "6 hours ago",
+      "approx_age_seconds": 21600,
+      "approx_listed_at": "2026-12-09T22:14:32.156733+00:00"
+    },
+    "11156929827": {
+      "id": "11156929827",
+      "title": "Baby Xbox controller, brand: Action, condition: Very good, size: 18-24 months / 86 cm, 1.00 £, 1.38 £",
+      "detected_epoch": 1796876072.8537743,
+      "detected_at": "2026-12-10T04:14:32.853774+00:00",
+      "vinted_uploaded_display": "5 hours ago",
+      "approx_age_seconds": 18000,
+      "approx_listed_at": "2026-12-09T23:14:32.853774+00:00"
     }
   }
 }
