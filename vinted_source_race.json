@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11043790596": {
-      "id": "11043790596",
-      "title": "Xbox One Wireless controller, Brand: Xbox, Condition: Satisfactory, 8.00 £, 9.10 £",
-      "detected_epoch": 1796121903.9558654,
-      "detected_at": "2026-12-01T10:45:03.955865+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-01T10:45:03.955865+00:00"
-    },
-    "11043904418": {
-      "id": "11043904418",
-      "title": "Microsoft Sidewinder Game Controller, Brand: Microsoft, Condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796122522.5084066,
-      "detected_at": "2026-12-01T10:55:22.508407+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-01T10:55:22.508407+00:00"
-    },
-    "11043963158": {
-      "id": "11043963158",
-      "title": "Black Xbox controller (no battery’s), Brand: Xbox, Condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796122893.8791194,
-      "detected_at": "2026-12-01T11:01:33.879119+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11044011929": {
-      "id": "11044011929",
-      "title": "Xbox Series X Wireless Controller – Black, Brand: Xbox, Condition: Good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796123141.6326132,
-      "detected_at": "2026-12-01T11:05:41.632613+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-01T11:05:41.632613+00:00"
-    },
     "11044456605": {
       "id": "11044456605",
       "title": "Xbox controller, Brand: Xbox, Condition: Good, 11.00 £, 12.25 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "5 hours ago",
       "approx_age_seconds": 18000,
       "approx_listed_at": "2026-12-09T23:14:32.853774+00:00"
+    },
+    "11161096997": {
+      "id": "11161096997",
+      "title": "Xbox One White Controller- Stick Drift, brand: Microsoft, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796901636.6943955,
+      "detected_at": "2026-12-10T11:20:36.694396+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11161198888": {
+      "id": "11161198888",
+      "title": "Next. Black & Green Xbox Design Reversible Double Duvet Set., brand: Next, condition: Very good, size: Double, 5.00 £, 5.95 £",
+      "detected_epoch": 1796902242.5647402,
+      "detected_at": "2026-12-10T11:30:42.564740+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11161322099": {
+      "id": "11161322099",
+      "title": "Xbox wall mount, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796902968.0772576,
+      "detected_at": "2026-12-10T11:42:48.077258+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11161437276": {
+      "id": "11161437276",
+      "title": "Cushion xbox, brand: Xbox, condition: Satisfactory, 2.00 £, 2.46 £",
+      "detected_epoch": 1796903696.0724123,
+      "detected_at": "2026-12-10T11:54:56.072412+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
