@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11057494658": {
-      "id": "11057494658",
-      "title": "Control Ultimate Edition Xbox Disc, Condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796212519.731952,
-      "detected_at": "2026-12-02T11:55:19.731952+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T11:55:19.731952+00:00"
-    },
-    "11058116495": {
-      "id": "11058116495",
-      "title": "Just Dance 2021 – Xbox One / Xbox Series X (PEGI 3), Condition: Very good, 3.00 £, 3.85 £",
-      "detected_epoch": 1796215819.9867787,
-      "detected_at": "2026-12-02T12:50:19.986779+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T12:50:19.986779+00:00"
-    },
-    "11058727154": {
-      "id": "11058727154",
-      "title": "Xbox controller, Brand: Xbox, Condition: Very good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796218865.5137339,
-      "detected_at": "2026-12-02T13:41:05.513734+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T13:41:05.513734+00:00"
-    },
-    "11059416979": {
-      "id": "11059416979",
-      "title": "Xbox one gears of war controller, brand: Microsoft, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1796222110.1902976,
-      "detected_at": "2026-12-02T14:35:10.190298+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11059566036": {
       "id": "11059566036",
       "title": "RiotPWR RP1950X Cloud Gaming Controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11177040138": {
+      "id": "11177040138",
+      "title": "Xbox Controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1797010572.351205,
+      "detected_at": "2026-12-11T17:36:12.351205+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T17:36:12.351205+00:00"
+    },
+    "11177068616": {
+      "id": "11177068616",
+      "title": "Xbox one/ series x and 6 controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1797010697.1620796,
+      "detected_at": "2026-12-11T17:38:17.162080+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T17:38:17.162080+00:00"
+    },
+    "11177212610": {
+      "id": "11177212610",
+      "title": "Xbox one controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1797011439.2737215,
+      "detected_at": "2026-12-11T17:50:39.273721+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T17:50:39.273721+00:00"
+    },
+    "11174011215": {
+      "id": "11174011215",
+      "title": "Xbox wall pictures, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797012060.8722286,
+      "detected_at": "2026-12-11T18:01:00.872229+00:00",
+      "vinted_uploaded_display": "4 hours ago",
+      "approx_age_seconds": 14400,
+      "approx_listed_at": "2026-12-11T14:01:00.872229+00:00"
     }
   }
 }
