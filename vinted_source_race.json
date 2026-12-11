@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11052869044": {
-      "id": "11052869044",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 1.50 £, 2.28 £",
-      "detected_epoch": 1796197249.0643134,
-      "detected_at": "2026-12-02T07:40:49.064313+00:00",
-      "vinted_uploaded_display": "8 hours ago",
-      "approx_age_seconds": 28800,
-      "approx_listed_at": "2026-12-01T23:40:49.064313+00:00"
-    },
-    "11053078909": {
-      "id": "11053078909",
-      "title": "Elf Xbox controller, Brand: Elf On The Shelf, Condition: New without tags, 3.50 £, 4.38 £",
-      "detected_epoch": 1796197249.7708013,
-      "detected_at": "2026-12-02T07:40:49.770801+00:00",
-      "vinted_uploaded_display": "8 hours ago",
-      "approx_age_seconds": 28800,
-      "approx_listed_at": "2026-12-01T23:40:49.770801+00:00"
-    },
-    "11052751368": {
-      "id": "11052751368",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796197250.3228948,
-      "detected_at": "2026-12-02T07:40:50.322895+00:00",
-      "vinted_uploaded_display": "9 hours ago",
-      "approx_age_seconds": 32400,
-      "approx_listed_at": "2026-12-01T22:40:50.322895+00:00"
-    },
     "11052903696": {
       "id": "11052903696",
       "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 1.50 £, 2.28 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-11T10:15:03.023096+00:00"
+    },
+    "11172747076": {
+      "id": "11172747076",
+      "title": "Rock candy blue Xbox controller untested, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796987202.2016883,
+      "detected_at": "2026-12-11T11:06:42.201688+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T11:06:42.201688+00:00"
+    },
+    "11172764597": {
+      "id": "11172764597",
+      "title": "Xbox original game.uk controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1796987327.3560688,
+      "detected_at": "2026-12-11T11:08:47.356069+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T11:08:47.356069+00:00"
+    },
+    "11172920519": {
+      "id": "11172920519",
+      "title": "Xbox Elite Series 2 Core Original Box – White, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1796988322.4774983,
+      "detected_at": "2026-12-11T11:25:22.477498+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T11:25:22.477498+00:00"
     }
   }
 }
