@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11056763804": {
-      "id": "11056763804",
-      "title": "Xbox controller, Brand: Xbox, Condition: Satisfactory, 8.00 £, 9.10 £",
-      "detected_epoch": 1796208467.733699,
-      "detected_at": "2026-12-02T10:47:47.733699+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T10:47:47.733699+00:00"
-    },
-    "11057088751": {
-      "id": "11057088751",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 1.50 £, 2.28 £",
-      "detected_epoch": 1796211165.4819586,
-      "detected_at": "2026-12-02T11:32:45.481959+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11057097774": {
-      "id": "11057097774",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796211413.3585823,
-      "detected_at": "2026-12-02T11:36:53.358582+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T11:36:53.358582+00:00"
-    },
-    "11057094189": {
-      "id": "11057094189",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796211414.1209245,
-      "detected_at": "2026-12-02T11:36:54.120924+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T11:36:54.120924+00:00"
-    },
     "11057494658": {
       "id": "11057494658",
       "title": "Control Ultimate Edition Xbox Disc, Condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-11T16:26:24.334070+00:00"
+    },
+    "11176474468": {
+      "id": "11176474468",
+      "title": "3D Print, brand: Xbox, condition: New without tags, 6.00 £, 7.00 £",
+      "detected_epoch": 1797007736.2504742,
+      "detected_at": "2026-12-11T16:48:56.250474+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T16:48:56.250474+00:00"
+    },
+    "11176720853": {
+      "id": "11176720853",
+      "title": "Xbox controller led light green, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797008965.640323,
+      "detected_at": "2026-12-11T17:09:25.640323+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T17:09:25.640323+00:00"
+    },
+    "11176946028": {
+      "id": "11176946028",
+      "title": "Gioteck controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797010079.3197389,
+      "detected_at": "2026-12-11T17:27:59.319739+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T17:27:59.319739+00:00"
+    },
+    "11176923849": {
+      "id": "11176923849",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797010080.0457067,
+      "detected_at": "2026-12-11T17:28:00.045707+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
