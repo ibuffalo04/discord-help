@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11056109728": {
-      "id": "11056109728",
-      "title": "3 x Xbox controllers, Brand: Xbox, Condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796204647.541703,
-      "detected_at": "2026-12-02T09:44:07.541703+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11052995951": {
-      "id": "11052995951",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796205018.8398654,
-      "detected_at": "2026-12-02T09:50:18.839865+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11052981902": {
-      "id": "11052981902",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 1.00 £, 1.75 £",
-      "detected_epoch": 1796205019.6573634,
-      "detected_at": "2026-12-02T09:50:19.657363+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11056394159": {
-      "id": "11056394159",
-      "title": "Xbox elite series 2 controller box, Brand: Xbox, Condition: Satisfactory, 4.00 £, 4.90 £",
-      "detected_epoch": 1796206377.8713584,
-      "detected_at": "2026-12-02T10:12:57.871358+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11056763804": {
       "id": "11056763804",
       "title": "Xbox controller, Brand: Xbox, Condition: Satisfactory, 8.00 £, 9.10 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-11T14:45:59.455527+00:00"
+    },
+    "11175867843": {
+      "id": "11175867843",
+      "title": "Xbox Controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1797004672.9920504,
+      "detected_at": "2026-12-11T15:57:52.992050+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11175881408": {
+      "id": "11175881408",
+      "title": "Xbox Controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797004793.9935358,
+      "detected_at": "2026-12-11T15:59:53.993536+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11175968003": {
+      "id": "11175968003",
+      "title": "PlayStation 4 & Xbox One Chargers, brand: Venom, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797005162.2474163,
+      "detected_at": "2026-12-11T16:06:02.247416+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T16:06:02.247416+00:00"
+    },
+    "11176209045": {
+      "id": "11176209045",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797006384.3340697,
+      "detected_at": "2026-12-11T16:26:24.334070+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T16:26:24.334070+00:00"
     }
   }
 }
