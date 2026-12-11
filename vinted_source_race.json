@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11052903696": {
-      "id": "11052903696",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 1.50 £, 2.28 £",
-      "detected_epoch": 1796197251.002952,
-      "detected_at": "2026-12-02T07:40:51.002952+00:00",
-      "vinted_uploaded_display": "8 hours ago",
-      "approx_age_seconds": 28800,
-      "approx_listed_at": "2026-12-01T23:40:51.002952+00:00"
-    },
-    "11052784240": {
-      "id": "11052784240",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796197251.665408,
-      "detected_at": "2026-12-02T07:40:51.665408+00:00",
-      "vinted_uploaded_display": "9 hours ago",
-      "approx_age_seconds": 32400,
-      "approx_listed_at": "2026-12-01T22:40:51.665408+00:00"
-    },
     "11052770033": {
       "id": "11052770033",
       "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 2.00 £, 2.80 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-11T11:25:22.477498+00:00"
+    },
+    "11173293040": {
+      "id": "11173293040",
+      "title": "Xbox controller model 1708 parts, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1796990678.568118,
+      "detected_at": "2026-12-11T12:04:38.568118+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11173420708": {
+      "id": "11173420708",
+      "title": "Xbox Play & Charge Kit USB C, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1796991421.1094077,
+      "detected_at": "2026-12-11T12:17:01.109408+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T12:17:01.109408+00:00"
     }
   }
 }
