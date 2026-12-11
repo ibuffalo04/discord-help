@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11052896448": {
-      "id": "11052896448",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 1.50 £, 2.28 £",
-      "detected_epoch": 1796197246.5702026,
-      "detected_at": "2026-12-02T07:40:46.570203+00:00",
-      "vinted_uploaded_display": "8 hours ago",
-      "approx_age_seconds": 28800,
-      "approx_listed_at": "2026-12-01T23:40:46.570203+00:00"
-    },
-    "11052987058": {
-      "id": "11052987058",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796197247.1831198,
-      "detected_at": "2026-12-02T07:40:47.183120+00:00",
-      "vinted_uploaded_display": "8 hours ago",
-      "approx_age_seconds": 28800,
-      "approx_listed_at": "2026-12-01T23:40:47.183120+00:00"
-    },
-    "11052977027": {
-      "id": "11052977027",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 1.00 £, 1.75 £",
-      "detected_epoch": 1796197247.8313434,
-      "detected_at": "2026-12-02T07:40:47.831343+00:00",
-      "vinted_uploaded_display": "6 hours ago",
-      "approx_age_seconds": 21600,
-      "approx_listed_at": "2026-12-02T01:40:47.831343+00:00"
-    },
     "11052972185": {
       "id": "11052972185",
       "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, Condition: Very good, 1.00 £, 1.75 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-11T08:48:02.490722+00:00"
+    },
+    "11171812766": {
+      "id": "11171812766",
+      "title": "Xbox One Wireless Controller, Black, Model 1708 (Bluetooth), brand: Xbox, condition: Satisfactory, 9.00 £, 10.15 £",
+      "detected_epoch": 1796980993.4652038,
+      "detected_at": "2026-12-11T09:23:13.465204+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T09:23:13.465204+00:00"
+    },
+    "11171981173": {
+      "id": "11171981173",
+      "title": "3d print, brand: Xbox, condition: New without tags, 6.00 £, 7.00 £",
+      "detected_epoch": 1796982237.9946096,
+      "detected_at": "2026-12-11T09:43:57.994610+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-11T09:43:57.994610+00:00"
+    },
+    "11171971662": {
+      "id": "11171971662",
+      "title": "3d print, brand: Xbox, condition: New without tags, 5.00 £, 5.95 £",
+      "detected_epoch": 1796982239.339241,
+      "detected_at": "2026-12-11T09:43:59.339241+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
