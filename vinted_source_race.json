@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11072060039": {
-      "id": "11072060039",
-      "title": "Xbox One Wireless Controller – White, brand: Xbox, condition: Good, 12.50 £, 13.83 £",
-      "detected_epoch": 1796308567.0790222,
-      "detected_at": "2026-12-03T14:36:07.079022+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11072092642": {
-      "id": "11072092642",
-      "title": "XBox Themed Wooden Wall Decor, brand: Art, condition: New without tags, 5.00 £, 5.95 £",
-      "detected_epoch": 1796308692.159765,
-      "detected_at": "2026-12-03T14:38:12.159765+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-03T14:38:12.159765+00:00"
-    },
-    "11072490732": {
-      "id": "11072490732",
-      "title": "xbox controller - robot white - check description, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796310677.291546,
-      "detected_at": "2026-12-03T15:11:17.291546+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11075300081": {
       "id": "11075300081",
       "title": "5 x Xbox Series S / X Controller Modules, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11192027463": {
+      "id": "11192027463",
+      "title": "xbox cronus strike pack horizon, brand: collective minds, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1797110691.1243227,
+      "detected_at": "2026-12-12T21:24:51.124323+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11192078106": {
+      "id": "11192078106",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
+      "detected_epoch": 1797110949.1950119,
+      "detected_at": "2026-12-12T21:29:09.195012+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-12T21:29:09.195012+00:00"
+    },
+    "11192293999": {
+      "id": "11192293999",
+      "title": "Xbox series x Venom controller charger with batteries, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797112194.492537,
+      "detected_at": "2026-12-12T21:49:54.492537+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-12T21:49:54.492537+00:00"
     }
   }
 }
