@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11070467629": {
-      "id": "11070467629",
-      "title": "Xbox one Grey camo controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796300176.242202,
-      "detected_at": "2026-12-03T12:16:16.242202+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-03T12:16:16.242202+00:00"
-    },
-    "11070536406": {
-      "id": "11070536406",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796300663.6344311,
-      "detected_at": "2026-12-03T12:24:23.634431+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11071639359": {
-      "id": "11071639359",
-      "title": "Xbox One Wireless Controller – White, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
-      "detected_epoch": 1796306450.9555037,
-      "detected_at": "2026-12-03T14:00:50.955504+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-03T14:00:50.955504+00:00"
-    },
-    "11071750510": {
-      "id": "11071750510",
-      "title": "EMPTY pink Xbox controller box, brand: Xbox, condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796307080.8943944,
-      "detected_at": "2026-12-03T14:11:20.894394+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11072060039": {
       "id": "11072060039",
       "title": "Xbox One Wireless Controller – White, brand: Xbox, condition: Good, 12.50 £, 13.83 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-12T19:54:47.225203+00:00"
+    },
+    "11191380944": {
+      "id": "11191380944",
+      "title": "Xbox 1X remote control, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797107177.0405922,
+      "detected_at": "2026-12-12T20:26:17.040592+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-12T20:26:17.040592+00:00"
+    },
+    "11191600500": {
+      "id": "11191600500",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797108317.9785433,
+      "detected_at": "2026-12-12T20:45:17.978543+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-12T20:45:17.978543+00:00"
+    },
+    "11191782079": {
+      "id": "11191782079",
+      "title": "Xbox One series s, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1797109316.6480546,
+      "detected_at": "2026-12-12T21:01:56.648055+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11191803202": {
+      "id": "11191803202",
+      "title": "Xbox 1 controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797109447.8583386,
+      "detected_at": "2026-12-12T21:04:07.858339+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
