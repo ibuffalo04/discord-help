@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11064495571": {
-      "id": "11064495571",
-      "title": "X box controller, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796244262.940549,
-      "detected_at": "2026-12-02T20:44:22.940549+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11064513152": {
-      "id": "11064513152",
-      "title": "Venom Xbox One / S controller charger, brand: Venom, condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796244263.7136707,
-      "detected_at": "2026-12-02T20:44:23.713671+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T20:44:23.713671+00:00"
-    },
-    "11064875758": {
-      "id": "11064875758",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796246001.420962,
-      "detected_at": "2026-12-02T21:13:21.420962+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T21:13:21.420962+00:00"
-    },
     "11064902940": {
       "id": "11064902940",
       "title": "xbox series x controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
@@ -4499,6 +4472,33 @@
       "title": "Xbox series s,x controller motherboard, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
       "detected_epoch": 1797088370.869469,
       "detected_at": "2026-12-12T15:12:50.869469+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11187780819": {
+      "id": "11187780819",
+      "title": "Control Ultimate Edition Xbox Series X Tested & Working PAL Video Game, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797090482.1267645,
+      "detected_at": "2026-12-12T15:48:02.126765+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11188168104": {
+      "id": "11188168104",
+      "title": "Xbox controller added buttons, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
+      "detected_epoch": 1797092099.5292058,
+      "detected_at": "2026-12-12T16:14:59.529206+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-12T16:14:59.529206+00:00"
+    },
+    "11188268736": {
+      "id": "11188268736",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
+      "detected_epoch": 1797092596.0103536,
+      "detected_at": "2026-12-12T16:23:16.010354+00:00",
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
