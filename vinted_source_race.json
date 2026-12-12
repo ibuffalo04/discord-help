@@ -3,69 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11060409223": {
-      "id": "11060409223",
-      "title": "Xbox controller, white, Model 1708, missing back, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796226655.643932,
-      "detected_at": "2026-12-02T15:50:55.643932+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11060513888": {
-      "id": "11060513888",
-      "title": "Xbox controller kayboard, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796227022.4851713,
-      "detected_at": "2026-12-02T15:57:02.485171+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T15:57:02.485171+00:00"
-    },
-    "11061337847": {
-      "id": "11061337847",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796230625.2884796,
-      "detected_at": "2026-12-02T16:57:05.288480+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T16:57:05.288480+00:00"
-    },
-    "11061315244": {
-      "id": "11061315244",
-      "title": "X box remote., brand: Xbox, condition: Good, 12.00 £, 13.30 £",
-      "detected_epoch": 1796230626.2719617,
-      "detected_at": "2026-12-02T16:57:06.271962+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11061360288": {
-      "id": "11061360288",
-      "title": "Xbox controller, brand: Microsoft, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796230745.7346256,
-      "detected_at": "2026-12-02T16:59:05.734626+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T16:59:05.734626+00:00"
-    },
-    "11061391356": {
-      "id": "11061391356",
-      "title": "X box one, brand: Xbox, condition: Good, 9.00 £, 10.15 £",
-      "detected_epoch": 1796230871.3135872,
-      "detected_at": "2026-12-02T17:01:11.313587+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T17:01:11.313587+00:00"
-    },
-    "11061427819": {
-      "id": "11061427819",
-      "title": "Original plug and play Xbox, brand: Microsoft, condition: Very good, 7.00 £, 8.05 £",
-      "detected_epoch": 1796230996.3032346,
-      "detected_at": "2026-12-02T17:03:16.303235+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-02T17:03:16.303235+00:00"
-    },
     "11061769483": {
       "id": "11061769483",
       "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
@@ -4502,6 +4439,69 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-11T19:21:24.393527+00:00"
+    },
+    "11181086623": {
+      "id": "11181086623",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797049018.6791644,
+      "detected_at": "2026-12-12T04:16:58.679164+00:00",
+      "vinted_uploaded_display": "3 hours ago",
+      "approx_age_seconds": 10800,
+      "approx_listed_at": "2026-12-12T01:16:58.679164+00:00"
+    },
+    "11180595445": {
+      "id": "11180595445",
+      "title": "xbox controller backs, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797049019.4518805,
+      "detected_at": "2026-12-12T04:16:59.451880+00:00",
+      "vinted_uploaded_display": "4 hours ago",
+      "approx_age_seconds": 14400,
+      "approx_listed_at": "2026-12-12T00:16:59.451880+00:00"
+    },
+    "11180213939": {
+      "id": "11180213939",
+      "title": "Xbox One Controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797049020.33996,
+      "detected_at": "2026-12-12T04:17:00.339960+00:00",
+      "vinted_uploaded_display": "5 hours ago",
+      "approx_age_seconds": 18000,
+      "approx_listed_at": "2026-12-11T23:17:00.339960+00:00"
+    },
+    "11178677125": {
+      "id": "11178677125",
+      "title": "Xbox original controller, brand: Microsoft, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797049021.0234573,
+      "detected_at": "2026-12-12T04:17:01.023457+00:00",
+      "vinted_uploaded_display": "8 hours ago",
+      "approx_age_seconds": 28800,
+      "approx_listed_at": "2026-12-11T20:17:01.023457+00:00"
+    },
+    "11180935483": {
+      "id": "11180935483",
+      "title": "Xbox mini controller (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1797049022.1553013,
+      "detected_at": "2026-12-12T04:17:02.155301+00:00",
+      "vinted_uploaded_display": "3 hours ago",
+      "approx_age_seconds": 10800,
+      "approx_listed_at": "2026-12-12T01:17:02.155301+00:00"
+    },
+    "11178716541": {
+      "id": "11178716541",
+      "title": "Controller charging station, brand: Xbox, condition: Very good, 3.00 £, 3.85 £",
+      "detected_epoch": 1797049022.9371266,
+      "detected_at": "2026-12-12T04:17:02.937127+00:00",
+      "vinted_uploaded_display": "8 hours ago",
+      "approx_age_seconds": 28800,
+      "approx_listed_at": "2026-12-11T20:17:02.937127+00:00"
+    },
+    "11179407399": {
+      "id": "11179407399",
+      "title": "Plants vs. Zombies game for xbox one, condition: Very good, 3.00 £, 3.85 £",
+      "detected_epoch": 1797049023.788173,
+      "detected_at": "2026-12-12T04:17:03.788173+00:00",
+      "vinted_uploaded_display": "7 hours ago",
+      "approx_age_seconds": 25200,
+      "approx_listed_at": "2026-12-11T21:17:03.788173+00:00"
     }
   }
 }
