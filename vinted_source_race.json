@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11075300081": {
-      "id": "11075300081",
-      "title": "5 x Xbox Series S / X Controller Modules, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1796326377.0391634,
-      "detected_at": "2026-12-03T19:32:57.039163+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11074141830": {
-      "id": "11074141830",
-      "title": "Microsoft SideWinder Plug & Play Game Pad, brand: Microsoft, condition: Very good, 3.00 £, 3.85 £",
-      "detected_epoch": 1796326377.8726718,
-      "detected_at": "2026-12-03T19:32:57.872672+00:00",
-      "vinted_uploaded_display": "44 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11074522196": {
       "id": "11074522196",
       "title": "keyboard for xbox 1, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-12T21:49:54.492537+00:00"
+    },
+    "11192497351": {
+      "id": "11192497351",
+      "title": "white xbox series s/x controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797113554.605231,
+      "detected_at": "2026-12-12T22:12:34.605231+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-12T22:12:34.605231+00:00"
+    },
+    "11192582978": {
+      "id": "11192582978",
+      "title": "Tiny XBOX controller for elf (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1797114179.811283,
+      "detected_at": "2026-12-12T22:22:59.811283+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
