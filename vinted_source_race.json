@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11087448365": {
-      "id": "11087448365",
-      "title": "Black Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796411632.3297095,
-      "detected_at": "2026-12-04T19:13:52.329710+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11087502874": {
-      "id": "11087502874",
-      "title": "Xbox word art, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
-      "detected_epoch": 1796411873.8997757,
-      "detected_at": "2026-12-04T19:17:53.899776+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T19:17:53.899776+00:00"
-    },
-    "11087514381": {
-      "id": "11087514381",
-      "title": "Xbox/PlayStation word art, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
-      "detected_epoch": 1796411995.4215217,
-      "detected_at": "2026-12-04T19:19:55.421522+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11087704125": {
-      "id": "11087704125",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796412864.6860766,
-      "detected_at": "2026-12-04T19:34:24.686077+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T19:34:24.686077+00:00"
-    },
-    "11087697024": {
-      "id": "11087697024",
-      "title": "Xbox Wellies, brand: Xbox, condition: New without tags, size: 4 junior | EU 37, 3.00 £, 3.54 £",
-      "detected_epoch": 1796412866.3956108,
-      "detected_at": "2026-12-04T19:34:26.395611+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T19:34:26.395611+00:00"
-    },
-    "11088045799": {
-      "id": "11088045799",
-      "title": "Games Computer hand control, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
-      "detected_epoch": 1796414605.3051054,
-      "detected_at": "2026-12-04T20:03:25.305105+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T20:03:25.305105+00:00"
-    },
     "11088092390": {
       "id": "11088092390",
       "title": "Venom Xbox one controller battery pack, brand: Venom, condition: Good, 3.99 £, 4.89 £",
@@ -4502,6 +4448,60 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11205562120": {
+      "id": "11205562120",
+      "title": "Og xbox unofficial controller s, brand: Xbox, condition: Satisfactory, 7.00 £, 8.05 £",
+      "detected_epoch": 1797194455.338366,
+      "detected_at": "2026-12-13T20:40:55.338366+00:00",
+      "vinted_uploaded_display": "34 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11205534545": {
+      "id": "11205534545",
+      "title": "Og xbox controller s, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797194455.9578538,
+      "detected_at": "2026-12-13T20:40:55.957854+00:00",
+      "vinted_uploaded_display": "36 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11205237957": {
+      "id": "11205237957",
+      "title": "Call of Duty Xbox Series X/S Controller Faceplate – Custom 3D Printed, condition: New without tags, 12.00 £, 13.30 £",
+      "detected_epoch": 1797194456.5958245,
+      "detected_at": "2026-12-13T20:40:56.595824+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11206401724": {
+      "id": "11206401724",
+      "title": "Og xbox controller breakaway cable, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
+      "detected_epoch": 1797195821.1726978,
+      "detected_at": "2026-12-13T21:03:41.172698+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-13T21:03:41.172698+00:00"
+    },
+    "11206461285": {
+      "id": "11206461285",
+      "title": "🎮 Xbox Wireless Controller – White & Blue, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
+      "detected_epoch": 1797196069.2506566,
+      "detected_at": "2026-12-13T21:07:49.250657+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-13T21:07:49.250657+00:00"
+    },
+    "11202902780": {
+      "id": "11202902780",
+      "title": "Wire Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797197317.1441112,
+      "detected_at": "2026-12-13T21:28:37.144111+00:00",
+      "vinted_uploaded_display": "4 hours ago",
+      "approx_age_seconds": 14400,
+      "approx_listed_at": "2026-12-13T17:28:37.144111+00:00"
     }
   }
 }
