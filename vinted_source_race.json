@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11077094594": {
-      "id": "11077094594",
-      "title": "Gaming controller white earrings quirky Christmas gift Xbox PlayStation gamer, brand: Fashion Jewelry, condition: Good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796369519.6603856,
-      "detected_at": "2026-12-04T07:31:59.660386+00:00",
-      "vinted_uploaded_display": "10 hours ago",
-      "approx_age_seconds": 36000,
-      "approx_listed_at": "2026-12-03T21:31:59.660386+00:00"
-    },
-    "11077445090": {
-      "id": "11077445090",
-      "title": "Boys 13-14 Years 9-Piece Clothing Bundle – Xbox, Minecraft, Primark, F&F, George, brand: Bundle, condition: Very good, size: 13 years / 158 cm, 10.00 £, 11.10 £",
-      "detected_epoch": 1796369520.4341104,
-      "detected_at": "2026-12-04T07:32:00.434110+00:00",
-      "vinted_uploaded_display": "9 hours ago",
-      "approx_age_seconds": 32400,
-      "approx_listed_at": "2026-12-03T22:32:00.434110+00:00"
-    },
     "11080471319": {
       "id": "11080471319",
       "title": "Venom custom  kit, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-13T01:39:26.655392+00:00"
+    },
+    "11192523703": {
+      "id": "11192523703",
+      "title": "Fortnite xbox controller, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
+      "detected_epoch": 1797151228.7220304,
+      "detected_at": "2026-12-13T08:40:28.722030+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2026-12-13T06:40:28.722030+00:00"
+    },
+    "11195521848": {
+      "id": "11195521848",
+      "title": "Xbox wireless controller with rechargeable batteries, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797153710.7491407,
+      "detected_at": "2026-12-13T09:21:50.749141+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
