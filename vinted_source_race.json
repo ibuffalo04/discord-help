@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11087431452": {
-      "id": "11087431452",
-      "title": "Black Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796411510.4105084,
-      "detected_at": "2026-12-04T19:11:50.410508+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T19:11:50.410508+00:00"
-    },
     "11087448365": {
       "id": "11087448365",
       "title": "Black Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-13T18:24:41.210891+00:00"
+    },
+    "11204175899": {
+      "id": "11204175899",
+      "title": "Xbox controllers, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797187263.2536228,
+      "detected_at": "2026-12-13T18:41:03.253623+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
