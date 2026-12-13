@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11085082728": {
-      "id": "11085082728",
-      "title": "Xbox Controller Ceramic Box, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796400129.9416463,
-      "detected_at": "2026-12-04T16:02:09.941646+00:00",
-      "vinted_uploaded_display": "4 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11084436320": {
-      "id": "11084436320",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, condition: Very good, 2.00 £, 2.80 £",
-      "detected_epoch": 1796400131.4007607,
-      "detected_at": "2026-12-04T16:02:11.400761+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11085150339": {
-      "id": "11085150339",
-      "title": "Xbox one controller, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796400254.002918,
-      "detected_at": "2026-12-04T16:04:14.002918+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T16:04:14.002918+00:00"
-    },
-    "11085217756": {
-      "id": "11085217756",
-      "title": "Costom xbox one controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796400623.826637,
-      "detected_at": "2026-12-04T16:10:23.826637+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11085250895": {
-      "id": "11085250895",
-      "title": "Xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796400746.6268616,
-      "detected_at": "2026-12-04T16:12:26.626862+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T16:12:26.626862+00:00"
-    },
     "11085429717": {
       "id": "11085429717",
       "title": "Xbox One Wireless Controller – White, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11202457608": {
+      "id": "11202457608",
+      "title": "Xbox wireless controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797181174.4361384,
+      "detected_at": "2026-12-13T16:59:34.436138+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11202745312": {
+      "id": "11202745312",
+      "title": "Xbox1, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
+      "detected_epoch": 1797182168.7407143,
+      "detected_at": "2026-12-13T17:16:08.740714+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11202794302": {
+      "id": "11202794302",
+      "title": "Xbox one controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1797182299.406597,
+      "detected_at": "2026-12-13T17:18:19.406597+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-13T17:18:19.406597+00:00"
+    },
+    "11202801125": {
+      "id": "11202801125",
+      "title": "PowerA Xbox one white controller, brand: PowerA, condition: Good, 9.99 £, 11.19 £",
+      "detected_epoch": 1797182300.0612926,
+      "detected_at": "2026-12-13T17:18:20.061293+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-13T17:18:20.061293+00:00"
+    },
+    "11203016516": {
+      "id": "11203016516",
+      "title": "A xbox gaming controler, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1797183044.4948337,
+      "detected_at": "2026-12-13T17:30:44.494834+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-13T17:30:44.494834+00:00"
     }
   }
 }
