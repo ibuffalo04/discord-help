@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11083893276": {
-      "id": "11083893276",
-      "title": "Costom xbox one controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796393882.040802,
-      "detected_at": "2026-12-04T14:18:02.040802+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T14:18:02.040802+00:00"
-    },
     "11085082728": {
       "id": "11085082728",
       "title": "Xbox Controller Ceramic Box, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
@@ -4500,6 +4491,15 @@
       "detected_epoch": 1797175441.5791237,
       "detected_at": "2026-12-13T15:24:01.579124+00:00",
       "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11201891223": {
+      "id": "11201891223",
+      "title": "Xbox wall mount, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797179174.1005254,
+      "detected_at": "2026-12-13T16:26:14.100525+00:00",
+      "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
