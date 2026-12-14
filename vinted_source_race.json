@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11088092390": {
-      "id": "11088092390",
-      "title": "Venom Xbox one controller battery pack, brand: Venom, condition: Good, 3.99 £, 4.89 £",
-      "detected_epoch": 1796414855.085166,
-      "detected_at": "2026-12-04T20:07:35.085166+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T20:07:35.085166+00:00"
-    },
-    "11088283597": {
-      "id": "11088283597",
-      "title": "Game controller, brand: Xbox, condition: Good, 1.50 £, 2.28 £",
-      "detected_epoch": 1796415862.4349034,
-      "detected_at": "2026-12-04T20:24:22.434903+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T20:24:22.434903+00:00"
-    },
-    "11088676665": {
-      "id": "11088676665",
-      "title": "Official Xbox \"Do Not Disturb Mode Activated\" Wooden Door Hanger Sign – Gamer Bedroom Decor, brand: Xbox, condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1796419737.2845635,
-      "detected_at": "2026-12-04T21:28:57.284564+00:00",
-      "vinted_uploaded_display": "30 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11089128368": {
-      "id": "11089128368",
-      "title": "xbox controller charger, brand: Xbox, condition: Satisfactory, 3.00 £, 3.85 £",
-      "detected_epoch": 1796420607.6885042,
-      "detected_at": "2026-12-04T21:43:27.688504+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-04T21:43:27.688504+00:00"
-    },
-    "11089306225": {
-      "id": "11089306225",
-      "title": "Small elfs controller Xbox (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1796421853.137774,
-      "detected_at": "2026-12-04T22:04:13.137774+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11089543575": {
       "id": "11089543575",
       "title": "Old school Xbox controller usb-a, brand: Xbox, condition: New without tags, 12.99 £, 14.34 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "4 hours ago",
       "approx_age_seconds": 14400,
       "approx_listed_at": "2026-12-13T17:28:37.144111+00:00"
+    },
+    "11207953429": {
+      "id": "11207953429",
+      "title": "Xbox one controller, brand: Xbox, condition: Very good, 11.00 £, 12.25 £",
+      "detected_epoch": 1797210128.8526764,
+      "detected_at": "2026-12-14T01:02:08.852676+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11207569942": {
+      "id": "11207569942",
+      "title": "Xbox controller with wire, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797210129.6627953,
+      "detected_at": "2026-12-14T01:02:09.662795+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2026-12-13T23:02:09.662795+00:00"
+    },
+    "11207711975": {
+      "id": "11207711975",
+      "title": "wireless xbox keyboard, brand: timouo, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797210130.4733949,
+      "detected_at": "2026-12-14T01:02:10.473395+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11207246786": {
+      "id": "11207246786",
+      "title": "tiger xbox one controller wrap design, brand: Xbox, condition: New without tags, 4.50 £, 5.43 £",
+      "detected_epoch": 1797210131.1953225,
+      "detected_at": "2026-12-14T01:02:11.195323+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2026-12-13T23:02:11.195323+00:00"
+    },
+    "11208466274": {
+      "id": "11208466274",
+      "title": "Xbox controller wire, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797210497.8989794,
+      "detected_at": "2026-12-14T01:08:17.898979+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
