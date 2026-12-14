@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11094648254": {
-      "id": "11094648254",
-      "title": "Xbox controller x1 white, brand: Xbox, condition: Very good, 10.50 £, 11.73 £",
-      "detected_epoch": 1796473717.3363807,
-      "detected_at": "2026-12-05T12:28:37.336381+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T12:28:37.336381+00:00"
-    },
-    "11094676897": {
-      "id": "11094676897",
-      "title": "Xbox controller x1 white, brand: Xbox, condition: Very good, 10.50 £, 11.73 £",
-      "detected_epoch": 1796473840.2591531,
-      "detected_at": "2026-12-05T12:30:40.259153+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T12:30:40.259153+00:00"
-    },
-    "11090497541": {
-      "id": "11090497541",
-      "title": "Black Xbox controller, brand: Xbox, condition: Good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796474335.7521553,
-      "detected_at": "2026-12-05T12:38:55.752155+00:00",
-      "vinted_uploaded_display": "11 hours ago",
-      "approx_age_seconds": 39600,
-      "approx_listed_at": "2026-12-05T01:38:55.752155+00:00"
-    },
-    "11095168159": {
-      "id": "11095168159",
-      "title": "Battery charger for XBOX Controller (model X500), brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796476195.1388814,
-      "detected_at": "2026-12-05T13:09:55.138881+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11095218286": {
-      "id": "11095218286",
-      "title": "3 Faulty Xbox Controllers, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1796476321.4479005,
-      "detected_at": "2026-12-05T13:12:01.447901+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T13:12:01.447901+00:00"
-    },
-    "11095241614": {
-      "id": "11095241614",
-      "title": "Mini controller for the elf - Xbox (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1796476446.9130754,
-      "detected_at": "2026-12-05T13:14:06.913075+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T13:14:06.913075+00:00"
-    },
     "11095384715": {
       "id": "11095384715",
       "title": "Xbox series x controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
@@ -4502,6 +4448,60 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-14T15:13:10.311501+00:00"
+    },
+    "11214154706": {
+      "id": "11214154706",
+      "title": "Faulty xbox one controller, brand: Microsoft, condition: Satisfactory, 8.99 £, 10.14 £",
+      "detected_epoch": 1797261805.5414603,
+      "detected_at": "2026-12-14T15:23:25.541460+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T15:23:25.541460+00:00"
+    },
+    "11214106057": {
+      "id": "11214106057",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797261806.922526,
+      "detected_at": "2026-12-14T15:23:26.922526+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11214424778": {
+      "id": "11214424778",
+      "title": "PAL Xbox Classics edition of Sonic Heroes, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797263164.6372118,
+      "detected_at": "2026-12-14T15:46:04.637212+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11214500438": {
+      "id": "11214500438",
+      "title": "PAL copy of Battlefield 2: Modern Combat for the original Xbox, condition: Very good, 3.99 £, 4.89 £",
+      "detected_epoch": 1797263537.8281872,
+      "detected_at": "2026-12-14T15:52:17.828187+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11214538179": {
+      "id": "11214538179",
+      "title": "PAL region original Xbox copy of Terminator 3: Rise of the Machines, condition: Very good, 5.99 £, 6.99 £",
+      "detected_epoch": 1797263662.72392,
+      "detected_at": "2026-12-14T15:54:22.723920+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T15:54:22.723920+00:00"
+    },
+    "11214615442": {
+      "id": "11214615442",
+      "title": "Mario Kart Bomb 💣 Style  Controller Rest 3d Printed, brand: Xbox, condition: New without tags, 8.00 £, 9.10 £",
+      "detected_epoch": 1797264037.042941,
+      "detected_at": "2026-12-14T16:00:37.042941+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T16:00:37.042941+00:00"
     }
   }
 }
