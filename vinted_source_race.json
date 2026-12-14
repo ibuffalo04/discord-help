@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11096238461": {
-      "id": "11096238461",
-      "title": "Carbon black xbox series x/s controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796480794.6428587,
-      "detected_at": "2026-12-05T14:26:34.642859+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11096363552": {
-      "id": "11096363552",
-      "title": "Jones game station, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796481292.6127412,
-      "detected_at": "2026-12-05T14:34:52.612741+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11096432871": {
-      "id": "11096432871",
-      "title": "Xbox One S controller, brand: Xbox, condition: Satisfactory, 9.99 £, 11.19 £",
-      "detected_epoch": 1796481539.8616343,
-      "detected_at": "2026-12-05T14:38:59.861634+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T14:38:59.861634+00:00"
-    },
-    "11096511699": {
-      "id": "11096511699",
-      "title": "Authentic Xbox Controller Charger, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1796481910.2374454,
-      "detected_at": "2026-12-05T14:45:10.237445+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11096811693": {
-      "id": "11096811693",
-      "title": "Xbox One S controller, brand: Xbox, condition: Satisfactory, 9.99 £, 11.19 £",
-      "detected_epoch": 1796483160.3852978,
-      "detected_at": "2026-12-05T15:06:00.385298+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11096856550": {
-      "id": "11096856550",
-      "title": "Xbox One Controller, brand: Xbox, condition: Good, 9.99 £, 11.19 £",
-      "detected_epoch": 1796483281.23048,
-      "detected_at": "2026-12-05T15:08:01.230480+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T15:08:01.230480+00:00"
-    },
     "11097033652": {
       "id": "11097033652",
       "title": "New with out tags, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
@@ -4499,6 +4445,60 @@
       "title": "Starlink: Battle for Atlas (Xbox One), condition: New without tags, 5.00 £, 5.95 £",
       "detected_epoch": 1797271227.7935402,
       "detected_at": "2026-12-14T18:00:27.793540+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11216270430": {
+      "id": "11216270430",
+      "title": "Controller, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797271724.303685,
+      "detected_at": "2026-12-14T18:08:44.303685+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T18:08:44.303685+00:00"
+    },
+    "11216259792": {
+      "id": "11216259792",
+      "title": "Red controller, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797271725.304516,
+      "detected_at": "2026-12-14T18:08:45.304516+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11216248283": {
+      "id": "11216248283",
+      "title": "Controller, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
+      "detected_epoch": 1797271726.1770124,
+      "detected_at": "2026-12-14T18:08:46.177012+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11216349496": {
+      "id": "11216349496",
+      "title": "KINECTxbox one, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797272097.0948403,
+      "detected_at": "2026-12-14T18:14:57.094840+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T18:14:57.094840+00:00"
+    },
+    "11216508546": {
+      "id": "11216508546",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797272847.0559587,
+      "detected_at": "2026-12-14T18:27:27.055959+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11216620256": {
+      "id": "11216620256",
+      "title": "Xbox one controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
+      "detected_epoch": 1797273343.7485645,
+      "detected_at": "2026-12-14T18:35:43.748564+00:00",
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
