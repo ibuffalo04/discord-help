@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11095384715": {
-      "id": "11095384715",
-      "title": "Xbox series x controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1796477067.186359,
-      "detected_at": "2026-12-05T13:24:27.186359+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T13:24:27.186359+00:00"
-    },
-    "11095566484": {
-      "id": "11095566484",
-      "title": "Xbox USB Bluetooth dongle for computer, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796477935.8746643,
-      "detected_at": "2026-12-05T13:38:55.874664+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11095613113": {
-      "id": "11095613113",
-      "title": "Xbox Series X/S/One Controller Rechargeable Battery Pack Venom, brand: Venom, condition: New without tags, 2.00 £, 2.80 £",
-      "detected_epoch": 1796478060.8199406,
-      "detected_at": "2026-12-05T13:41:00.819941+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T13:41:00.819941+00:00"
-    },
-    "11095675204": {
-      "id": "11095675204",
-      "title": "controler charger, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796478308.525415,
-      "detected_at": "2026-12-05T13:45:08.525415+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T13:45:08.525415+00:00"
-    },
-    "11095894662": {
-      "id": "11095894662",
-      "title": "Xbox controllers, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796479300.8221593,
-      "detected_at": "2026-12-05T14:01:40.822159+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11095915860": {
-      "id": "11095915860",
-      "title": "White Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796479426.1132197,
-      "detected_at": "2026-12-05T14:03:46.113220+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11096025767": {
       "id": "11096025767",
       "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4448,60 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-14T16:00:37.042941+00:00"
+    },
+    "11215215362": {
+      "id": "11215215362",
+      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 9.00 £, 10.15 £",
+      "detected_epoch": 1797267012.816546,
+      "detected_at": "2026-12-14T16:50:12.816546+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11215258197": {
+      "id": "11215258197",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797267133.5864627,
+      "detected_at": "2026-12-14T16:52:13.586463+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T16:52:13.586463+00:00"
+    },
+    "11215244087": {
+      "id": "11215244087",
+      "title": "🎮 Xbox Wireless Controller – White & Blue, brand: Xbox, condition: Good, 10.99 £, 12.24 £",
+      "detected_epoch": 1797267134.3817554,
+      "detected_at": "2026-12-14T16:52:14.381755+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11215273264": {
+      "id": "11215273264",
+      "title": "Xbox one controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1797267254.6348267,
+      "detected_at": "2026-12-14T16:54:14.634827+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T16:54:14.634827+00:00"
+    },
+    "11215334190": {
+      "id": "11215334190",
+      "title": "Xbox Wireless speed wheel conteoler, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
+      "detected_epoch": 1797267504.9985166,
+      "detected_at": "2026-12-14T16:58:24.998517+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T16:58:24.998517+00:00"
+    },
+    "11185971613": {
+      "id": "11185971613",
+      "title": "xbox one controller, brand: Xbox, condition: Good, 7.50 £, 8.58 £",
+      "detected_epoch": 1797267505.979455,
+      "detected_at": "2026-12-14T16:58:25.979455+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T16:58:25.979455+00:00"
     }
   }
 }
