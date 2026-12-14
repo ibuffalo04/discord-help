@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11097033652": {
-      "id": "11097033652",
-      "title": "New with out tags, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796484030.7583516,
-      "detected_at": "2026-12-05T15:20:30.758352+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T15:20:30.758352+00:00"
-    },
-    "11097010682": {
-      "id": "11097010682",
-      "title": "PowerA Dual Charging Station for Xbox One (Black), brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796484031.7881901,
-      "detected_at": "2026-12-05T15:20:31.788190+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11097093193": {
-      "id": "11097093193",
-      "title": "Xbox kids 2 piece track suit in size 8 years (new no tags), brand: Xbox, condition: New without tags, size: 8 years / 128 cm, 10.00 £, 11.10 £",
-      "detected_epoch": 1796484276.6697996,
-      "detected_at": "2026-12-05T15:24:36.669800+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T15:24:36.669800+00:00"
-    },
-    "11097087370": {
-      "id": "11097087370",
-      "title": "Xbox wireless controller, brand: Rohs, condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1796484277.791167,
-      "detected_at": "2026-12-05T15:24:37.791167+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T15:24:37.791167+00:00"
-    },
     "11097101749": {
       "id": "11097101749",
       "title": "Elite controller xbox accessories, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11217479240": {
+      "id": "11217479240",
+      "title": "Xbox controller slight stick drift, brand: Xbox, condition: Good, 13.00 £, 14.35 £",
+      "detected_epoch": 1797277053.9929035,
+      "detected_at": "2026-12-14T19:37:33.992903+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T19:37:33.992903+00:00"
+    },
+    "11217626060": {
+      "id": "11217626060",
+      "title": "xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797277669.8478646,
+      "detected_at": "2026-12-14T19:47:49.847865+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T19:47:49.847865+00:00"
+    },
+    "11217715306": {
+      "id": "11217715306",
+      "title": "Xbox neon hanging light, brand: Amazon, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797278042.415775,
+      "detected_at": "2026-12-14T19:54:02.415775+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T19:54:02.415775+00:00"
+    },
+    "11217736590": {
+      "id": "11217736590",
+      "title": "Xbox one 500gb, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1797278166.9470792,
+      "detected_at": "2026-12-14T19:56:06.947079+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T19:56:06.947079+00:00"
     }
   }
 }
