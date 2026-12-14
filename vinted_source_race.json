@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11094255944": {
-      "id": "11094255944",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796471873.188399,
-      "detected_at": "2026-12-05T11:57:53.188399+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T11:57:53.188399+00:00"
-    },
-    "11094288155": {
-      "id": "11094288155",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796471996.6632268,
-      "detected_at": "2026-12-05T11:59:56.663227+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T11:59:56.663227+00:00"
-    },
-    "11094339942": {
-      "id": "11094339942",
-      "title": "Microsoft Xbox Wireless Controller Purple White, brand: Xbox, condition: Very good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796472241.6976607,
-      "detected_at": "2026-12-05T12:04:01.697661+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T12:04:01.697661+00:00"
-    },
     "11094476075": {
       "id": "11094476075",
       "title": "PowerA Blue Camo Xbox Controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-14T13:20:05.183024+00:00"
+    },
+    "11212900427": {
+      "id": "11212900427",
+      "title": "Xbox one controller, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797255275.9757857,
+      "detected_at": "2026-12-14T13:34:35.975786+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11212938395": {
+      "id": "11212938395",
+      "title": "xbox controller, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1797255400.4455028,
+      "detected_at": "2026-12-14T13:36:40.445503+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T13:36:40.445503+00:00"
+    },
+    "11213048591": {
+      "id": "11213048591",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797256019.9747908,
+      "detected_at": "2026-12-14T13:46:59.974791+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
