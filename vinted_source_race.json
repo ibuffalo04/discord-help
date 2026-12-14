@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11089543575": {
-      "id": "11089543575",
-      "title": "Old school Xbox controller usb-a, brand: Xbox, condition: New without tags, 12.99 £, 14.34 £",
-      "detected_epoch": 1796423603.9300854,
-      "detected_at": "2026-12-04T22:33:23.930085+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11089752983": {
       "id": "11089752983",
       "title": "Xbox One Wireless Controller (Model 1537), brand: Xbox, condition: Good, 8.00 £, 9.10 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11209847841": {
+      "id": "11209847841",
+      "title": "Microsoft Xbox One Kinect V2 Motion Sensor Camera – Xbox one box, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797233478.7900252,
+      "detected_at": "2026-12-14T07:31:18.790025+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T07:31:18.790025+00:00"
     }
   }
 }
