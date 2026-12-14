@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11097101749": {
-      "id": "11097101749",
-      "title": "Elite controller xbox accessories, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796484410.362357,
-      "detected_at": "2026-12-05T15:26:50.362357+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11097145523": {
-      "id": "11097145523",
-      "title": "Elite controller charger block, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796484533.5090282,
-      "detected_at": "2026-12-05T15:28:53.509028+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11097231436": {
-      "id": "11097231436",
-      "title": "Series X/S wireless controller blue, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796484908.2557397,
-      "detected_at": "2026-12-05T15:35:08.255740+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11097302772": {
-      "id": "11097302772",
-      "title": "Rematch Advanced Controller for Xbox, brand: Xbox, condition: Good, 9.99 £, 11.19 £",
-      "detected_epoch": 1796485154.819227,
-      "detected_at": "2026-12-05T15:39:14.819227+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T15:39:14.819227+00:00"
-    },
-    "11097300888": {
-      "id": "11097300888",
-      "title": "Series X/S wireless controller blue - no back, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
-      "detected_epoch": 1796485155.611983,
-      "detected_at": "2026-12-05T15:39:15.611983+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T15:39:15.611983+00:00"
-    },
-    "11097421260": {
-      "id": "11097421260",
-      "title": "White Xbox controller, brand: Xbox, condition: New without tags, 11.49 £, 12.76 £",
-      "detected_epoch": 1796485648.1292157,
-      "detected_at": "2026-12-05T15:47:28.129216+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T15:47:28.129216+00:00"
-    },
     "11097402168": {
       "id": "11097402168",
       "title": "Xbox One wireless controller white, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
@@ -4502,6 +4448,60 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-14T19:56:06.947079+00:00"
+    },
+    "11217937415": {
+      "id": "11217937415",
+      "title": "X box, brand: Xbox, condition: New without tags, 13.00 £, 14.35 £",
+      "detected_epoch": 1797279042.6764905,
+      "detected_at": "2026-12-14T20:10:42.676491+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T20:10:42.676491+00:00"
+    },
+    "11218327464": {
+      "id": "11218327464",
+      "title": "Xbox controller charger, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797280902.4062257,
+      "detected_at": "2026-12-14T20:41:42.406226+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11218354206": {
+      "id": "11218354206",
+      "title": "Xbox Controller Charging Station, brand: PlayStation, condition: Good, 1.00 £, 1.75 £",
+      "detected_epoch": 1797281022.753655,
+      "detected_at": "2026-12-14T20:43:42.753655+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11218350577": {
+      "id": "11218350577",
+      "title": "Venom Twin Rechargeable Battery Packs – Xbox Series X|S & Xbox One (Brand New), brand: Venom, condition: New without tags, 9.00 £, 10.15 £",
+      "detected_epoch": 1797281023.5072215,
+      "detected_at": "2026-12-14T20:43:43.507221+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11218473740": {
+      "id": "11218473740",
+      "title": "2 Xbox controllers, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1797281516.2671063,
+      "detected_at": "2026-12-14T20:51:56.267106+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T20:51:56.267106+00:00"
+    },
+    "11218451693": {
+      "id": "11218451693",
+      "title": "Xbox one controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797281517.4757705,
+      "detected_at": "2026-12-14T20:51:57.475770+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
