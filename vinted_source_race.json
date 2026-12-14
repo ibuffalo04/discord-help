@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11097402168": {
-      "id": "11097402168",
-      "title": "Xbox One wireless controller white, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
-      "detected_epoch": 1796485649.4974618,
-      "detected_at": "2026-12-05T15:47:29.497462+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11097589587": {
       "id": "11097589587",
       "title": "Xbox One wireless controller - white, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11218542713": {
+      "id": "11218542713",
+      "title": "Xbox series s controller face, brand: Xbox, condition: New without tags, 9.00 £, 10.15 £",
+      "detected_epoch": 1797281891.7138069,
+      "detected_at": "2026-12-14T20:58:11.713807+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T20:58:11.713807+00:00"
     }
   }
 }
