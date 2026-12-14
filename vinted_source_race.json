@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11096025767": {
-      "id": "11096025767",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796479801.5345814,
-      "detected_at": "2026-12-05T14:10:01.534581+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T14:10:01.534581+00:00"
-    },
-    "11096043013": {
-      "id": "11096043013",
-      "title": "Wireless controller for xbox, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796479926.543975,
-      "detected_at": "2026-12-05T14:12:06.543975+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T14:12:06.543975+00:00"
-    },
-    "11096083738": {
-      "id": "11096083738",
-      "title": "Xbox 3D LED Gaming Night Light RGB Colour Changing Lamp Remote USB Battery Powered, brand: creative 3D, condition: New without tags, 8.80 £, 9.94 £",
-      "detected_epoch": 1796480051.0449111,
-      "detected_at": "2026-12-05T14:14:11.044911+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T14:14:11.044911+00:00"
-    },
-    "11096204982": {
-      "id": "11096204982",
-      "title": "Game controller compatible with Xbox and nintendo, brand: Nintendo, condition: New without tags, 8.00 £, 9.10 £",
-      "detected_epoch": 1796480669.1611917,
-      "detected_at": "2026-12-05T14:24:29.161192+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11096238461": {
       "id": "11096238461",
       "title": "Carbon black xbox series x/s controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-14T16:58:25.979455+00:00"
+    },
+    "11215687952": {
+      "id": "11215687952",
+      "title": "Xbox rock candy controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797269118.4360292,
+      "detected_at": "2026-12-14T17:25:18.436029+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T17:25:18.436029+00:00"
+    },
+    "11215707752": {
+      "id": "11215707752",
+      "title": "Xbox one/series x/s x1 controller battery, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797269239.0774884,
+      "detected_at": "2026-12-14T17:27:19.077488+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T17:27:19.077488+00:00"
+    },
+    "11215927532": {
+      "id": "11215927532",
+      "title": "X box controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1797270230.9709876,
+      "detected_at": "2026-12-14T17:43:50.970988+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-14T17:43:50.970988+00:00"
+    },
+    "11216139460": {
+      "id": "11216139460",
+      "title": "Starlink: Battle for Atlas (Xbox One), condition: New without tags, 5.00 £, 5.95 £",
+      "detected_epoch": 1797271227.7935402,
+      "detected_at": "2026-12-14T18:00:27.793540+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
