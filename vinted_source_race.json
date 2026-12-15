@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11106693576": {
-      "id": "11106693576",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, condition: Very good, 1.00 £, 1.75 £",
-      "detected_epoch": 1796554198.1716247,
-      "detected_at": "2026-12-06T10:49:58.171625+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11106729837": {
-      "id": "11106729837",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, condition: Very good, 1.50 £, 2.28 £",
-      "detected_epoch": 1796554322.8814263,
-      "detected_at": "2026-12-06T10:52:02.881426+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11106940455": {
-      "id": "11106940455",
-      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1796555191.2073548,
-      "detected_at": "2026-12-06T11:06:31.207355+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11107126741": {
       "id": "11107126741",
       "title": "Xbox One Zoo Tycoon Game, condition: Very good, 7.00 £, 8.05 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-15T20:39:14.131500+00:00"
+    },
+    "11230145696": {
+      "id": "11230145696",
+      "title": "Xbox one Controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797369023.180233,
+      "detected_at": "2026-12-15T21:10:23.180233+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11230189859": {
+      "id": "11230189859",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797369268.9656036,
+      "detected_at": "2026-12-15T21:14:28.965604+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11230222316": {
+      "id": "11230222316",
+      "title": "Xbox lightning controller, brand: Xbox, condition: Very good, 11.00 £, 12.25 £",
+      "detected_epoch": 1797369389.6319523,
+      "detected_at": "2026-12-15T21:16:29.631952+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T21:16:29.631952+00:00"
     }
   }
 }
