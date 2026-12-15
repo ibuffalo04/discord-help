@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11101991883": {
-      "id": "11101991883",
-      "title": "unoficial xbox one controller, brand: Xbox, condition: Satisfactory, 3.00 £, 3.85 £",
-      "detected_epoch": 1796552963.214948,
-      "detected_at": "2026-12-06T10:29:23.214948+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11101844748": {
-      "id": "11101844748",
-      "title": "xbox one PowerA controller untested, brand: PowerA, condition: Good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796552963.80323,
-      "detected_at": "2026-12-06T10:29:23.803230+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11105061546": {
-      "id": "11105061546",
-      "title": "Xbox pnesie. Age 16, brand: Xbox, condition: Very good, size: 16 years / 176 cm, 12.50 £, 13.80 £",
-      "detected_epoch": 1796552964.5067334,
-      "detected_at": "2026-12-06T10:29:24.506733+00:00",
-      "vinted_uploaded_display": "2 hours ago",
-      "approx_age_seconds": 7200,
-      "approx_listed_at": "2026-12-06T08:29:24.506733+00:00"
-    },
-    "11106492907": {
-      "id": "11106492907",
-      "title": "Scuf Xbox elite controller paddles, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796553330.309869,
-      "detected_at": "2026-12-06T10:35:30.309869+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11094671318": {
-      "id": "11094671318",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, condition: Very good, 1.50 £, 2.28 £",
-      "detected_epoch": 1796553330.9720042,
-      "detected_at": "2026-12-06T10:35:30.972004+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T10:35:30.972004+00:00"
-    },
-    "11106706672": {
-      "id": "11106706672",
-      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, condition: Very good, 1.00 £, 1.75 £",
-      "detected_epoch": 1796554197.4158823,
-      "detected_at": "2026-12-06T10:49:57.415882+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T10:49:57.415882+00:00"
-    },
     "11106693576": {
       "id": "11106693576",
       "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, condition: Very good, 1.00 £, 1.75 £",
@@ -4502,6 +4448,60 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11229223363": {
+      "id": "11229223363",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797364423.594561,
+      "detected_at": "2026-12-15T19:53:43.594561+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11229433847": {
+      "id": "11229433847",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797365416.2246425,
+      "detected_at": "2026-12-15T20:10:16.224643+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11229537765": {
+      "id": "11229537765",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797365914.456829,
+      "detected_at": "2026-12-15T20:18:34.456829+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11224382893": {
+      "id": "11224382893",
+      "title": "Smatree series S & X Controller Battery pack and charger, 3 Pack Rechargeable Battery, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797366038.820449,
+      "detected_at": "2026-12-15T20:20:38.820449+00:00",
+      "vinted_uploaded_display": "7 hours ago",
+      "approx_age_seconds": 25200,
+      "approx_listed_at": "2026-12-15T13:20:38.820449+00:00"
+    },
+    "11229659599": {
+      "id": "11229659599",
+      "title": "Xbox one pad, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797366531.6683092,
+      "detected_at": "2026-12-15T20:28:51.668309+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11229799424": {
+      "id": "11229799424",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797367154.1315005,
+      "detected_at": "2026-12-15T20:39:14.131500+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T20:39:14.131500+00:00"
     }
   }
 }
