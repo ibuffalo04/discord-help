@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11098998047": {
-      "id": "11098998047",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796492599.7994256,
-      "detected_at": "2026-12-05T17:43:19.799426+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11099185047": {
-      "id": "11099185047",
-      "title": "Xbox series controller white (stick drift), brand: Xbox, condition: Good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796493346.2557473,
-      "detected_at": "2026-12-05T17:55:46.255747+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T17:55:46.255747+00:00"
-    },
     "11099283284": {
       "id": "11099283284",
       "title": "Xbox One Volcano Shadow Controller - Missing back, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11224291180": {
+      "id": "11224291180",
+      "title": "Battery charger station for xbox controller, condition: Very good, 4.99 £, 5.94 £",
+      "detected_epoch": 1797338867.6010497,
+      "detected_at": "2026-12-15T12:47:47.601050+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T12:47:47.601050+00:00"
+    },
+    "11224485456": {
+      "id": "11224485456",
+      "title": "xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
+      "detected_epoch": 1797339986.0652866,
+      "detected_at": "2026-12-15T13:06:26.065287+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T13:06:26.065287+00:00"
     }
   }
 }
