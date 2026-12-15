@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11102265610": {
-      "id": "11102265610",
-      "title": "Batman Arkham Knight thumb grips PS4 Xbox one, brand: Batman, condition: New without tags, 5.00 £, 5.95 £",
-      "detected_epoch": 1796508492.2014737,
-      "detected_at": "2026-12-05T22:08:12.201474+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11103403902": {
-      "id": "11103403902",
-      "title": "Xbox series s controller, brand: Xbox, condition: Satisfactory, 11.00 £, 12.25 £",
-      "detected_epoch": 1796518271.4325726,
-      "detected_at": "2026-12-06T00:51:11.432573+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T00:51:11.432573+00:00"
-    },
-    "11103564365": {
-      "id": "11103564365",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 9.00 £, 10.15 £",
-      "detected_epoch": 1796520249.0618324,
-      "detected_at": "2026-12-06T01:24:09.061832+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11090837156": {
-      "id": "11090837156",
-      "title": ": Kids Xbox Series X Short-Sleeve Pyjama Set – Size 7, brand: Xbox, condition: Good, size: 7 years / 122 cm, 2.05 £, 2.51 £",
-      "detected_epoch": 1796525265.2319226,
-      "detected_at": "2026-12-06T02:47:45.231923+00:00",
-      "vinted_uploaded_display": "a day ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11106212522": {
-      "id": "11106212522",
-      "title": "Xbox 1, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
-      "detected_epoch": 1796552959.250602,
-      "detected_at": "2026-12-06T10:29:19.250602+00:00",
-      "vinted_uploaded_display": "16 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11106047873": {
       "id": "11106047873",
       "title": "Original Xbox OEM \"Duke\" Black Controller, brand: Xbox, condition: Good, 9.99 £, 11.19 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-15T17:40:24.707596+00:00"
+    },
+    "11227806829": {
+      "id": "11227806829",
+      "title": "Black wireless Xbox controller, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
+      "detected_epoch": 1797357677.7262807,
+      "detected_at": "2026-12-15T18:01:17.726281+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T18:01:17.726281+00:00"
+    },
+    "11227790565": {
+      "id": "11227790565",
+      "title": "Xbox LED Light Display – Gaming Room Décor & Gamer Gift 🎮💚, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797357678.6413171,
+      "detected_at": "2026-12-15T18:01:18.641317+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11228279649": {
+      "id": "11228279649",
+      "title": "Xbox controller red, brand: Xbox, condition: Good, 13.00 £, 14.35 £",
+      "detected_epoch": 1797359914.2835963,
+      "detected_at": "2026-12-15T18:38:34.283596+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T18:38:34.283596+00:00"
+    },
+    "11228328258": {
+      "id": "11228328258",
+      "title": "Xboxone controller with box, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797360159.7904239,
+      "detected_at": "2026-12-15T18:42:39.790424+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T18:42:39.790424+00:00"
+    },
+    "11228319338": {
+      "id": "11228319338",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
+      "detected_epoch": 1797360160.6156166,
+      "detected_at": "2026-12-15T18:42:40.615617+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
