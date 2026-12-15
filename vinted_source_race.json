@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11097589587": {
-      "id": "11097589587",
-      "title": "Xbox One wireless controller - white, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796486392.3687966,
-      "detected_at": "2026-12-05T15:59:52.368797+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T15:59:52.368797+00:00"
-    },
-    "11097671750": {
-      "id": "11097671750",
-      "title": "Xbox One wireless - black, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796486768.116779,
-      "detected_at": "2026-12-05T16:06:08.116779+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T16:06:08.116779+00:00"
-    },
-    "11097763947": {
-      "id": "11097763947",
-      "title": "Xbox Series X Controller, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
-      "detected_epoch": 1796487144.4362338,
-      "detected_at": "2026-12-05T16:12:24.436234+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T16:12:24.436234+00:00"
-    },
-    "11097765094": {
-      "id": "11097765094",
-      "title": "Controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796487145.575385,
-      "detected_at": "2026-12-05T16:12:25.575385+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T16:12:25.575385+00:00"
-    },
     "11097879602": {
       "id": "11097879602",
       "title": "Xbox One Controller Perfect condition, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-14T20:58:11.713807+00:00"
+    },
+    "11220341032": {
+      "id": "11220341032",
+      "title": "Xbox controller doesn’t come with wire, brand: Xbox, condition: Good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797317498.5681038,
+      "detected_at": "2026-12-15T06:51:38.568104+00:00",
+      "vinted_uploaded_display": "6 hours ago",
+      "approx_age_seconds": 21600,
+      "approx_listed_at": "2026-12-15T00:51:38.568104+00:00"
+    },
+    "11220347076": {
+      "id": "11220347076",
+      "title": "controller doesn’t come with wire, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
+      "detected_epoch": 1797317499.5924377,
+      "detected_at": "2026-12-15T06:51:39.592438+00:00",
+      "vinted_uploaded_display": "6 hours ago",
+      "approx_age_seconds": 21600,
+      "approx_listed_at": "2026-12-15T00:51:39.592438+00:00"
+    },
+    "11219900647": {
+      "id": "11219900647",
+      "title": "Thumb grips, brand: Xbox, condition: New without tags, 2.00 £, 2.80 £",
+      "detected_epoch": 1797317500.8290176,
+      "detected_at": "2026-12-15T06:51:40.829018+00:00",
+      "vinted_uploaded_display": "7 hours ago",
+      "approx_age_seconds": 25200,
+      "approx_listed_at": "2026-12-14T23:51:40.829018+00:00"
+    },
+    "11220136696": {
+      "id": "11220136696",
+      "title": "Small Xbox controller for elf (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1797317501.601161,
+      "detected_at": "2026-12-15T06:51:41.601161+00:00",
+      "vinted_uploaded_display": "6 hours ago",
+      "approx_age_seconds": 21600,
+      "approx_listed_at": "2026-12-15T00:51:41.601161+00:00"
     }
   }
 }
