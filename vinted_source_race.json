@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11107902334": {
-      "id": "11107902334",
-      "title": "Xbox controller venom battery packs, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796559545.0598657,
-      "detected_at": "2026-12-06T12:19:05.059866+00:00",
-      "vinted_uploaded_display": "9 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11107878343": {
-      "id": "11107878343",
-      "title": "Xbox battery pack and charger, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796559545.9127183,
-      "detected_at": "2026-12-06T12:19:05.912718+00:00",
-      "vinted_uploaded_display": "10 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11107848280": {
-      "id": "11107848280",
-      "title": "Xbox controller mains, condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1796559546.66798,
-      "detected_at": "2026-12-06T12:19:06.667980+00:00",
-      "vinted_uploaded_display": "12 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11107844211": {
       "id": "11107844211",
       "title": "SuperDrive racing wheel for Xbox, brand: SuperDrive, condition: Satisfactory, 9.00 £, 10.15 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-15T22:32:14.367210+00:00"
+    },
+    "11230988493": {
+      "id": "11230988493",
+      "title": "Xbox control, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797374423.6434758,
+      "detected_at": "2026-12-15T22:40:23.643476+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T22:40:23.643476+00:00"
+    },
+    "11231097991": {
+      "id": "11231097991",
+      "title": "Xbox controller, brand: PowerA, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1797375414.6111727,
+      "detected_at": "2026-12-15T22:56:54.611173+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11231287845": {
+      "id": "11231287845",
+      "title": "xbox controller (read desc), brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797377147.8617973,
+      "detected_at": "2026-12-15T23:25:47.861797+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T23:25:47.861797+00:00"
     }
   }
 }
