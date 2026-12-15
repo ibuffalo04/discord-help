@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11107126741": {
-      "id": "11107126741",
-      "title": "Xbox One Zoo Tycoon Game, condition: Very good, 7.00 £, 8.05 £",
-      "detected_epoch": 1796555934.524015,
-      "detected_at": "2026-12-06T11:18:54.524015+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11107902334": {
       "id": "11107902334",
       "title": "Xbox controller venom battery packs, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-15T21:16:29.631952+00:00"
+    },
+    "11230926472": {
+      "id": "11230926472",
+      "title": "Xbox Gaming Storage Unit, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797373934.36721,
+      "detected_at": "2026-12-15T22:32:14.367210+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T22:32:14.367210+00:00"
     }
   }
 }
