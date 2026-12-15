@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11099283284": {
-      "id": "11099283284",
-      "title": "Xbox One Volcano Shadow Controller - Missing back, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796493850.5737672,
-      "detected_at": "2026-12-05T18:04:10.573767+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11099453117": {
-      "id": "11099453117",
-      "title": "Fully Working Xbox One Console, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1796494604.8127558,
-      "detected_at": "2026-12-05T18:16:44.812756+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11099981959": {
-      "id": "11099981959",
-      "title": "Xbox one controller box only, brand: Xbox, condition: New without tags, 5.00 £, 5.95 £",
-      "detected_epoch": 1796496985.3633575,
-      "detected_at": "2026-12-05T18:56:25.363358+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T18:56:25.363358+00:00"
-    },
     "11100408606": {
       "id": "11100408606",
       "title": "Collective Minds Strike Pack Controller Attachment Black Xbox One Series, brand: Xbox, condition: Good, 11.95 £, 13.25 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-15T13:06:26.065287+00:00"
+    },
+    "11224629314": {
+      "id": "11224629314",
+      "title": "xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
+      "detected_epoch": 1797340849.9549065,
+      "detected_at": "2026-12-15T13:20:49.954906+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T13:20:49.954906+00:00"
+    },
+    "11224614126": {
+      "id": "11224614126",
+      "title": "A little xbox controller fpr the elf (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1797340850.9178038,
+      "detected_at": "2026-12-15T13:20:50.917804+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11225006059": {
+      "id": "11225006059",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797343064.1449835,
+      "detected_at": "2026-12-15T13:57:44.144984+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
