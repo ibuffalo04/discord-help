@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11097992513": {
-      "id": "11097992513",
-      "title": "Xbox Series X Controller, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
-      "detected_epoch": 1796488122.1481357,
-      "detected_at": "2026-12-05T16:28:42.148136+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T16:28:42.148136+00:00"
-    },
-    "11098244200": {
-      "id": "11098244200",
-      "title": "Xbox controller charger, brand: Nintendo, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796489231.6245115,
-      "detected_at": "2026-12-05T16:47:11.624511+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-05T16:47:11.624511+00:00"
-    },
     "11098280417": {
       "id": "11098280417",
       "title": "Microsoft Xbox One Series X/S Wireless Controller Blue, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-15T09:34:00.560973+00:00"
+    },
+    "11222577584": {
+      "id": "11222577584",
+      "title": "Xbox controllers X2 . Good used condition., brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797327611.9979994,
+      "detected_at": "2026-12-15T09:40:11.997999+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11222826273": {
+      "id": "11222826273",
+      "title": "Xbox controller, brand: PowerA, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797329339.9508276,
+      "detected_at": "2026-12-15T10:08:59.950828+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-15T10:08:59.950828+00:00"
     }
   }
 }
