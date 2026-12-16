@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11107844211": {
-      "id": "11107844211",
-      "title": "SuperDrive racing wheel for Xbox, brand: SuperDrive, condition: Satisfactory, 9.00 £, 10.15 £",
-      "detected_epoch": 1796559547.5567815,
-      "detected_at": "2026-12-06T12:19:07.556782+00:00",
-      "vinted_uploaded_display": "13 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11107305766": {
-      "id": "11107305766",
-      "title": "Xbox One wireless controller, black, works fine, worn thumbstick grips, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
-      "detected_epoch": 1796559548.4534056,
-      "detected_at": "2026-12-06T12:19:08.453406+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11107315765": {
-      "id": "11107315765",
-      "title": "Backbone iPhone XBox edition, brand: Backbone, condition: Very good, 12.00 £, 13.30 £",
-      "detected_epoch": 1796559549.278351,
-      "detected_at": "2026-12-06T12:19:09.278351+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11074555443": {
-      "id": "11074555443",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796560166.761811,
-      "detected_at": "2026-12-06T12:29:26.761811+00:00",
-      "vinted_uploaded_display": "2 days ago",
-      "approx_age_seconds": 172800,
-      "approx_listed_at": "2026-12-04T12:29:26.761811+00:00"
-    },
-    "11108286520": {
-      "id": "11108286520",
-      "title": "Xbox Wireless Controller – Excellent Condition, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796560545.601628,
-      "detected_at": "2026-12-06T12:35:45.601628+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T12:35:45.601628+00:00"
-    },
     "11108274909": {
       "id": "11108274909",
       "title": "Xbox Wireless Controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-15T23:25:47.861797+00:00"
+    },
+    "11232057088": {
+      "id": "11232057088",
+      "title": "Xbox controller charging ports, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797403021.263845,
+      "detected_at": "2026-12-16T06:37:01.263845+00:00",
+      "vinted_uploaded_display": "4 hours ago",
+      "approx_age_seconds": 14400,
+      "approx_listed_at": "2026-12-16T02:37:01.263845+00:00"
+    },
+    "11231791534": {
+      "id": "11231791534",
+      "title": "Xbox elite series 2 controller BOX!, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797403021.9339824,
+      "detected_at": "2026-12-16T06:37:01.933982+00:00",
+      "vinted_uploaded_display": "5 hours ago",
+      "approx_age_seconds": 18000,
+      "approx_listed_at": "2026-12-16T01:37:01.933982+00:00"
+    },
+    "11215411868": {
+      "id": "11215411868",
+      "title": "Gaming charger, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797403022.625366,
+      "detected_at": "2026-12-16T06:37:02.625366+00:00",
+      "vinted_uploaded_display": "a day ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11227885968": {
+      "id": "11227885968",
+      "title": "Xbox Controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1797404126.9707813,
+      "detected_at": "2026-12-16T06:55:26.970781+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-16T06:55:26.970781+00:00"
+    },
+    "11233075517": {
+      "id": "11233075517",
+      "title": "Mini Xbox controller (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
+      "detected_epoch": 1797405848.0519862,
+      "detected_at": "2026-12-16T07:24:08.051986+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-16T07:24:08.051986+00:00"
     }
   }
 }
