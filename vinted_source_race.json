@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11108344303": {
-      "id": "11108344303",
-      "title": "Xbox Series controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
-      "detected_epoch": 1796560787.3899524,
-      "detected_at": "2026-12-06T12:39:47.389952+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T12:39:47.389952+00:00"
-    },
     "11108365319": {
       "id": "11108365319",
       "title": "Xbox Wireless Controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4500,6 +4491,15 @@
       "detected_epoch": 1797412247.120035,
       "detected_at": "2026-12-16T09:10:47.120035+00:00",
       "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11234953172": {
+      "id": "11234953172",
+      "title": "Xbox controller, brand: PowerA, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797421763.0336604,
+      "detected_at": "2026-12-16T11:49:23.033660+00:00",
+      "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
