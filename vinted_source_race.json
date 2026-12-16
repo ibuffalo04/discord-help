@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11109582158": {
-      "id": "11109582158",
-      "title": "The Callisto Protocol Day One Edition Xbox Series X, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1796565443.4476926,
-      "detected_at": "2026-12-06T13:57:23.447693+00:00",
-      "vinted_uploaded_display": null,
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11109653037": {
-      "id": "11109653037",
-      "title": "Resident Evil Biohazard Xbox One / Xbox Series S / X, condition: New without tags, 6.00 £, 7.00 £",
-      "detected_epoch": 1796565686.5917742,
-      "detected_at": "2026-12-06T14:01:26.591774+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T14:01:26.591774+00:00"
-    },
-    "11109629896": {
-      "id": "11109629896",
-      "title": "Tony Hawk’s Pro Skater 1 + 2 Xbox One, condition: New without tags, 8.00 £, 9.10 £",
-      "detected_epoch": 1796565687.3601718,
-      "detected_at": "2026-12-06T14:01:27.360172+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11109669715": {
       "id": "11109669715",
       "title": "Resident Evil Village Xbox One / Xbox Series S / X, condition: New without tags, 6.00 £, 7.00 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-16T14:34:36.054384+00:00"
+    },
+    "11236766743": {
+      "id": "11236766743",
+      "title": "Watch Dogs: Legion (Xbox One + Xbox Series X), condition: Very good, 2.00 £, 2.80 £",
+      "detected_epoch": 1797432662.511995,
+      "detected_at": "2026-12-16T14:51:02.511995+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11236802605": {
+      "id": "11236802605",
+      "title": "Gaming Bedroom Door Signs – PlayStation & Xbox – Bundle of 3, brand: PlayStation, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797432787.510825,
+      "detected_at": "2026-12-16T14:53:07.510825+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-16T14:53:07.510825+00:00"
+    },
+    "11237091122": {
+      "id": "11237091122",
+      "title": "XBOX/PS5 thumb grips - GTA 6 design, brand: PlayStation, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797434394.8383574,
+      "detected_at": "2026-12-16T15:19:54.838357+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
