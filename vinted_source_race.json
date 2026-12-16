@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11110679420": {
-      "id": "11110679420",
-      "title": "Xbox series 1s controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796569287.770851,
-      "detected_at": "2026-12-06T15:01:27.770851+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T15:01:27.770851+00:00"
-    },
-    "11110721924": {
-      "id": "11110721924",
-      "title": "Console and controller brackets, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796569412.2005801,
-      "detected_at": "2026-12-06T15:03:32.200580+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T15:03:32.200580+00:00"
-    },
-    "11110776981": {
-      "id": "11110776981",
-      "title": "Xbox controller, brand: transfer, condition: Good, size: S, 1.00 £, 1.38 £",
-      "detected_epoch": 1796569661.4416618,
-      "detected_at": "2026-12-06T15:07:41.441662+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11110821511": {
-      "id": "11110821511",
-      "title": "Build a bear Xbox controller, brand: Build A Bear Workshop, condition: Very good, size: One size, 2.00 £, 2.46 £",
-      "detected_epoch": 1796569781.675485,
-      "detected_at": "2026-12-06T15:09:41.675485+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T15:09:41.675485+00:00"
-    },
-    "11111612685": {
-      "id": "11111612685",
-      "title": "xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796572546.00131,
-      "detected_at": "2026-12-06T15:55:46.001310+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11112139433": {
-      "id": "11112139433",
-      "title": "Red Xbox controller, brand: Xbox, condition: Good, 9.00 £, 10.15 £",
-      "detected_epoch": 1796574312.3544211,
-      "detected_at": "2026-12-06T16:25:12.354421+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T16:25:12.354421+00:00"
-    },
     "11112131882": {
       "id": "11112131882",
       "title": "XBOX one controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
@@ -4502,6 +4448,60 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11238089858": {
+      "id": "11238089858",
+      "title": "Wireless controller for Xbox 1, brand: Xbox, condition: Good, 9.00 £, 10.15 £",
+      "detected_epoch": 1797439828.4482758,
+      "detected_at": "2026-12-16T16:50:28.448276+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11238160564": {
+      "id": "11238160564",
+      "title": "Xbox One Controller Tested Working Fast Post, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797440196.5899365,
+      "detected_at": "2026-12-16T16:56:36.589936+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11238249651": {
+      "id": "11238249651",
+      "title": "Xbox one wireless controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1797440568.0897136,
+      "detected_at": "2026-12-16T17:02:48.089714+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-16T17:02:48.089714+00:00"
+    },
+    "11238249408": {
+      "id": "11238249408",
+      "title": "Twin Xbox Controller charger, brand: Venom, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797440568.8661263,
+      "detected_at": "2026-12-16T17:02:48.866126+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-16T17:02:48.866126+00:00"
+    },
+    "11238359644": {
+      "id": "11238359644",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797441183.047973,
+      "detected_at": "2026-12-16T17:13:03.047973+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11238462497": {
+      "id": "11238462497",
+      "title": "Gioteck VX4 Wireless Ergonomic Controller Black for Xbox One/Series X|S/PC, brand: Gioteck, condition: Good, 5.99 £, 6.99 £",
+      "detected_epoch": 1797441679.748681,
+      "detected_at": "2026-12-16T17:21:19.748681+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-16T17:21:19.748681+00:00"
     }
   }
 }
