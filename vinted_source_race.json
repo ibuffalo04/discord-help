@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11114970284": {
-      "id": "11114970284",
-      "title": "Xbox one wireless controller, brand: Xbox, condition: Satisfactory, 7.00 £, 8.05 £",
-      "detected_epoch": 1796583936.5108447,
-      "detected_at": "2026-12-06T19:05:36.510845+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T19:05:36.510845+00:00"
-    },
-    "11115107621": {
-      "id": "11115107621",
-      "title": "Xbox 1 s controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796584435.4296215,
-      "detected_at": "2026-12-06T19:13:55.429621+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T19:13:55.429621+00:00"
-    },
-    "11115140840": {
-      "id": "11115140840",
-      "title": "Xbox Wireless Controller in black, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796584556.9036546,
-      "detected_at": "2026-12-06T19:15:56.903655+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T19:15:56.903655+00:00"
-    },
     "11115246708": {
       "id": "11115246708",
       "title": "Xbox one Transparent Controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-16T19:16:26.597472+00:00"
+    },
+    "11228969800": {
+      "id": "11228969800",
+      "title": "Xbox one controller PowerA, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797449699.7909975,
+      "detected_at": "2026-12-16T19:34:59.790998+00:00",
+      "vinted_uploaded_display": "a day ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11240084441": {
+      "id": "11240084441",
+      "title": "xbox series controller, brand: Backbone, condition: New without tags, 11.00 £, 12.25 £",
+      "detected_epoch": 1797449942.9798331,
+      "detected_at": "2026-12-16T19:39:02.979833+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11240177715": {
+      "id": "11240177715",
+      "title": "Xbox one wireless controller working, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1797450434.627656,
+      "detected_at": "2026-12-16T19:47:14.627656+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
