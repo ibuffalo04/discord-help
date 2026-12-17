@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11117036517": {
-      "id": "11117036517",
-      "title": "Xbox one controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796591536.2588835,
-      "detected_at": "2026-12-06T21:12:16.258883+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11117057168": {
-      "id": "11117057168",
-      "title": "10m Braided 3.5mm TRRS Audio & Mic Extension Cable Male to Female– PS4 / Xbox / PC, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796591661.899194,
-      "detected_at": "2026-12-06T21:14:21.899194+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11117111844": {
       "id": "11117111844",
       "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11244819059": {
+      "id": "11244819059",
+      "title": "Charging station for Xbox controller please read description, brand: Venom, condition: Satisfactory, 2.00 £, 2.80 £",
+      "detected_epoch": 1797502686.5086577,
+      "detected_at": "2026-12-17T10:18:06.508658+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11245091755": {
+      "id": "11245091755",
+      "title": "control pad, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797504659.8867188,
+      "detected_at": "2026-12-17T10:50:59.886719+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-17T10:50:59.886719+00:00"
     }
   }
 }
