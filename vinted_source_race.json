@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11117111844": {
-      "id": "11117111844",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796591799.5528786,
-      "detected_at": "2026-12-06T21:16:39.552879+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T21:16:39.552879+00:00"
-    },
-    "11117729733": {
-      "id": "11117729733",
-      "title": "Xbox one controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796594682.5034542,
-      "detected_at": "2026-12-06T22:04:42.503454+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T22:04:42.503454+00:00"
-    },
     "11117965004": {
       "id": "11117965004",
       "title": "Xbox series S controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-17T10:50:59.886719+00:00"
+    },
+    "11245269712": {
+      "id": "11245269712",
+      "title": "Xbox Controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797505904.391342,
+      "detected_at": "2026-12-17T11:11:44.391342+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-17T11:11:44.391342+00:00"
+    },
+    "11245445406": {
+      "id": "11245445406",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797507146.2088442,
+      "detected_at": "2026-12-17T11:32:26.208844+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-17T11:32:26.208844+00:00"
     }
   }
 }
