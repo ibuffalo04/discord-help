@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11119191561": {
-      "id": "11119191561",
-      "title": "Xbox controller rechargeable battery, brand: Xbox, condition: Very good, 7.25 £, 8.31 £",
-      "detected_epoch": 1796605865.9107022,
-      "detected_at": "2026-12-07T01:11:05.910702+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11119538560": {
-      "id": "11119538560",
-      "title": "Xbox controller, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
-      "detected_epoch": 1796609487.0208178,
-      "detected_at": "2026-12-07T02:11:27.020818+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-07T02:11:27.020818+00:00"
-    },
-    "11121905950": {
-      "id": "11121905950",
-      "title": "White xbox one controller, brand: Xbox, condition: Satisfactory, 3.99 £, 4.89 £",
-      "detected_epoch": 1796639462.5420358,
-      "detected_at": "2026-12-07T10:31:02.542036+00:00",
-      "vinted_uploaded_display": "9 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11121719504": {
       "id": "11121719504",
       "title": "See-Through Led Controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11247793703": {
+      "id": "11247793703",
+      "title": "Venus Xbox controller batteries rechargeable, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797522493.5975437,
+      "detected_at": "2026-12-17T15:48:13.597544+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11247972488": {
+      "id": "11247972488",
+      "title": "Xbox single duvet set, brand: Xbox, condition: New without tags, size: Single, 12.00 £, 13.30 £",
+      "detected_epoch": 1797523482.1489418,
+      "detected_at": "2026-12-17T16:04:42.148942+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-17T16:04:42.148942+00:00"
+    },
+    "11248032593": {
+      "id": "11248032593",
+      "title": "Key bord Xbox series x, brand: Xbox, condition: Very good, 3.00 £, 3.85 £",
+      "detected_epoch": 1797523853.6732647,
+      "detected_at": "2026-12-17T16:10:53.673265+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-17T16:10:53.673265+00:00"
     }
   }
 }
