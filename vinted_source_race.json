@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11118689848": {
-      "id": "11118689848",
-      "title": "Strike pack dominator Xbox, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796601037.8096411,
-      "detected_at": "2026-12-06T23:50:37.809641+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T23:50:37.809641+00:00"
-    },
-    "11118701411": {
-      "id": "11118701411",
-      "title": "Xbox series S controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796601163.400137,
-      "detected_at": "2026-12-06T23:52:43.400137+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-06T23:52:43.400137+00:00"
-    },
-    "11118802326": {
-      "id": "11118802326",
-      "title": "Xbox series x controller read description, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
-      "detected_epoch": 1796602031.775219,
-      "detected_at": "2026-12-07T00:07:11.775219+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-07T00:07:11.775219+00:00"
-    },
     "11119191561": {
       "id": "11119191561",
       "title": "Xbox controller rechargeable battery, brand: Xbox, condition: Very good, 7.25 £, 8.31 £",
@@ -4499,6 +4472,33 @@
       "title": "Xbox Rockband USB hub, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
       "detected_epoch": 1797516786.9366744,
       "detected_at": "2026-12-17T14:13:06.936674+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11247326259": {
+      "id": "11247326259",
+      "title": "Xbox One controller - PowerA brand, brand: PowerA, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797519625.5585175,
+      "detected_at": "2026-12-17T15:00:25.558517+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11247666400": {
+      "id": "11247666400",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797521613.6329012,
+      "detected_at": "2026-12-17T15:33:33.632901+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-17T15:33:33.632901+00:00"
+    },
+    "11247696625": {
+      "id": "11247696625",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797521863.8899581,
+      "detected_at": "2026-12-17T15:37:43.889958+00:00",
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
