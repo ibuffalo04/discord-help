@@ -1,28 +1,6 @@
 {
   "runs": [
     {
-      "record_id": "47638674615-1-1796552957",
-      "github_run_id": "47638674615",
-      "github_run_attempt": "1",
-      "github_event_name": "schedule",
-      "started_at": "2026-12-06T10:29:18.116245+00:00",
-      "ended_at": "2026-12-06T11:24:21.999008+00:00",
-      "outcome": "completed_full_run",
-      "survival_seconds": 3304,
-      "survival_minutes": 55.07,
-      "checks": 585,
-      "cf_ray": null,
-      "cf_edge": null,
-      "ip": "20.161.30.84",
-      "country": "United States",
-      "country_code": "US",
-      "region": "Virginia",
-      "city": "Boydton",
-      "asn": "AS8075",
-      "network_org": "Microsoft Corporation",
-      "lookup_source": "ipapi.co"
-    },
-    {
       "record_id": "47648550505-1-1796559543",
       "github_run_id": "47648550505",
       "github_run_attempt": "1",
@@ -5498,6 +5476,28 @@
       "city": "Boardman",
       "asn": "AS16509",
       "network_org": "Amazon.com, Inc.",
+      "lookup_source": "ipapi.co"
+    },
+    {
+      "record_id": "50365283933-1-1797623445",
+      "github_run_id": "50365283933",
+      "github_run_attempt": "1",
+      "github_event_name": "workflow_dispatch",
+      "started_at": "2026-12-18T19:50:45.934358+00:00",
+      "ended_at": "2026-12-18T19:50:46.049557+00:00",
+      "outcome": "cloudflare_challenge",
+      "survival_seconds": 0,
+      "survival_minutes": 0.0,
+      "checks": 1,
+      "cf_ray": "a6c0b2c9be28f009-IAD",
+      "cf_edge": "IAD",
+      "ip": "40.75.14.226",
+      "country": "United States",
+      "country_code": "US",
+      "region": "Virginia",
+      "city": "Boydton",
+      "asn": "AS8075",
+      "network_org": "Microsoft Corporation",
       "lookup_source": "ipapi.co"
     }
   ]
