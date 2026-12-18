@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11136451050": {
-      "id": "11136451050",
-      "title": "Xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796732883.0453353,
-      "detected_at": "2026-12-08T12:28:03.045335+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T12:28:03.045335+00:00"
-    },
-    "11136532637": {
-      "id": "11136532637",
-      "title": "xbox series x/s controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
-      "detected_epoch": 1796733254.9655855,
-      "detected_at": "2026-12-08T12:34:14.965585+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T12:34:14.965585+00:00"
-    },
-    "11136552698": {
-      "id": "11136552698",
-      "title": "Xbox controller charger, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796733376.0266092,
-      "detected_at": "2026-12-08T12:36:16.026609+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T12:36:16.026609+00:00"
-    },
-    "11138706209": {
-      "id": "11138706209",
-      "title": "Xbox remote, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1796743579.3827522,
-      "detected_at": "2026-12-08T15:26:19.382752+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T15:26:19.382752+00:00"
-    },
     "11138754683": {
       "id": "11138754683",
       "title": "Xbox remote, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11255329023": {
+      "id": "11255329023",
+      "title": "Xbox Series X FC24, condition: Very good, 1.50 £, 2.28 £",
+      "detected_epoch": 1797594916.6700826,
+      "detected_at": "2026-12-18T11:55:16.670083+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11255356447": {
+      "id": "11255356447",
+      "title": "Xbox 1 controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1797595164.3754048,
+      "detected_at": "2026-12-18T11:59:24.375405+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11255492065": {
+      "id": "11255492065",
+      "title": "xbox one untested controlled, brand: Xbox, condition: Good, 7.99 £, 9.09 £",
+      "detected_epoch": 1797596146.7943006,
+      "detected_at": "2026-12-18T12:15:46.794301+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-18T12:15:46.794301+00:00"
+    },
+    "11255536159": {
+      "id": "11255536159",
+      "title": "Xbox controller charger for Xbox one, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797596514.949483,
+      "detected_at": "2026-12-18T12:21:54.949483+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-18T12:21:54.949483+00:00"
     }
   }
 }
