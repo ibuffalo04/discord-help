@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11132746478": {
-      "id": "11132746478",
-      "title": "Elf Xbox controller, brand: Elf On The Shelf, condition: New without tags, 3.50 £, 4.38 £",
-      "detected_epoch": 1796697841.7490256,
-      "detected_at": "2026-12-08T02:44:01.749026+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11134059217": {
       "id": "11134059217",
       "title": "Ps4 controller xbox style, brand: PlayStation, condition: Very good, 9.00 £, 10.15 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-17T22:35:31.739896+00:00"
+    },
+    "11250272068": {
+      "id": "11250272068",
+      "title": "Thumb grips set for gaming controllers fits Xbox one PS5 PS4 etc, condition: Very good, 2.00 £, 2.80 £",
+      "detected_epoch": 1797549256.8598354,
+      "detected_at": "2026-12-17T23:14:16.859835+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
