@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11142495479": {
-      "id": "11142495479",
-      "title": "Nyko Xbox controller, brand: Nyko, condition: Good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796759601.5418332,
-      "detected_at": "2026-12-08T19:53:21.541833+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11142599583": {
-      "id": "11142599583",
-      "title": "Xbox one wireless controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796759971.329681,
-      "detected_at": "2026-12-08T19:59:31.329681+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T19:59:31.329681+00:00"
-    },
-    "11142709183": {
-      "id": "11142709183",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796760464.8286874,
-      "detected_at": "2026-12-08T20:07:44.828687+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11142907516": {
       "id": "11142907516",
       "title": "XBOX Official Gamer Light/Lamp Controller-Lights Up Green-Micro USB Or Batteries-Christmas Gift, brand: Xbox, condition: Very good, 2.99 £, 3.84 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-18T20:28:44.648718+00:00"
+    },
+    "11260237418": {
+      "id": "11260237418",
+      "title": "Xbox one controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797627493.080182,
+      "detected_at": "2026-12-18T20:58:13.080182+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-18T20:58:13.080182+00:00"
+    },
+    "11260269221": {
+      "id": "11260269221",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 6.50 £, 7.53 £",
+      "detected_epoch": 1797627741.2239301,
+      "detected_at": "2026-12-18T21:02:21.223930+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-18T21:02:21.223930+00:00"
+    },
+    "11260536339": {
+      "id": "11260536339",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797629821.9731717,
+      "detected_at": "2026-12-18T21:37:01.973172+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
