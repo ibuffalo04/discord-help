@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11142955816": {
-      "id": "11142955816",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796761446.9017363,
-      "detected_at": "2026-12-08T20:24:06.901736+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T20:24:06.901736+00:00"
-    },
-    "11142944504": {
-      "id": "11142944504",
-      "title": "Xbox series S X  controller charger, brand: Xbox, condition: Very good, 7.00 £, 8.05 £",
-      "detected_epoch": 1796761447.6166914,
-      "detected_at": "2026-12-08T20:24:07.616691+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T20:24:07.616691+00:00"
-    },
-    "11143296522": {
-      "id": "11143296522",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796763065.6049366,
-      "detected_at": "2026-12-08T20:51:05.604937+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11143464685": {
       "id": "11143464685",
       "title": "Xbox One Controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-18T22:11:19.128909+00:00"
+    },
+    "11261046227": {
+      "id": "11261046227",
+      "title": "full xbox controller customisation kit, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797634568.337963,
+      "detected_at": "2026-12-18T22:56:08.337963+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-18T22:56:08.337963+00:00"
+    },
+    "11261165172": {
+      "id": "11261165172",
+      "title": "Powers Xbox controller, brand: PowerA, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797636026.1927385,
+      "detected_at": "2026-12-18T23:20:26.192739+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11261241311": {
+      "id": "11261241311",
+      "title": "Xbox one controller, brand: Xbox, condition: Good, 13.00 £, 14.35 £",
+      "detected_epoch": 1797636997.5251665,
+      "detected_at": "2026-12-18T23:36:37.525167+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-18T23:36:37.525167+00:00"
     }
   }
 }
