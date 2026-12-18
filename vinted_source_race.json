@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11136032660": {
-      "id": "11136032660",
-      "title": "Xbox Controller New, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1796730769.0736434,
-      "detected_at": "2026-12-08T11:52:49.073643+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11136451050": {
       "id": "11136451050",
       "title": "Xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4500,6 +4491,15 @@
       "detected_epoch": 1797578565.404211,
       "detected_at": "2026-12-18T07:22:45.404211+00:00",
       "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11254256497": {
+      "id": "11254256497",
+      "title": "Xbox pad, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797586349.691052,
+      "detected_at": "2026-12-18T09:32:29.691052+00:00",
+      "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
