@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11144033054": {
-      "id": "11144033054",
-      "title": "XBox Controller Clamp & Mount, brand: DOBE, condition: New without tags, 2.50 £, 3.33 £",
-      "detected_epoch": 1796766776.5441403,
-      "detected_at": "2026-12-08T21:52:56.544140+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T21:52:56.544140+00:00"
-    },
-    "11144316072": {
-      "id": "11144316072",
-      "title": "a3 xbox illusion art - lenticular print - changes design when viewed from different angles, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1796768515.3892605,
-      "detected_at": "2026-12-08T22:21:55.389261+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11144420339": {
-      "id": "11144420339",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796769269.2203481,
-      "detected_at": "2026-12-08T22:34:29.220348+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11144529776": {
       "id": "11144529776",
       "title": "Front Plate For Xbox Series X|S Controller, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-19T01:02:42.737711+00:00"
+    },
+    "11264163605": {
+      "id": "11264163605",
+      "title": "Nintendo Controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797679511.436905,
+      "detected_at": "2026-12-19T11:25:11.436905+00:00",
+      "vinted_uploaded_display": "4 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11263088769": {
+      "id": "11263088769",
+      "title": "5 x Xbox Series S / X Controller Modules, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797679512.4063656,
+      "detected_at": "2026-12-19T11:25:12.406366+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2026-12-19T09:25:12.406366+00:00"
+    },
+    "11264401776": {
+      "id": "11264401776",
+      "title": "Xbox blue controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1797680735.2314274,
+      "detected_at": "2026-12-19T11:45:35.231427+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-19T11:45:35.231427+00:00"
     }
   }
 }
