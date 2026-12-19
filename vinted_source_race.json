@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11143464685": {
-      "id": "11143464685",
-      "title": "Xbox One Controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
-      "detected_epoch": 1796763807.6279643,
-      "detected_at": "2026-12-08T21:03:27.627964+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11143486928": {
-      "id": "11143486928",
-      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
-      "detected_epoch": 1796763929.4355655,
-      "detected_at": "2026-12-08T21:05:29.435565+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11143639117": {
-      "id": "11143639117",
-      "title": "Xbox remotes, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1796764664.6191735,
-      "detected_at": "2026-12-08T21:17:44.619174+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11143791100": {
-      "id": "11143791100",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
-      "detected_epoch": 1796765409.5001943,
-      "detected_at": "2026-12-08T21:30:09.500194+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11144033054": {
       "id": "11144033054",
       "title": "XBox Controller Clamp & Mount, brand: DOBE, condition: New without tags, 2.50 £, 3.33 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-18T23:36:37.525167+00:00"
+    },
+    "11261437629": {
+      "id": "11261437629",
+      "title": "White Xbox one controller tested working, brand: Xbox, condition: Very good, 11.00 £, 12.25 £",
+      "detected_epoch": 1797639950.3368948,
+      "detected_at": "2026-12-19T00:25:50.336895+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-19T00:25:50.336895+00:00"
+    },
+    "11261448277": {
+      "id": "11261448277",
+      "title": "Xbox one series s/X controller hosuing, brand: Xbox, condition: Very good, 7.50 £, 8.58 £",
+      "detected_epoch": 1797640196.9841044,
+      "detected_at": "2026-12-19T00:29:56.984104+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11261556100": {
+      "id": "11261556100",
+      "title": "Empty Box Only Xbox Series X/S & One Heart Breaker Special Edition Controller, brand: Xbox, condition: New without tags, 9.99 £, 11.19 £",
+      "detected_epoch": 1797642039.4180248,
+      "detected_at": "2026-12-19T01:00:39.418025+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11261567052": {
+      "id": "11261567052",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797642162.737711,
+      "detected_at": "2026-12-19T01:02:42.737711+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-19T01:02:42.737711+00:00"
     }
   }
 }
