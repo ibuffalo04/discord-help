@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11144571524": {
-      "id": "11144571524",
-      "title": "Xbox one controller all black, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
-      "detected_epoch": 1796770371.738615,
-      "detected_at": "2026-12-08T22:52:51.738615+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11144609742": {
       "id": "11144609742",
       "title": "Xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11265354876": {
+      "id": "11265354876",
+      "title": "Xbox one 2016 Black official wireless controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797686355.4873016,
+      "detected_at": "2026-12-19T13:19:15.487302+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-19T13:19:15.487302+00:00"
     }
   }
 }
