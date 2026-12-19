@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11144609742": {
-      "id": "11144609742",
-      "title": "Xbox one controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796770622.1673913,
-      "detected_at": "2026-12-08T22:57:02.167391+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T22:57:02.167391+00:00"
-    },
-    "11144619205": {
-      "id": "11144619205",
-      "title": "White Xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
-      "detected_epoch": 1796770743.2638361,
-      "detected_at": "2026-12-08T22:59:03.263836+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11144705761": {
       "id": "11144705761",
       "title": "Controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-19T13:19:15.487302+00:00"
+    },
+    "11266420723": {
+      "id": "11266420723",
+      "title": "Riot PWR Xbox gaming controller for iPhone, brand: Xbox, condition: New with tags, 9.00 £, 10.15 £",
+      "detected_epoch": 1797692446.759238,
+      "detected_at": "2026-12-19T15:00:46.759238+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-19T15:00:46.759238+00:00"
+    },
+    "11266671193": {
+      "id": "11266671193",
+      "title": "Official Original Xbox Controller S (Black) Untested – Cosmetic Wear, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797693535.67,
+      "detected_at": "2026-12-19T15:18:55.670000+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-19T15:18:55.670000+00:00"
     }
   }
 }
