@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11144529776": {
-      "id": "11144529776",
-      "title": "Front Plate For Xbox Series X|S Controller, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796769996.202488,
-      "detected_at": "2026-12-08T22:46:36.202488+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T22:46:36.202488+00:00"
-    },
-    "11144526406": {
-      "id": "11144526406",
-      "title": "White Xbox One controller, brand: Xbox, condition: Satisfactory, 3.50 £, 4.38 £",
-      "detected_epoch": 1796769996.780067,
-      "detected_at": "2026-12-08T22:46:36.780067+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11144545288": {
-      "id": "11144545288",
-      "title": "Xbox Series X|S Back side Panels (Blue), brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1796770121.4771566,
-      "detected_at": "2026-12-08T22:48:41.477157+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-08T22:48:41.477157+00:00"
-    },
     "11144571524": {
       "id": "11144571524",
       "title": "Xbox one controller all black, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-19T11:45:35.231427+00:00"
+    },
+    "11245089675": {
+      "id": "11245089675",
+      "title": "Xbox wireless controller blue, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797681105.250954,
+      "detected_at": "2026-12-19T11:51:45.250954+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-19T11:51:45.250954+00:00"
+    },
+    "11264693690": {
+      "id": "11264693690",
+      "title": "Xbox One controller - stick drift, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1797682575.8298519,
+      "detected_at": "2026-12-19T12:16:15.829852+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11264776807": {
+      "id": "11264776807",
+      "title": "Venom xbox batteries and charger for Xbox one, brand: Xbox, condition: Good, 6.00 £, 7.00 £",
+      "detected_epoch": 1797683065.700347,
+      "detected_at": "2026-12-19T12:24:25.700347+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
