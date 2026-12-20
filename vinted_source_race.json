@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11153535608": {
-      "id": "11153535608",
-      "title": "Xbox One Controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
-      "detected_epoch": 1796838877.4274473,
-      "detected_at": "2026-12-09T17:54:37.427447+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-09T17:54:37.427447+00:00"
-    },
-    "11153595020": {
-      "id": "11153595020",
-      "title": "Xbox one controller high advanced has paddles at extra buttons at back has voice change, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
-      "detected_epoch": 1796839123.9155555,
-      "detected_at": "2026-12-09T17:58:43.915555+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-09T17:58:43.915555+00:00"
-    },
-    "11153668339": {
-      "id": "11153668339",
-      "title": "Xbox Black \"For The Win\" Gaming Joggers Lounge Bottoms, brand: Xbox, condition: Good, size: 13 years / 158 cm, 4.00 £, 4.62 £",
-      "detected_epoch": 1796839506.9404075,
-      "detected_at": "2026-12-09T18:05:06.940408+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11153950880": {
-      "id": "11153950880",
-      "title": "xbox pulse red controller box only, brand: Xbox, condition: Good, 2.99 £, 3.84 £",
-      "detected_epoch": 1796840635.76565,
-      "detected_at": "2026-12-09T18:23:55.765650+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-09T18:23:55.765650+00:00"
-    },
-    "11154377954": {
-      "id": "11154377954",
-      "title": "xbox controller blue and white, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1796842518.0957012,
-      "detected_at": "2026-12-09T18:55:18.095701+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-09T18:55:18.095701+00:00"
-    },
     "11154368054": {
       "id": "11154368054",
       "title": "Xbox mini light, brand: Xbox, condition: Very good, 3.50 £, 4.38 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11281110941": {
+      "id": "11281110941",
+      "title": "Xbox comtroller battery, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
+      "detected_epoch": 1797805783.7445226,
+      "detected_at": "2026-12-20T22:29:43.744523+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11280637769": {
+      "id": "11280637769",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797805784.8928995,
+      "detected_at": "2026-12-20T22:29:44.892900+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2026-12-20T20:29:44.892900+00:00"
+    },
+    "11282144905": {
+      "id": "11282144905",
+      "title": "Official Xbox One Wireless Controller – Metallic Grey / Black, brand: Xbox, condition: New without tags, 11.00 £, 12.25 £",
+      "detected_epoch": 1797806759.2677581,
+      "detected_at": "2026-12-20T22:45:59.267758+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11282299185": {
+      "id": "11282299185",
+      "title": "xbox controller, brand: Xbox, condition: Satisfactory, 2.00 £, 2.80 £",
+      "detected_epoch": 1797808224.677293,
+      "detected_at": "2026-12-20T23:10:24.677293+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11282359627": {
+      "id": "11282359627",
+      "title": "Only box, brand: Xbox, condition: Very good, 3.00 £, 3.85 £",
+      "detected_epoch": 1797808835.8637662,
+      "detected_at": "2026-12-20T23:20:35.863766+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-20T23:20:35.863766+00:00"
     }
   }
 }
