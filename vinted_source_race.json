@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11155841624": {
-      "id": "11155841624",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
-      "detected_epoch": 1796848925.16594,
-      "detected_at": "2026-12-09T20:42:05.165940+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-09T20:42:05.165940+00:00"
-    },
-    "11157269603": {
-      "id": "11157269603",
-      "title": "Xbox controller batteries, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796876070.8916883,
-      "detected_at": "2026-12-10T04:14:30.891688+00:00",
-      "vinted_uploaded_display": "5 hours ago",
-      "approx_age_seconds": 18000,
-      "approx_listed_at": "2026-12-09T23:14:30.891688+00:00"
-    },
     "11156412730": {
       "id": "11156412730",
       "title": "xbox controller charger, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11286154437": {
+      "id": "11286154437",
+      "title": "Xbox One controller in white., brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797859522.5287943,
+      "detected_at": "2026-12-21T13:25:22.528794+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11286485682": {
+      "id": "11286485682",
+      "title": "Xbox Elite series 2 controller original empty Box & inserts – box only, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797861734.3860462,
+      "detected_at": "2026-12-21T14:02:14.386046+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-21T14:02:14.386046+00:00"
     }
   }
 }
