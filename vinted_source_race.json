@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11156412730": {
-      "id": "11156412730",
-      "title": "xbox controller charger, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1796876072.1567326,
-      "detected_at": "2026-12-10T04:14:32.156733+00:00",
-      "vinted_uploaded_display": "6 hours ago",
-      "approx_age_seconds": 21600,
-      "approx_listed_at": "2026-12-09T22:14:32.156733+00:00"
-    },
-    "11156929827": {
-      "id": "11156929827",
-      "title": "Baby Xbox controller, brand: Action, condition: Very good, size: 18-24 months / 86 cm, 1.00 £, 1.38 £",
-      "detected_epoch": 1796876072.8537743,
-      "detected_at": "2026-12-10T04:14:32.853774+00:00",
-      "vinted_uploaded_display": "5 hours ago",
-      "approx_age_seconds": 18000,
-      "approx_listed_at": "2026-12-09T23:14:32.853774+00:00"
-    },
-    "11161096997": {
-      "id": "11161096997",
-      "title": "Xbox One White Controller- Stick Drift, brand: Microsoft, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796901636.6943955,
-      "detected_at": "2026-12-10T11:20:36.694396+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11161198888": {
-      "id": "11161198888",
-      "title": "Next. Black & Green Xbox Design Reversible Double Duvet Set., brand: Next, condition: Very good, size: Double, 5.00 £, 5.95 £",
-      "detected_epoch": 1796902242.5647402,
-      "detected_at": "2026-12-10T11:30:42.564740+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11161322099": {
-      "id": "11161322099",
-      "title": "Xbox wall mount, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796902968.0772576,
-      "detected_at": "2026-12-10T11:42:48.077258+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11161437276": {
-      "id": "11161437276",
-      "title": "Cushion xbox, brand: Xbox, condition: Satisfactory, 2.00 £, 2.46 £",
-      "detected_epoch": 1796903696.0724123,
-      "detected_at": "2026-12-10T11:54:56.072412+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11161614681": {
       "id": "11161614681",
       "title": "Xbox controller rechargeable batteries, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
@@ -4502,6 +4448,60 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-21T14:02:14.386046+00:00"
+    },
+    "11286637225": {
+      "id": "11286637225",
+      "title": "Rechargeable battery for controlled Xbox, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1797862729.3079567,
+      "detected_at": "2026-12-21T14:18:49.307957+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-21T14:18:49.307957+00:00"
+    },
+    "11180003454": {
+      "id": "11180003454",
+      "title": "3d printed mini steering wheel for game controllers, brand: Xbox, condition: New without tags, 6.50 £, 7.53 £",
+      "detected_epoch": 1797862852.9850502,
+      "detected_at": "2026-12-21T14:20:52.985050+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11286722861": {
+      "id": "11286722861",
+      "title": "X box controller no charger wire, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1797863346.204493,
+      "detected_at": "2026-12-21T14:29:06.204493+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11286800378": {
+      "id": "11286800378",
+      "title": "X box controller not used for awhile, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1797863839.7454402,
+      "detected_at": "2026-12-21T14:37:19.745440+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11286819576": {
+      "id": "11286819576",
+      "title": "X box controller not been used for awhile, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1797863964.16098,
+      "detected_at": "2026-12-21T14:39:24.160980+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-21T14:39:24.160980+00:00"
+    },
+    "11286902206": {
+      "id": "11286902206",
+      "title": "Xbox series x controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1797864456.9077086,
+      "detected_at": "2026-12-21T14:47:36.907709+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-21T14:47:36.907709+00:00"
     }
   }
 }
