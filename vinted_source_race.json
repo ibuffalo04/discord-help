@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11154368054": {
-      "id": "11154368054",
-      "title": "Xbox mini light, brand: Xbox, condition: Very good, 3.50 £, 4.38 £",
-      "detected_epoch": 1796842519.1050954,
-      "detected_at": "2026-12-09T18:55:19.105095+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11154700353": {
-      "id": "11154700353",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1796843885.3235755,
-      "detected_at": "2026-12-09T19:18:05.323575+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-09T19:18:05.323575+00:00"
-    },
     "11154676960": {
       "id": "11154676960",
       "title": "XBOX Controller, brand: Xbox, condition: Satisfactory, 6.00 £, 7.00 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-20T23:20:35.863766+00:00"
+    },
+    "11282692722": {
+      "id": "11282692722",
+      "title": "Xbox one/pc controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797819222.4043105,
+      "detected_at": "2026-12-21T02:13:42.404310+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11282533084": {
+      "id": "11282533084",
+      "title": "white xbox controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1797819224.0306993,
+      "detected_at": "2026-12-21T02:13:44.030699+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2026-12-21T00:13:44.030699+00:00"
     }
   }
 }
