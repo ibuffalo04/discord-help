@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11167443896": {
-      "id": "11167443896",
-      "title": "Xbox one controller, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
-      "detected_epoch": 1796933419.774576,
-      "detected_at": "2026-12-10T20:10:19.774576+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-10T20:10:19.774576+00:00"
-    },
     "11167516269": {
       "id": "11167516269",
       "title": "Xbox one controller black, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11293393208": {
+      "id": "11293393208",
+      "title": "Xbox one battery, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1797952923.2870507,
+      "detected_at": "2026-12-22T15:22:03.287051+00:00",
+      "vinted_uploaded_display": "5 hours ago",
+      "approx_age_seconds": 18000,
+      "approx_listed_at": "2026-12-22T10:22:03.287051+00:00"
     }
   }
 }
