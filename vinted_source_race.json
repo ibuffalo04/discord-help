@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11167516269": {
-      "id": "11167516269",
-      "title": "Xbox one controller black, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
-      "detected_epoch": 1796933788.8447738,
-      "detected_at": "2026-12-10T20:16:28.844774+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11167546099": {
-      "id": "11167546099",
-      "title": "Genuine Xbox black faceplate, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796933913.2987294,
-      "detected_at": "2026-12-10T20:18:33.298729+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11167779673": {
-      "id": "11167779673",
-      "title": "Steam controller, brand: Microsoft, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1796935028.5310585,
-      "detected_at": "2026-12-10T20:37:08.531059+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11167849653": {
-      "id": "11167849653",
-      "title": "xbox controller, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1796935403.6141148,
-      "detected_at": "2026-12-10T20:43:23.614115+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11170783676": {
-      "id": "11170783676",
-      "title": "Bundle 3x Rechargeable Battery Packs Xbox One Wireless Controllers (2x Venom, 1x Stealth USB-C), brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796973934.8768013,
-      "detected_at": "2026-12-11T07:25:34.876801+00:00",
-      "vinted_uploaded_display": "an hour ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11168783736": {
       "id": "11168783736",
       "title": "Xbox controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "5 hours ago",
       "approx_age_seconds": 18000,
       "approx_listed_at": "2026-12-22T10:22:03.287051+00:00"
+    },
+    "11296198105": {
+      "id": "11296198105",
+      "title": "xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
+      "detected_epoch": 1797954561.8317719,
+      "detected_at": "2026-12-22T15:49:21.831772+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-22T15:49:21.831772+00:00"
+    },
+    "11296190111": {
+      "id": "11296190111",
+      "title": "Xbox one controllers - TWO, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797954562.584625,
+      "detected_at": "2026-12-22T15:49:22.584625+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11296278549": {
+      "id": "11296278549",
+      "title": "black xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1797955172.3308864,
+      "detected_at": "2026-12-22T15:59:32.330886+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-22T15:59:32.330886+00:00"
+    },
+    "11296350872": {
+      "id": "11296350872",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797955663.6923506,
+      "detected_at": "2026-12-22T16:07:43.692351+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-22T16:07:43.692351+00:00"
+    },
+    "11296620459": {
+      "id": "11296620459",
+      "title": "Collective minds Xbox Strike pack Vista, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1797957623.5383608,
+      "detected_at": "2026-12-22T16:40:23.538361+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
