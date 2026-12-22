@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11168783736": {
-      "id": "11168783736",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1796973935.9466116,
-      "detected_at": "2026-12-11T07:25:35.946612+00:00",
-      "vinted_uploaded_display": "9 hours ago",
-      "approx_age_seconds": 32400,
-      "approx_listed_at": "2026-12-10T22:25:35.946612+00:00"
-    },
-    "11168763388": {
-      "id": "11168763388",
-      "title": "Xbox and ps4 controller joblot, brand: Xbox, condition: Satisfactory, 9.99 £, 11.19 £",
-      "detected_epoch": 1796973936.678456,
-      "detected_at": "2026-12-11T07:25:36.678456+00:00",
-      "vinted_uploaded_display": "9 hours ago",
-      "approx_age_seconds": 32400,
-      "approx_listed_at": "2026-12-10T22:25:36.678456+00:00"
-    },
     "11168532496": {
       "id": "11168532496",
       "title": "Xbox one controller, brand: Xbox, condition: Good, 9.99 £, 11.19 £",
@@ -4499,6 +4481,24 @@
       "title": "Collective minds Xbox Strike pack Vista, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
       "detected_epoch": 1797957623.5383608,
       "detected_at": "2026-12-22T16:40:23.538361+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11296760667": {
+      "id": "11296760667",
+      "title": "Gaming controller, brand: Xbox, condition: New with tags, 6.00 £, 7.00 £",
+      "detected_epoch": 1797958597.884518,
+      "detected_at": "2026-12-22T16:56:37.884518+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11296885684": {
+      "id": "11296885684",
+      "title": "Xbox 1s controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1797959453.063268,
+      "detected_at": "2026-12-22T17:10:53.063268+00:00",
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
