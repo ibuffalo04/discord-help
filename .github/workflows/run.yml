@@ -64,8 +64,9 @@ jobs:
         run: |
           set -o pipefail
 
-          # The wrapper runs the original Xbox scanner unchanged
-          # while timing the newer catalogue API in the background.
+          # Keep the normal Actions log visible while also
+          # saving a copy so we can detect a Cloudflare
+          # challenge after the scanner exits.
           python vinted_xbox_race_runner.py | tee vinted_scanner.log
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
@@ -174,3 +175,71 @@ jobs:
 
             exit 1
           fi
+
+      - name: Delete old completed Xbox workflow runs
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CURRENT_RUN_ID: ${{ github.run_id }}
+          DELETE_LIMIT: '100'
+        run: |
+          set +e
+
+          WORKFLOW_FILE="${GITHUB_WORKFLOW_REF#${GITHUB_REPOSITORY}/.github/workflows/}"
+          WORKFLOW_FILE="${WORKFLOW_FILE%@*}"
+
+          echo "Cleaning old completed runs for ${WORKFLOW_FILE}..."
+
+          gh api \
+            --paginate \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2026-03-10" \
+            "/repos/${GITHUB_REPOSITORY}/actions/workflows/${WORKFLOW_FILE}/runs?per_page=100" \
+            --jq '.workflow_runs[] | select(.conclusion != null) | .id' \
+            > /tmp/completed_xbox_runs.txt
+
+          if [ ! -s /tmp/completed_xbox_runs.txt ]; then
+            echo "No old completed Xbox runs to delete."
+            exit 0
+          fi
+
+          # Extra safety: never attempt to delete this run even if GitHub's
+          # status changes unusually while this final step is executing.
+          grep -v "^${CURRENT_RUN_ID}$" /tmp/completed_xbox_runs.txt \
+            | head -n "${DELETE_LIMIT}" \
+            > /tmp/xbox_runs_to_delete.txt
+
+          TOTAL=$(wc -l < /tmp/xbox_runs_to_delete.txt | tr -d ' ')
+
+          if [ "${TOTAL}" -eq 0 ]; then
+            echo "No old completed Xbox runs to delete."
+            exit 0
+          fi
+
+          echo "Deleting up to ${TOTAL} old completed Xbox run(s)..."
+
+          DELETED=0
+          FAILED=0
+
+          while IFS= read -r RUN_ID; do
+            if [ -z "${RUN_ID}" ]; then
+              continue
+            fi
+
+            if gh api \
+              --method DELETE \
+              -H "Accept: application/vnd.github+json" \
+              -H "X-GitHub-Api-Version: 2026-03-10" \
+              "/repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}" \
+              >/dev/null 2>&1
+            then
+              DELETED=$((DELETED + 1))
+            else
+              FAILED=$((FAILED + 1))
+            fi
+          done < /tmp/xbox_runs_to_delete.txt
+
+          echo "Xbox workflow cleanup finished."
+          echo "Deleted: ${DELETED}"
+          echo "Failed/skipped: ${FAILED}"
