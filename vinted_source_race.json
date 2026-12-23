@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11174605582": {
-      "id": "11174605582",
-      "title": "Xbox DVD remote, brand: Xbox, condition: Satisfactory, 4.00 £, 4.90 £",
-      "detected_epoch": 1796998170.4161794,
-      "detected_at": "2026-12-11T14:09:30.416179+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11174950046": {
-      "id": "11174950046",
-      "title": "Xbox Remote Control Light, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1796999994.5851824,
-      "detected_at": "2026-12-11T14:39:54.585182+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11174985766": {
       "id": "11174985766",
       "title": "Xbox Style LED Acrylic Desk Light | RGB Colour Changing | USB or Battery Powered | Gaming Decor, condition: Very good, 5.00 £, 5.95 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-23T17:32:16.978467+00:00"
+    },
+    "11304875611": {
+      "id": "11304875611",
+      "title": "Original Xbox Controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
+      "detected_epoch": 1798048597.9346523,
+      "detected_at": "2026-12-23T17:56:37.934652+00:00",
+      "vinted_uploaded_display": "3 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11304865900": {
+      "id": "11304865900",
+      "title": "Original xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798048598.7446377,
+      "detected_at": "2026-12-23T17:56:38.744638+00:00",
+      "vinted_uploaded_display": "5 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
