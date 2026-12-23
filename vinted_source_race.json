@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11171812766": {
-      "id": "11171812766",
-      "title": "Xbox One Wireless Controller, Black, Model 1708 (Bluetooth), brand: Xbox, condition: Satisfactory, 9.00 £, 10.15 £",
-      "detected_epoch": 1796980993.4652038,
-      "detected_at": "2026-12-11T09:23:13.465204+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-11T09:23:13.465204+00:00"
-    },
-    "11171981173": {
-      "id": "11171981173",
-      "title": "3d print, brand: Xbox, condition: New without tags, 6.00 £, 7.00 £",
-      "detected_epoch": 1796982237.9946096,
-      "detected_at": "2026-12-11T09:43:57.994610+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-11T09:43:57.994610+00:00"
-    },
-    "11171971662": {
-      "id": "11171971662",
-      "title": "3d print, brand: Xbox, condition: New without tags, 5.00 £, 5.95 £",
-      "detected_epoch": 1796982239.339241,
-      "detected_at": "2026-12-11T09:43:59.339241+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11172253846": {
-      "id": "11172253846",
-      "title": "Xbox one, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1796984103.0230956,
-      "detected_at": "2026-12-11T10:15:03.023096+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-11T10:15:03.023096+00:00"
-    },
     "11172747076": {
       "id": "11172747076",
       "title": "Rock candy blue Xbox controller untested, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-23T10:25:31.112656+00:00"
+    },
+    "11302327606": {
+      "id": "11302327606",
+      "title": "Xbox controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798026912.0831723,
+      "detected_at": "2026-12-23T11:55:12.083172+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-23T11:55:12.083172+00:00"
+    },
+    "11302487745": {
+      "id": "11302487745",
+      "title": "untested xbox controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1798028493.834216,
+      "detected_at": "2026-12-23T12:21:33.834216+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11302552071": {
+      "id": "11302552071",
+      "title": "Xbox one phantom controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1798028977.8000119,
+      "detected_at": "2026-12-23T12:29:37.800012+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-23T12:29:37.800012+00:00"
+    },
+    "11302564275": {
+      "id": "11302564275",
+      "title": "Xbox one controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798029106.7627938,
+      "detected_at": "2026-12-23T12:31:46.762794+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-23T12:31:46.762794+00:00"
     }
   }
 }
