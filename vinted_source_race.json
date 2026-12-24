@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11175968003": {
-      "id": "11175968003",
-      "title": "PlayStation 4 & Xbox One Chargers, brand: Venom, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1797005162.2474163,
-      "detected_at": "2026-12-11T16:06:02.247416+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-11T16:06:02.247416+00:00"
-    },
     "11176209045": {
       "id": "11176209045",
       "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11307055974": {
+      "id": "11307055974",
+      "title": "Xbox controller spares and repairs, brand: Xbox, condition: Satisfactory, 3.00 £, 3.85 £",
+      "detected_epoch": 1798082549.5779006,
+      "detected_at": "2026-12-24T03:22:29.577901+00:00",
+      "vinted_uploaded_display": "3 hours ago",
+      "approx_age_seconds": 10800,
+      "approx_listed_at": "2026-12-24T00:22:29.577901+00:00"
     }
   }
 }
