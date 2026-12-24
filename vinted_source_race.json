@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11176209045": {
-      "id": "11176209045",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797006384.3340697,
-      "detected_at": "2026-12-11T16:26:24.334070+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-11T16:26:24.334070+00:00"
-    },
     "11176474468": {
       "id": "11176474468",
       "title": "3D Print, brand: Xbox, condition: New without tags, 6.00 £, 7.00 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "3 hours ago",
       "approx_age_seconds": 10800,
       "approx_listed_at": "2026-12-24T00:22:29.577901+00:00"
+    },
+    "11307950020": {
+      "id": "11307950020",
+      "title": "Wireless controller for Xbox 1, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798096718.1217432,
+      "detected_at": "2026-12-24T07:18:38.121743+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
