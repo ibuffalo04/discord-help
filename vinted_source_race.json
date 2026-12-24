@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11178283258": {
-      "id": "11178283258",
-      "title": "For sale Xbox controller not wireless very good condition, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1797016884.3935273,
-      "detected_at": "2026-12-11T19:21:24.393527+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-11T19:21:24.393527+00:00"
-    },
-    "11181086623": {
-      "id": "11181086623",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797049018.6791644,
-      "detected_at": "2026-12-12T04:16:58.679164+00:00",
-      "vinted_uploaded_display": "3 hours ago",
-      "approx_age_seconds": 10800,
-      "approx_listed_at": "2026-12-12T01:16:58.679164+00:00"
-    },
     "11180595445": {
       "id": "11180595445",
       "title": "xbox controller backs, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11311520994": {
+      "id": "11311520994",
+      "title": "xbox wireless controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798148778.710653,
+      "detected_at": "2026-12-24T21:46:18.710653+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11311531669": {
+      "id": "11311531669",
+      "title": "xbox controllers, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798148900.8662746,
+      "detected_at": "2026-12-24T21:48:20.866275+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-24T21:48:20.866275+00:00"
     }
   }
 }
