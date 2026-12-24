@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11177068616": {
-      "id": "11177068616",
-      "title": "Xbox one/ series x and 6 controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
-      "detected_epoch": 1797010697.1620796,
-      "detected_at": "2026-12-11T17:38:17.162080+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-11T17:38:17.162080+00:00"
-    },
-    "11177212610": {
-      "id": "11177212610",
-      "title": "Xbox one controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
-      "detected_epoch": 1797011439.2737215,
-      "detected_at": "2026-12-11T17:50:39.273721+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-11T17:50:39.273721+00:00"
-    },
     "11174011215": {
       "id": "11174011215",
       "title": "Xbox wall pictures, condition: Very good, 6.00 £, 7.00 £",
@@ -4500,6 +4482,24 @@
       "detected_epoch": 1798122950.2613795,
       "detected_at": "2026-12-24T14:35:50.261379+00:00",
       "vinted_uploaded_display": "5 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11310064017": {
+      "id": "11310064017",
+      "title": "Xbox 1 controller wireless, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1798127099.9630601,
+      "detected_at": "2026-12-24T15:44:59.963060+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-24T15:44:59.963060+00:00"
+    },
+    "11310158075": {
+      "id": "11310158075",
+      "title": "Xbox one s controller rear plates blue, brand: Xbox, condition: Very good, 3.00 £, 3.85 £",
+      "detected_epoch": 1798128338.64794,
+      "detected_at": "2026-12-24T16:05:38.647940+00:00",
+      "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
