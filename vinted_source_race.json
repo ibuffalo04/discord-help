@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11179407399": {
-      "id": "11179407399",
-      "title": "Plants vs. Zombies game for xbox one, condition: Very good, 3.00 £, 3.85 £",
-      "detected_epoch": 1797049023.788173,
-      "detected_at": "2026-12-12T04:17:03.788173+00:00",
-      "vinted_uploaded_display": "7 hours ago",
-      "approx_age_seconds": 25200,
-      "approx_listed_at": "2026-12-11T21:17:03.788173+00:00"
-    },
-    "11185005784": {
-      "id": "11185005784",
-      "title": "controller wrap, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
-      "detected_epoch": 1797086378.4919412,
-      "detected_at": "2026-12-12T14:39:38.491941+00:00",
-      "vinted_uploaded_display": "2 hours ago",
-      "approx_age_seconds": 7200,
-      "approx_listed_at": "2026-12-12T12:39:38.491941+00:00"
-    },
     "11184717392": {
       "id": "11184717392",
       "title": "Xbox 350 wireless controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4500,6 +4482,24 @@
       "detected_epoch": 1798199189.5273209,
       "detected_at": "2026-12-25T11:46:29.527321+00:00",
       "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11313600434": {
+      "id": "11313600434",
+      "title": "1 month ultimate Xbox game pass, brand: Xbox, condition: New with tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1798203251.9526558,
+      "detected_at": "2026-12-25T12:54:11.952656+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-25T12:54:11.952656+00:00"
+    },
+    "11313622391": {
+      "id": "11313622391",
+      "title": "X-box controller perfect, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1798204110.172601,
+      "detected_at": "2026-12-25T13:08:30.172601+00:00",
+      "vinted_uploaded_display": "9 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
