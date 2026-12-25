@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11187296460": {
-      "id": "11187296460",
-      "title": "Xbox series s,x controller motherboard, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
-      "detected_epoch": 1797088370.869469,
-      "detected_at": "2026-12-12T15:12:50.869469+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11187780819": {
-      "id": "11187780819",
-      "title": "Control Ultimate Edition Xbox Series X Tested & Working PAL Video Game, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1797090482.1267645,
-      "detected_at": "2026-12-12T15:48:02.126765+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11188168104": {
       "id": "11188168104",
       "title": "Xbox controller added buttons, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11316935098": {
+      "id": "11316935098",
+      "title": "Xbox controller, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1798239294.1315856,
+      "detected_at": "2026-12-25T22:54:54.131586+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-25T22:54:54.131586+00:00"
+    },
+    "11316961545": {
+      "id": "11316961545",
+      "title": "Xbox controller, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1798239661.7481556,
+      "detected_at": "2026-12-25T23:01:01.748156+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-25T23:01:01.748156+00:00"
     }
   }
 }
