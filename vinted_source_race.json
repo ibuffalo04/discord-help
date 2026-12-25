@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11184717392": {
-      "id": "11184717392",
-      "title": "Xbox 350 wireless controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797086379.8397222,
-      "detected_at": "2026-12-12T14:39:39.839722+00:00",
-      "vinted_uploaded_display": "2 hours ago",
-      "approx_age_seconds": 7200,
-      "approx_listed_at": "2026-12-12T12:39:39.839722+00:00"
-    },
-    "11183734170": {
-      "id": "11183734170",
-      "title": "Xbox charms, brand: Xbox, condition: New without tags, 3.50 £, 4.38 £",
-      "detected_epoch": 1797086380.6789606,
-      "detected_at": "2026-12-12T14:39:40.678961+00:00",
-      "vinted_uploaded_display": "4 hours ago",
-      "approx_age_seconds": 14400,
-      "approx_listed_at": "2026-12-12T10:39:40.678961+00:00"
-    },
-    "11184286771": {
-      "id": "11184286771",
-      "title": "Xbox controller fpr the elf 😄(Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1797086381.3733134,
-      "detected_at": "2026-12-12T14:39:41.373313+00:00",
-      "vinted_uploaded_display": "3 hours ago",
-      "approx_age_seconds": 10800,
-      "approx_listed_at": "2026-12-12T11:39:41.373313+00:00"
-    },
-    "11182030485": {
-      "id": "11182030485",
-      "title": "Xbox Ready To Play Green LED Acrylic Controller Gaming Light Lamp USB, brand: Xbox, condition: Satisfactory, 6.00 £, 7.00 £",
-      "detected_epoch": 1797086382.2696624,
-      "detected_at": "2026-12-12T14:39:42.269662+00:00",
-      "vinted_uploaded_display": "8 hours ago",
-      "approx_age_seconds": 28800,
-      "approx_listed_at": "2026-12-12T06:39:42.269662+00:00"
-    },
     "11186898674": {
       "id": "11186898674",
       "title": "Xbox controller, brand: Xbox, condition: Very good, 11.99 £, 13.29 £",
@@ -4500,6 +4464,42 @@
       "detected_epoch": 1798204110.172601,
       "detected_at": "2026-12-25T13:08:30.172601+00:00",
       "vinted_uploaded_display": "9 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11314458185": {
+      "id": "11314458185",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798215735.3100262,
+      "detected_at": "2026-12-25T16:22:15.310026+00:00",
+      "vinted_uploaded_display": "37 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11314453829": {
+      "id": "11314453829",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798215736.2089458,
+      "detected_at": "2026-12-25T16:22:16.208946+00:00",
+      "vinted_uploaded_display": "38 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11314324090": {
+      "id": "11314324090",
+      "title": "Xbox controller key pad, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798215736.8034985,
+      "detected_at": "2026-12-25T16:22:16.803499+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11314068782": {
+      "id": "11314068782",
+      "title": "Xbox one controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1798215737.5324235,
+      "detected_at": "2026-12-25T16:22:17.532423+00:00",
+      "vinted_uploaded_display": "an hour ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
