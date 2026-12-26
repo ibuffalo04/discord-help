@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11188168104": {
-      "id": "11188168104",
-      "title": "Xbox controller added buttons, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
-      "detected_epoch": 1797092099.5292058,
-      "detected_at": "2026-12-12T16:14:59.529206+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-12T16:14:59.529206+00:00"
-    },
-    "11188268736": {
-      "id": "11188268736",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
-      "detected_epoch": 1797092596.0103536,
-      "detected_at": "2026-12-12T16:23:16.010354+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11188421625": {
-      "id": "11188421625",
-      "title": "Venom Xbox controller charger, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1797093211.8105614,
-      "detected_at": "2026-12-12T16:33:31.810561+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-12T16:33:31.810561+00:00"
-    },
     "11188434728": {
       "id": "11188434728",
       "title": "Xbox PlayStation Nintendo Controllers Joblot, brand: PlayStation, condition: Satisfactory, 10.00 £, 11.20 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-25T23:01:01.748156+00:00"
+    },
+    "11317584556": {
+      "id": "11317584556",
+      "title": "Red xbox controller(with wire), brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1798265019.7895782,
+      "detected_at": "2026-12-26T06:03:39.789578+00:00",
+      "vinted_uploaded_display": "3 hours ago",
+      "approx_age_seconds": 10800,
+      "approx_listed_at": "2026-12-26T03:03:39.789578+00:00"
+    },
+    "11317191434": {
+      "id": "11317191434",
+      "title": "Wire for Xbox and PC controller, brand: Xbox, condition: Satisfactory, 6.00 £, 7.00 £",
+      "detected_epoch": 1798265020.5138855,
+      "detected_at": "2026-12-26T06:03:40.513885+00:00",
+      "vinted_uploaded_display": "5 hours ago",
+      "approx_age_seconds": 18000,
+      "approx_listed_at": "2026-12-26T01:03:40.513885+00:00"
+    },
+    "11317103821": {
+      "id": "11317103821",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798265021.631352,
+      "detected_at": "2026-12-26T06:03:41.631352+00:00",
+      "vinted_uploaded_display": "6 hours ago",
+      "approx_age_seconds": 21600,
+      "approx_listed_at": "2026-12-26T00:03:41.631352+00:00"
     }
   }
 }
