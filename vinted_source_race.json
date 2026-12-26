@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11189624342": {
-      "id": "11189624342",
-      "title": "Xbox one & windows controller, brand: PowerA, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797098652.6467552,
-      "detected_at": "2026-12-12T18:04:12.646755+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-12T18:04:12.646755+00:00"
-    },
-    "11189780980": {
-      "id": "11189780980",
-      "title": "Xbox controllers, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
-      "detected_epoch": 1797099397.9923096,
-      "detected_at": "2026-12-12T18:16:37.992310+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-12T18:16:37.992310+00:00"
-    },
     "11189793999": {
       "id": "11189793999",
       "title": "Xbox series S/X controller only. Read description please!, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-26T19:48:36.088201+00:00"
+    },
+    "11324692841": {
+      "id": "11324692841",
+      "title": "Lenovo Gaming Controller with Turbo Function – White, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798316834.5426388,
+      "detected_at": "2026-12-26T20:27:14.542639+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11325130047": {
+      "id": "11325130047",
+      "title": "Xbox one pad, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798319532.7305593,
+      "detected_at": "2026-12-26T21:12:12.730559+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
