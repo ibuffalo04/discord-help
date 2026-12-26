@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11188922908": {
-      "id": "11188922908",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1797095564.9384453,
-      "detected_at": "2026-12-12T17:12:44.938445+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11188973689": {
-      "id": "11188973689",
-      "title": "Xbox one x controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797095807.357911,
-      "detected_at": "2026-12-12T17:16:47.357911+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11189150198": {
       "id": "11189150198",
       "title": "1 Black Wii Rechargeable Battery, brand: Xbox, condition: Very good, 2.00 £, 2.80 £",
@@ -4500,6 +4482,24 @@
       "detected_epoch": 1798292909.2332563,
       "detected_at": "2026-12-26T13:48:29.233256+00:00",
       "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11322792249": {
+      "id": "11322792249",
+      "title": "Xbox one series X/S controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1798306447.6669962,
+      "detected_at": "2026-12-26T17:34:07.666996+00:00",
+      "vinted_uploaded_display": "10 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11322060378": {
+      "id": "11322060378",
+      "title": "controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798306449.293792,
+      "detected_at": "2026-12-26T17:34:09.293792+00:00",
+      "vinted_uploaded_display": "an hour ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
