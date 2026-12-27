@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11191782079": {
-      "id": "11191782079",
-      "title": "Xbox One series s, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
-      "detected_epoch": 1797109316.6480546,
-      "detected_at": "2026-12-12T21:01:56.648055+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11191803202": {
-      "id": "11191803202",
-      "title": "Xbox 1 controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1797109447.8583386,
-      "detected_at": "2026-12-12T21:04:07.858339+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11192027463": {
-      "id": "11192027463",
-      "title": "xbox cronus strike pack horizon, brand: collective minds, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1797110691.1243227,
-      "detected_at": "2026-12-12T21:24:51.124323+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11192078106": {
       "id": "11192078106",
       "title": "Xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-27T14:53:56.693790+00:00"
+    },
+    "11332529938": {
+      "id": "11332529938",
+      "title": "Xbox One Controller Keypad, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798384762.4236853,
+      "detected_at": "2026-12-27T15:19:22.423685+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-27T15:19:22.423685+00:00"
+    },
+    "11333084525": {
+      "id": "11333084525",
+      "title": "Xbox One Midnight Blue Controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798387100.170322,
+      "detected_at": "2026-12-27T15:58:20.170322+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-27T15:58:20.170322+00:00"
+    },
+    "11333105039": {
+      "id": "11333105039",
+      "title": "Xbox One S White Controller, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1798387225.049987,
+      "detected_at": "2026-12-27T16:00:25.049987+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
