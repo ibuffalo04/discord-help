@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11192078106": {
-      "id": "11192078106",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
-      "detected_epoch": 1797110949.1950119,
-      "detected_at": "2026-12-12T21:29:09.195012+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-12T21:29:09.195012+00:00"
-    },
-    "11192293999": {
-      "id": "11192293999",
-      "title": "Xbox series x Venom controller charger with batteries, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
-      "detected_epoch": 1797112194.492537,
-      "detected_at": "2026-12-12T21:49:54.492537+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-12T21:49:54.492537+00:00"
-    },
-    "11192497351": {
-      "id": "11192497351",
-      "title": "white xbox series s/x controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
-      "detected_epoch": 1797113554.605231,
-      "detected_at": "2026-12-12T22:12:34.605231+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-12T22:12:34.605231+00:00"
-    },
-    "11192582978": {
-      "id": "11192582978",
-      "title": "Tiny XBOX controller for elf (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1797114179.811283,
-      "detected_at": "2026-12-12T22:22:59.811283+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11192861806": {
       "id": "11192861806",
       "title": "3D print, brand: Xbox, condition: New without tags, 6.00 £, 7.00 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11333484473": {
+      "id": "11333484473",
+      "title": "Xbox camouflage controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798388736.861583,
+      "detected_at": "2026-12-27T16:25:36.861583+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-27T16:25:36.861583+00:00"
+    },
+    "11333503835": {
+      "id": "11333503835",
+      "title": "Xbox series x controller battery lids., brand: Xbox, condition: New without tags, 1.00 £, 1.75 £",
+      "detected_epoch": 1798388861.914145,
+      "detected_at": "2026-12-27T16:27:41.914145+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11333611609": {
+      "id": "11333611609",
+      "title": "Xbox one controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1798389232.0172174,
+      "detected_at": "2026-12-27T16:33:52.017217+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-27T16:33:52.017217+00:00"
+    },
+    "11333905478": {
+      "id": "11333905478",
+      "title": "Three Xbox controllers, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798390462.7904146,
+      "detected_at": "2026-12-27T16:54:22.790415+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-27T16:54:22.790415+00:00"
     }
   }
 }
