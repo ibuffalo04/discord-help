@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11193527454": {
-      "id": "11193527454",
-      "title": "The division, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1797123376.520768,
-      "detected_at": "2026-12-13T00:56:16.520768+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11193720908": {
-      "id": "11193720908",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1797125966.6553917,
-      "detected_at": "2026-12-13T01:39:26.655392+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-13T01:39:26.655392+00:00"
-    },
-    "11192523703": {
-      "id": "11192523703",
-      "title": "Fortnite xbox controller, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1797151228.7220304,
-      "detected_at": "2026-12-13T08:40:28.722030+00:00",
-      "vinted_uploaded_display": "2 hours ago",
-      "approx_age_seconds": 7200,
-      "approx_listed_at": "2026-12-13T06:40:28.722030+00:00"
-    },
-    "11195521848": {
-      "id": "11195521848",
-      "title": "Xbox wireless controller with rechargeable batteries, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
-      "detected_epoch": 1797153710.7491407,
-      "detected_at": "2026-12-13T09:21:50.749141+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11199323799": {
       "id": "11199323799",
       "title": "Xbox phone controller for iPhone, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
@@ -4500,6 +4464,42 @@
       "detected_epoch": 1798392975.4332943,
       "detected_at": "2026-12-27T17:36:15.433294+00:00",
       "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11334649537": {
+      "id": "11334649537",
+      "title": "Xbox one controller, brand: PowerA, condition: New without tags, 9.00 £, 10.15 £",
+      "detected_epoch": 1798393485.7009497,
+      "detected_at": "2026-12-27T17:44:45.700950+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-27T17:44:45.700950+00:00"
+    },
+    "11334644358": {
+      "id": "11334644358",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
+      "detected_epoch": 1798393486.517144,
+      "detected_at": "2026-12-27T17:44:46.517144+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-27T17:44:46.517144+00:00"
+    },
+    "11334975810": {
+      "id": "11334975810",
+      "title": "Rock candy xbox controller, brand: Xbox, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1798394844.4195185,
+      "detected_at": "2026-12-27T18:07:24.419518+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-27T18:07:24.419518+00:00"
+    },
+    "11335333446": {
+      "id": "11335333446",
+      "title": "Xbox back x2, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1798396434.0887969,
+      "detected_at": "2026-12-27T18:33:54.088797+00:00",
+      "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
