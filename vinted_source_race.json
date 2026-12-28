@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11210361475": {
-      "id": "11210361475",
-      "title": "Xbox one dvd controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1797239306.0844803,
-      "detected_at": "2026-12-14T09:08:26.084480+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11211493417": {
-      "id": "11211493417",
-      "title": "3D print, brand: Xbox, condition: New without tags, 6.00 £, 7.00 £",
-      "detected_epoch": 1797246979.1184168,
-      "detected_at": "2026-12-14T11:16:19.118417+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11211805405": {
-      "id": "11211805405",
-      "title": "Xbox s pad spare or repair, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
-      "detected_epoch": 1797248960.3030512,
-      "detected_at": "2026-12-14T11:49:20.303051+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11212432460": {
-      "id": "11212432460",
-      "title": "Original Xbox Championship Manager Season 01/02, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1797252672.5098202,
-      "detected_at": "2026-12-14T12:51:12.509820+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11212497417": {
-      "id": "11212497417",
-      "title": "USB controler, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1797252920.8252106,
-      "detected_at": "2026-12-14T12:55:20.825211+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T12:55:20.825211+00:00"
-    },
     "11212487743": {
       "id": "11212487743",
       "title": "Venom Ni-MH Rechargeable Battery, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-28T17:38:49.623403+00:00"
+    },
+    "11347792965": {
+      "id": "11347792965",
+      "title": "Riot Pwr Controller- XBox, brand: Xbox, condition: New without tags, 5.00 £, 5.95 £",
+      "detected_epoch": 1798480238.6791458,
+      "detected_at": "2026-12-28T17:50:38.679146+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-28T17:50:38.679146+00:00"
+    },
+    "11348004535": {
+      "id": "11348004535",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798481120.5451477,
+      "detected_at": "2026-12-28T18:05:20.545148+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-28T18:05:20.545148+00:00"
+    },
+    "11348265798": {
+      "id": "11348265798",
+      "title": "5 x Xbox Series S / X Controller Modules, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1798482248.2791803,
+      "detected_at": "2026-12-28T18:24:08.279180+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11348451107": {
+      "id": "11348451107",
+      "title": "Black Xbox Controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798482989.6623392,
+      "detected_at": "2026-12-28T18:36:29.662339+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11348526330": {
+      "id": "11348526330",
+      "title": "Xbox one controller, brand: Xbox, condition: Good, 9.99 £, 11.19 £",
+      "detected_epoch": 1798483241.8802598,
+      "detected_at": "2026-12-28T18:40:41.880260+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-28T18:40:41.880260+00:00"
     }
   }
 }
