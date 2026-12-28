@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11202745312": {
-      "id": "11202745312",
-      "title": "Xbox1, brand: Xbox, condition: Good, 7.00 £, 8.05 £",
-      "detected_epoch": 1797182168.7407143,
-      "detected_at": "2026-12-13T17:16:08.740714+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11202794302": {
-      "id": "11202794302",
-      "title": "Xbox one controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
-      "detected_epoch": 1797182299.406597,
-      "detected_at": "2026-12-13T17:18:19.406597+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-13T17:18:19.406597+00:00"
-    },
-    "11202801125": {
-      "id": "11202801125",
-      "title": "PowerA Xbox one white controller, brand: PowerA, condition: Good, 9.99 £, 11.19 £",
-      "detected_epoch": 1797182300.0612926,
-      "detected_at": "2026-12-13T17:18:20.061293+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-13T17:18:20.061293+00:00"
-    },
-    "11203016516": {
-      "id": "11203016516",
-      "title": "A xbox gaming controler, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
-      "detected_epoch": 1797183044.4948337,
-      "detected_at": "2026-12-13T17:30:44.494834+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-13T17:30:44.494834+00:00"
-    },
-    "11203235785": {
-      "id": "11203235785",
-      "title": "Battery for Xbox controllers which is rechargeable, brand: Xbox, condition: Very good, 7.50 £, 8.58 £",
-      "detected_epoch": 1797183796.078645,
-      "detected_at": "2026-12-13T17:43:16.078645+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-13T17:43:16.078645+00:00"
-    },
     "11203355809": {
       "id": "11203355809",
       "title": "Microsoft Xbox One Wireless Controller – Red/Burgundy – Untested, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
@@ -4500,6 +4455,51 @@
       "detected_epoch": 1798451616.5421324,
       "detected_at": "2026-12-28T09:53:36.542132+00:00",
       "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11343845520": {
+      "id": "11343845520",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798465667.4444783,
+      "detected_at": "2026-12-28T13:47:47.444478+00:00",
+      "vinted_uploaded_display": "30 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11343298493": {
+      "id": "11343298493",
+      "title": "xbox controller for PC, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1798465668.5067039,
+      "detected_at": "2026-12-28T13:47:48.506704+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11342874851": {
+      "id": "11342874851",
+      "title": "Xbox 1 controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798465669.1796887,
+      "detected_at": "2026-12-28T13:47:49.179689+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11338296060": {
+      "id": "11338296060",
+      "title": "Xbox TMR sticks anti drift, brand: Xbox, condition: New with tags, 10.00 £, 11.20 £",
+      "detected_epoch": 1798465669.9989986,
+      "detected_at": "2026-12-28T13:47:49.998999+00:00",
+      "vinted_uploaded_display": "15 hours ago",
+      "approx_age_seconds": 54000,
+      "approx_listed_at": "2026-12-27T22:47:49.998999+00:00"
+    },
+    "11344704225": {
+      "id": "11344704225",
+      "title": "Xbox controller blue, brand: Xbox, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1798468871.7698896,
+      "detected_at": "2026-12-28T14:41:11.769890+00:00",
+      "vinted_uploaded_display": "19 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
