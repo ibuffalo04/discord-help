@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11220347076": {
-      "id": "11220347076",
-      "title": "controller doesn’t come with wire, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1797317499.5924377,
-      "detected_at": "2026-12-15T06:51:39.592438+00:00",
-      "vinted_uploaded_display": "6 hours ago",
-      "approx_age_seconds": 21600,
-      "approx_listed_at": "2026-12-15T00:51:39.592438+00:00"
-    },
-    "11219900647": {
-      "id": "11219900647",
-      "title": "Thumb grips, brand: Xbox, condition: New without tags, 2.00 £, 2.80 £",
-      "detected_epoch": 1797317500.8290176,
-      "detected_at": "2026-12-15T06:51:40.829018+00:00",
-      "vinted_uploaded_display": "7 hours ago",
-      "approx_age_seconds": 25200,
-      "approx_listed_at": "2026-12-14T23:51:40.829018+00:00"
-    },
-    "11220136696": {
-      "id": "11220136696",
-      "title": "Small Xbox controller for elf (Elfs not included) please see all my other elf items for sale, brand: Elf On The Shelf, condition: Very good, 2.50 £, 3.33 £",
-      "detected_epoch": 1797317501.601161,
-      "detected_at": "2026-12-15T06:51:41.601161+00:00",
-      "vinted_uploaded_display": "6 hours ago",
-      "approx_age_seconds": 21600,
-      "approx_listed_at": "2026-12-15T00:51:41.601161+00:00"
-    },
     "11222225304": {
       "id": "11222225304",
       "title": "Microsoft sidewinder control pad, brand: Microsoft, condition: Very good, 6.00 £, 7.00 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-29T21:11:56.737830+00:00"
+    },
+    "11364840564": {
+      "id": "11364840564",
+      "title": "Xbox one controllers stick drift, brand: Xbox, condition: Satisfactory, 11.00 £, 12.25 £",
+      "detected_epoch": 1798581785.5443842,
+      "detected_at": "2026-12-29T22:03:05.544384+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11365033111": {
+      "id": "11365033111",
+      "title": "Pc controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798582881.404056,
+      "detected_at": "2026-12-29T22:21:21.404056+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11365095997": {
+      "id": "11365095997",
+      "title": "collective minds strikepack, brand: Xbox, condition: New without tags, 12.00 £, 13.30 £",
+      "detected_epoch": 1798583246.1841345,
+      "detected_at": "2026-12-29T22:27:26.184134+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T22:27:26.184134+00:00"
     }
   }
 }
