@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11216259792": {
-      "id": "11216259792",
-      "title": "Red controller, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
-      "detected_epoch": 1797271725.304516,
-      "detected_at": "2026-12-14T18:08:45.304516+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11216248283": {
-      "id": "11216248283",
-      "title": "Controller, brand: Xbox, condition: Good, 3.00 £, 3.85 £",
-      "detected_epoch": 1797271726.1770124,
-      "detected_at": "2026-12-14T18:08:46.177012+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11216349496": {
-      "id": "11216349496",
-      "title": "KINECTxbox one, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1797272097.0948403,
-      "detected_at": "2026-12-14T18:14:57.094840+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T18:14:57.094840+00:00"
-    },
-    "11216508546": {
-      "id": "11216508546",
-      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797272847.0559587,
-      "detected_at": "2026-12-14T18:27:27.055959+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11216620256": {
       "id": "11216620256",
       "title": "Xbox one controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-29T16:55:46.842862+00:00"
+    },
+    "11361362871": {
+      "id": "11361362871",
+      "title": "Official Xbox One Wireless Controller White Missing Thumbstick Cap Spares/Repairs, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
+      "detected_epoch": 1798566689.5559762,
+      "detected_at": "2026-12-29T17:51:29.555976+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11361606360": {
+      "id": "11361606360",
+      "title": "xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798567669.9319458,
+      "detected_at": "2026-12-29T18:07:49.931946+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11361641736": {
+      "id": "11361641736",
+      "title": "Logic3 Controller for Original XBOX, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1798567794.8665202,
+      "detected_at": "2026-12-29T18:09:54.866520+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11361750347": {
+      "id": "11361750347",
+      "title": "Xbox one controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798568164.1483161,
+      "detected_at": "2026-12-29T18:16:04.148316+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T18:16:04.148316+00:00"
     }
   }
 }
