@@ -3,33 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11218451693": {
-      "id": "11218451693",
-      "title": "Xbox one controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1797281517.4757705,
-      "detected_at": "2026-12-14T20:51:57.475770+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11218542713": {
-      "id": "11218542713",
-      "title": "Xbox series s controller face, brand: Xbox, condition: New without tags, 9.00 £, 10.15 £",
-      "detected_epoch": 1797281891.7138069,
-      "detected_at": "2026-12-14T20:58:11.713807+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T20:58:11.713807+00:00"
-    },
-    "11220341032": {
-      "id": "11220341032",
-      "title": "Xbox controller doesn’t come with wire, brand: Xbox, condition: Good, 6.00 £, 7.00 £",
-      "detected_epoch": 1797317498.5681038,
-      "detected_at": "2026-12-15T06:51:38.568104+00:00",
-      "vinted_uploaded_display": "6 hours ago",
-      "approx_age_seconds": 21600,
-      "approx_listed_at": "2026-12-15T00:51:38.568104+00:00"
-    },
     "11220347076": {
       "id": "11220347076",
       "title": "controller doesn’t come with wire, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
@@ -4502,6 +4475,33 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11363830659": {
+      "id": "11363830659",
+      "title": "Xbox one battery back, brand: Xbox, condition: New without tags, 2.00 £, 2.80 £",
+      "detected_epoch": 1798576978.4913325,
+      "detected_at": "2026-12-29T20:42:58.491333+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11363975652": {
+      "id": "11363975652",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 9.00 £, 10.15 £",
+      "detected_epoch": 1798577606.4268334,
+      "detected_at": "2026-12-29T20:53:26.426833+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11364230541": {
+      "id": "11364230541",
+      "title": "2x Xbox controllers, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798578716.7378302,
+      "detected_at": "2026-12-29T21:11:56.737830+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T21:11:56.737830+00:00"
     }
   }
 }
