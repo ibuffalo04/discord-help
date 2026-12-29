@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11216270430": {
-      "id": "11216270430",
-      "title": "Controller, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
-      "detected_epoch": 1797271724.303685,
-      "detected_at": "2026-12-14T18:08:44.303685+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T18:08:44.303685+00:00"
-    },
     "11216259792": {
       "id": "11216259792",
       "title": "Red controller, brand: Xbox, condition: Good, 4.00 £, 4.90 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11360555439": {
+      "id": "11360555439",
+      "title": "Xbox remote control, brand: Xbox, condition: Very good, 7.00 £, 8.05 £",
+      "detected_epoch": 1798563346.8428624,
+      "detected_at": "2026-12-29T16:55:46.842862+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T16:55:46.842862+00:00"
     }
   }
 }
