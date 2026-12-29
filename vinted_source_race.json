@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11216620256": {
-      "id": "11216620256",
-      "title": "Xbox one controller, brand: Xbox, condition: Good, 11.00 £, 12.25 £",
-      "detected_epoch": 1797273343.7485645,
-      "detected_at": "2026-12-14T18:35:43.748564+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11217479240": {
-      "id": "11217479240",
-      "title": "Xbox controller slight stick drift, brand: Xbox, condition: Good, 13.00 £, 14.35 £",
-      "detected_epoch": 1797277053.9929035,
-      "detected_at": "2026-12-14T19:37:33.992903+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T19:37:33.992903+00:00"
-    },
-    "11217626060": {
-      "id": "11217626060",
-      "title": "xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797277669.8478646,
-      "detected_at": "2026-12-14T19:47:49.847865+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T19:47:49.847865+00:00"
-    },
-    "11217715306": {
-      "id": "11217715306",
-      "title": "Xbox neon hanging light, brand: Amazon, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797278042.415775,
-      "detected_at": "2026-12-14T19:54:02.415775+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T19:54:02.415775+00:00"
-    },
     "11217736590": {
       "id": "11217736590",
       "title": "Xbox one 500gb, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-29T18:16:04.148316+00:00"
+    },
+    "11362409923": {
+      "id": "11362409923",
+      "title": "Red Xbox One Controller, brand: Xbox, condition: Very good, 11.00 £, 12.25 £",
+      "detected_epoch": 1798570919.4624548,
+      "detected_at": "2026-12-29T19:01:59.462455+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T19:01:59.462455+00:00"
+    },
+    "11362639671": {
+      "id": "11362639671",
+      "title": "Xbox one series s black wireless controller, brand: Xbox, condition: Very good, 13.00 £, 14.35 £",
+      "detected_epoch": 1798571896.8722198,
+      "detected_at": "2026-12-29T19:18:16.872220+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T19:18:16.872220+00:00"
+    },
+    "11362795561": {
+      "id": "11362795561",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 13.00 £, 14.35 £",
+      "detected_epoch": 1798572513.069282,
+      "detected_at": "2026-12-29T19:28:33.069282+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T19:28:33.069282+00:00"
+    },
+    "11362810700": {
+      "id": "11362810700",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798572635.7248435,
+      "detected_at": "2026-12-29T19:30:35.724844+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
