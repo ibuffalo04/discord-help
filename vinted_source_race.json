@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11215273264": {
-      "id": "11215273264",
-      "title": "Xbox one controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
-      "detected_epoch": 1797267254.6348267,
-      "detected_at": "2026-12-14T16:54:14.634827+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T16:54:14.634827+00:00"
-    },
-    "11215334190": {
-      "id": "11215334190",
-      "title": "Xbox Wireless speed wheel conteoler, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1797267504.9985166,
-      "detected_at": "2026-12-14T16:58:24.998517+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T16:58:24.998517+00:00"
-    },
-    "11185971613": {
-      "id": "11185971613",
-      "title": "xbox one controller, brand: Xbox, condition: Good, 7.50 £, 8.58 £",
-      "detected_epoch": 1797267505.979455,
-      "detected_at": "2026-12-14T16:58:25.979455+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T16:58:25.979455+00:00"
-    },
-    "11215687952": {
-      "id": "11215687952",
-      "title": "Xbox rock candy controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1797269118.4360292,
-      "detected_at": "2026-12-14T17:25:18.436029+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T17:25:18.436029+00:00"
-    },
-    "11215707752": {
-      "id": "11215707752",
-      "title": "Xbox one/series x/s x1 controller battery, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
-      "detected_epoch": 1797269239.0774884,
-      "detected_at": "2026-12-14T17:27:19.077488+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-14T17:27:19.077488+00:00"
-    },
     "11215927532": {
       "id": "11215927532",
       "title": "X box controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-29T13:33:34.872910+00:00"
+    },
+    "11358970406": {
+      "id": "11358970406",
+      "title": "Xbox Elite Controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1798556929.440687,
+      "detected_at": "2026-12-29T15:08:49.440687+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T15:08:49.440687+00:00"
+    },
+    "11359090085": {
+      "id": "11359090085",
+      "title": "Xbox Nocturnal Green Packaging, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798557542.1951017,
+      "detected_at": "2026-12-29T15:19:02.195102+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11359312714": {
+      "id": "11359312714",
+      "title": "Xbox Series X|S Carbon Black Controller, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1798558402.9015095,
+      "detected_at": "2026-12-29T15:33:22.901510+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11359504002": {
+      "id": "11359504002",
+      "title": "Box ONLY Xbox controller empty box, brand: Xbox, condition: Very good, 2.00 £, 2.80 £",
+      "detected_epoch": 1798559144.9261215,
+      "detected_at": "2026-12-29T15:45:44.926121+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11359613072": {
+      "id": "11359613072",
+      "title": "Xbox Game Pass Ultimate – Free First Month Voucher, brand: Xbox, condition: New with tags, 7.00 £, 8.05 £",
+      "detected_epoch": 1798559515.6785154,
+      "detected_at": "2026-12-29T15:51:55.678515+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-29T15:51:55.678515+00:00"
     }
   }
 }
