@@ -3,15 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11222543861": {
-      "id": "11222543861",
-      "title": "Minecraft Heroes Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797327240.5609734,
-      "detected_at": "2026-12-15T09:34:00.560973+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T09:34:00.560973+00:00"
-    },
     "11222577584": {
       "id": "11222577584",
       "title": "Xbox controllers X2 . Good used condition., brand: Xbox, condition: Good, 12.00 £, 13.30 £",
@@ -4502,6 +4493,15 @@
       "vinted_uploaded_display": "2 hours ago",
       "approx_age_seconds": 7200,
       "approx_listed_at": "2026-12-29T23:00:26.490204+00:00"
+    },
+    "11366458491": {
+      "id": "11366458491",
+      "title": "Xbox One Controller., brand: Xbox, condition: New without tags, 12.99 £, 14.34 £",
+      "detected_epoch": 1798594383.6732543,
+      "detected_at": "2026-12-30T01:33:03.673254+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
