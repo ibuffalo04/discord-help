@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11222225304": {
-      "id": "11222225304",
-      "title": "Microsoft sidewinder control pad, brand: Microsoft, condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1797325009.390806,
-      "detected_at": "2026-12-15T08:56:49.390806+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11222308667": {
-      "id": "11222308667",
-      "title": "Mad Catz 2.4GHz Wireless MicroCON Controller – Original Xbox (Clear Transparent), brand: Mad Catz, condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1797325259.222811,
-      "detected_at": "2026-12-15T09:00:59.222811+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T09:00:59.222811+00:00"
-    },
     "11222543861": {
       "id": "11222543861",
       "title": "Minecraft Heroes Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "Just now",
       "approx_age_seconds": 0,
       "approx_listed_at": "2026-12-29T22:27:26.184134+00:00"
+    },
+    "11366106884": {
+      "id": "11366106884",
+      "title": "XBOX one controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1798592425.8502274,
+      "detected_at": "2026-12-30T01:00:25.850227+00:00",
+      "vinted_uploaded_display": "25 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11365192902": {
+      "id": "11365192902",
+      "title": "Pro xbox controller, brand: Xbox, condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1798592426.4902039,
+      "detected_at": "2026-12-30T01:00:26.490204+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2026-12-29T23:00:26.490204+00:00"
     }
   }
 }
