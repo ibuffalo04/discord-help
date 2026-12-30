@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11228279649": {
-      "id": "11228279649",
-      "title": "Xbox controller red, brand: Xbox, condition: Good, 13.00 £, 14.35 £",
-      "detected_epoch": 1797359914.2835963,
-      "detected_at": "2026-12-15T18:38:34.283596+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T18:38:34.283596+00:00"
-    },
-    "11228328258": {
-      "id": "11228328258",
-      "title": "Xboxone controller with box, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797360159.7904239,
-      "detected_at": "2026-12-15T18:42:39.790424+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T18:42:39.790424+00:00"
-    },
-    "11228319338": {
-      "id": "11228319338",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 9.00 £, 10.15 £",
-      "detected_epoch": 1797360160.6156166,
-      "detected_at": "2026-12-15T18:42:40.615617+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11228635984": {
-      "id": "11228635984",
-      "title": "Xbox controller, brand: ACCO, condition: Very good, 11.00 £, 12.25 £",
-      "detected_epoch": 1797361636.6063275,
-      "detected_at": "2026-12-15T19:07:16.606328+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11228735910": {
-      "id": "11228735910",
-      "title": "Xbox one controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
-      "detected_epoch": 1797362133.2272754,
-      "detected_at": "2026-12-15T19:15:33.227275+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11229079770": {
       "id": "11229079770",
       "title": "Xbox controller pink, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11376980846": {
+      "id": "11376980846",
+      "title": "Xbox Controller, brand: GameSir, condition: Very good, 12.00 £, 13.30 £",
+      "detected_epoch": 1798663306.8894513,
+      "detected_at": "2026-12-30T20:41:46.889451+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11377298361": {
+      "id": "11377298361",
+      "title": "Xbox controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798664775.0318587,
+      "detected_at": "2026-12-30T21:06:15.031859+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11377319417": {
+      "id": "11377319417",
+      "title": "Black Xbox one controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798664899.039681,
+      "detected_at": "2026-12-30T21:08:19.039681+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11377370960": {
+      "id": "11377370960",
+      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1798665145.3089778,
+      "detected_at": "2026-12-30T21:12:25.308978+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11377455607": {
+      "id": "11377455607",
+      "title": "X box controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798665514.7049763,
+      "detected_at": "2026-12-30T21:18:34.704976+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-30T21:18:34.704976+00:00"
     }
   }
 }
