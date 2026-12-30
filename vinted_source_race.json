@@ -3,60 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11226150412": {
-      "id": "11226150412",
-      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 2.00 £, 2.80 £",
-      "detected_epoch": 1797349243.067004,
-      "detected_at": "2026-12-15T15:40:43.067004+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T15:40:43.067004+00:00"
-    },
-    "11226259719": {
-      "id": "11226259719",
-      "title": "Xbox one controller, brand: Xbox, condition: Good, 9.99 £, 11.19 £",
-      "detected_epoch": 1797349861.2835102,
-      "detected_at": "2026-12-15T15:51:01.283510+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T15:51:01.283510+00:00"
-    },
-    "11226391342": {
-      "id": "11226391342",
-      "title": "Xbox Elite Series 2 Blue Box Only No controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
-      "detected_epoch": 1797350601.4055007,
-      "detected_at": "2026-12-15T16:03:21.405501+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11226389126": {
-      "id": "11226389126",
-      "title": "Xbox series s controller, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797350602.5665686,
-      "detected_at": "2026-12-15T16:03:22.566569+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11226608115": {
-      "id": "11226608115",
-      "title": "controller for original xbox, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797351714.9491572,
-      "detected_at": "2026-12-15T16:21:54.949157+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T16:21:54.949157+00:00"
-    },
-    "11226655312": {
-      "id": "11226655312",
-      "title": "xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797351965.3350797,
-      "detected_at": "2026-12-15T16:26:05.335080+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T16:26:05.335080+00:00"
-    },
     "11226871394": {
       "id": "11226871394",
       "title": "Xbox one custom controller, brand: Xbox, condition: New without tags, 8.00 £, 9.10 £",
@@ -4499,6 +4445,60 @@
       "title": "Xbox one controller *stick drift*, brand: Xbox, condition: Good, 10.00 £, 11.20 £",
       "detected_epoch": 1798651221.5006478,
       "detected_at": "2026-12-30T17:20:21.500648+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11374530111": {
+      "id": "11374530111",
+      "title": "Controller like the Xbox one from PowerA, brand: PowerA, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798652361.062562,
+      "detected_at": "2026-12-30T17:39:21.062562+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11374660104": {
+      "id": "11374660104",
+      "title": "Sonic Xbox controller, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798652978.3575997,
+      "detected_at": "2026-12-30T17:49:38.357600+00:00",
+      "vinted_uploaded_display": "2 min ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11374892522": {
+      "id": "11374892522",
+      "title": "Green Xbox One Controller, brand: Xbox, condition: Good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798653955.5577981,
+      "detected_at": "2026-12-30T18:05:55.557798+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11374963754": {
+      "id": "11374963754",
+      "title": "3D Printed Mini Steering Wheel for Xbox Controller .Controller Not Included, condition: Very good, 4.00 £, 4.90 £",
+      "detected_epoch": 1798654199.1739738,
+      "detected_at": "2026-12-30T18:09:59.173974+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-30T18:09:59.173974+00:00"
+    },
+    "11374948550": {
+      "id": "11374948550",
+      "title": "PowerA Xbox Controller, brand: Xbox, condition: Very good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798654199.8794158,
+      "detected_at": "2026-12-30T18:09:59.879416+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11375040677": {
+      "id": "11375040677",
+      "title": "Mini Xbox Light, brand: Xbox, condition: Good, 2.50 £, 3.33 £",
+      "detected_epoch": 1798654565.9147854,
+      "detected_at": "2026-12-30T18:16:05.914785+00:00",
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
