@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11230926472": {
-      "id": "11230926472",
-      "title": "Xbox Gaming Storage Unit, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
-      "detected_epoch": 1797373934.36721,
-      "detected_at": "2026-12-15T22:32:14.367210+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T22:32:14.367210+00:00"
-    },
-    "11230988493": {
-      "id": "11230988493",
-      "title": "Xbox control, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797374423.6434758,
-      "detected_at": "2026-12-15T22:40:23.643476+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T22:40:23.643476+00:00"
-    },
     "11231097991": {
       "id": "11231097991",
       "title": "Xbox controller, brand: PowerA, condition: New without tags, 10.00 £, 11.20 £",
@@ -4500,6 +4482,24 @@
       "detected_epoch": 1798668793.4389074,
       "detected_at": "2026-12-30T22:13:13.438907+00:00",
       "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11378196287": {
+      "id": "11378196287",
+      "title": "xbox one controller, brand: Xbox, condition: Satisfactory, 5.00 £, 5.95 £",
+      "detected_epoch": 1798669660.1451564,
+      "detected_at": "2026-12-30T22:27:40.145156+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11378482125": {
+      "id": "11378482125",
+      "title": "Xbox series s/x white controller box, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
+      "detected_epoch": 1798671625.1445036,
+      "detected_at": "2026-12-30T23:00:25.144504+00:00",
+      "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
     }
