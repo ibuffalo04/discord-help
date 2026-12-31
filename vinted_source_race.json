@@ -3,24 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11231097991": {
-      "id": "11231097991",
-      "title": "Xbox controller, brand: PowerA, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1797375414.6111727,
-      "detected_at": "2026-12-15T22:56:54.611173+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11231287845": {
-      "id": "11231287845",
-      "title": "xbox controller (read desc), brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797377147.8617973,
-      "detected_at": "2026-12-15T23:25:47.861797+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-15T23:25:47.861797+00:00"
-    },
     "11232057088": {
       "id": "11232057088",
       "title": "Xbox controller charging ports, brand: Xbox, condition: Very good, 5.00 £, 5.95 £",
@@ -4502,6 +4484,24 @@
       "vinted_uploaded_display": "2 min ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11378803957": {
+      "id": "11378803957",
+      "title": "gamesir g7, brand: Xbox, condition: Very good, 12.50 £, 13.83 £",
+      "detected_epoch": 1798674078.190604,
+      "detected_at": "2026-12-30T23:41:18.190604+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11378881347": {
+      "id": "11378881347",
+      "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 6.00 £, 7.00 £",
+      "detected_epoch": 1798674694.0043232,
+      "detected_at": "2026-12-30T23:51:34.004323+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2026-12-30T23:51:34.004323+00:00"
     }
   }
 }
