@@ -3,51 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11237677370": {
-      "id": "11237677370",
-      "title": "Xbox controller not been tested comes with wire, brand: Xbox, condition: New without tags, 10.00 £, 11.20 £",
-      "detected_epoch": 1797437606.6714065,
-      "detected_at": "2026-12-16T16:13:26.671407+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11238089858": {
-      "id": "11238089858",
-      "title": "Wireless controller for Xbox 1, brand: Xbox, condition: Good, 9.00 £, 10.15 £",
-      "detected_epoch": 1797439828.4482758,
-      "detected_at": "2026-12-16T16:50:28.448276+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11238160564": {
-      "id": "11238160564",
-      "title": "Xbox One Controller Tested Working Fast Post, brand: Xbox, condition: Good, 12.00 £, 13.30 £",
-      "detected_epoch": 1797440196.5899365,
-      "detected_at": "2026-12-16T16:56:36.589936+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11238249651": {
-      "id": "11238249651",
-      "title": "Xbox one wireless controller, brand: Xbox, condition: Satisfactory, 12.00 £, 13.30 £",
-      "detected_epoch": 1797440568.0897136,
-      "detected_at": "2026-12-16T17:02:48.089714+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-16T17:02:48.089714+00:00"
-    },
-    "11238249408": {
-      "id": "11238249408",
-      "title": "Twin Xbox Controller charger, brand: Venom, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797440568.8661263,
-      "detected_at": "2026-12-16T17:02:48.866126+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-16T17:02:48.866126+00:00"
-    },
     "11238359644": {
       "id": "11238359644",
       "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
@@ -4502,6 +4457,51 @@
       "vinted_uploaded_display": "4 hours ago",
       "approx_age_seconds": 14400,
       "approx_listed_at": "2026-12-31T19:44:43.453230+00:00"
+    },
+    "11388671146": {
+      "id": "11388671146",
+      "title": "Xbox controller S, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798802117.0823872,
+      "detected_at": "2027-01-01T11:15:17.082387+00:00",
+      "vinted_uploaded_display": "10 hours ago",
+      "approx_age_seconds": 36000,
+      "approx_listed_at": "2027-01-01T01:15:17.082387+00:00"
+    },
+    "11390601213": {
+      "id": "11390601213",
+      "title": "playstation and xbox bundle, brand: PlayStation, condition: Satisfactory, 8.00 £, 9.10 £",
+      "detected_epoch": 1798802857.621821,
+      "detected_at": "2027-01-01T11:27:37.621821+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2027-01-01T11:27:37.621821+00:00"
+    },
+    "11390762010": {
+      "id": "11390762010",
+      "title": "Xbox one and Xbox series x controler, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798803594.3719037,
+      "detected_at": "2027-01-01T11:39:54.371904+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11390863017": {
+      "id": "11390863017",
+      "title": "Xbox wireless controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
+      "detected_epoch": 1798804207.963365,
+      "detected_at": "2027-01-01T11:50:07.963365+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11390970766": {
+      "id": "11390970766",
+      "title": "5 x Xbox Series S / X Controller Modules, brand: Xbox, condition: Very good, 6.00 £, 7.00 £",
+      "detected_epoch": 1798804949.851325,
+      "detected_at": "2027-01-01T12:02:29.851325+00:00",
+      "vinted_uploaded_display": "a minute ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
     }
   }
 }
