@@ -3,42 +3,6 @@
   "mode": "single_html_timing",
   "created_at": "2026-11-26T14:28:28.168819+00:00",
   "items": {
-    "11238359644": {
-      "id": "11238359644",
-      "title": "Xbox controller, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
-      "detected_epoch": 1797441183.047973,
-      "detected_at": "2026-12-16T17:13:03.047973+00:00",
-      "vinted_uploaded_display": "a minute ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
-    "11238462497": {
-      "id": "11238462497",
-      "title": "Gioteck VX4 Wireless Ergonomic Controller Black for Xbox One/Series X|S/PC, brand: Gioteck, condition: Good, 5.99 £, 6.99 £",
-      "detected_epoch": 1797441679.748681,
-      "detected_at": "2026-12-16T17:21:19.748681+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-16T17:21:19.748681+00:00"
-    },
-    "11238563403": {
-      "id": "11238563403",
-      "title": "Xbox controllers, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
-      "detected_epoch": 1797442173.1668046,
-      "detected_at": "2026-12-16T17:29:33.166805+00:00",
-      "vinted_uploaded_display": "Just now",
-      "approx_age_seconds": 0,
-      "approx_listed_at": "2026-12-16T17:29:33.166805+00:00"
-    },
-    "11238688063": {
-      "id": "11238688063",
-      "title": "Xbox x one controller, brand: Xbox, condition: Good, 9.00 £, 10.15 £",
-      "detected_epoch": 1797442914.1459007,
-      "detected_at": "2026-12-16T17:41:54.145901+00:00",
-      "vinted_uploaded_display": "2 min ago",
-      "approx_age_seconds": null,
-      "approx_listed_at": null
-    },
     "11238786481": {
       "id": "11238786481",
       "title": "Xbox controller, brand: Xbox, condition: Satisfactory, 10.00 £, 11.20 £",
@@ -4502,6 +4466,42 @@
       "vinted_uploaded_display": "a minute ago",
       "approx_age_seconds": null,
       "approx_listed_at": null
+    },
+    "11395685194": {
+      "id": "11395685194",
+      "title": "Strikepack Eliminator, brand: Xbox, condition: Very good, 10.00 £, 11.20 £",
+      "detected_epoch": 1798829728.170382,
+      "detected_at": "2027-01-01T18:55:28.170382+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11394882765": {
+      "id": "11394882765",
+      "title": "Xbox controller, brand: PowerA, condition: Good, 3.00 £, 3.85 £",
+      "detected_epoch": 1798829728.8519142,
+      "detected_at": "2027-01-01T18:55:28.851914+00:00",
+      "vinted_uploaded_display": "an hour ago",
+      "approx_age_seconds": null,
+      "approx_listed_at": null
+    },
+    "11393822022": {
+      "id": "11393822022",
+      "title": "xbox controller, brand: Xbox, condition: Satisfactory, 2.00 £, 2.80 £",
+      "detected_epoch": 1798829729.4215424,
+      "detected_at": "2027-01-01T18:55:29.421542+00:00",
+      "vinted_uploaded_display": "2 hours ago",
+      "approx_age_seconds": 7200,
+      "approx_listed_at": "2027-01-01T16:55:29.421542+00:00"
+    },
+    "11396686173": {
+      "id": "11396686173",
+      "title": "Xbox one controller 1537, brand: Xbox, condition: Good, 8.00 £, 9.10 £",
+      "detected_epoch": 1798830585.4528506,
+      "detected_at": "2027-01-01T19:09:45.452851+00:00",
+      "vinted_uploaded_display": "Just now",
+      "approx_age_seconds": 0,
+      "approx_listed_at": "2027-01-01T19:09:45.452851+00:00"
     }
   }
 }
